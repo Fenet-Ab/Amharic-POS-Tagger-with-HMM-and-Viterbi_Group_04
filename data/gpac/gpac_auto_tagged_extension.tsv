@@ -1,0 +1,9244 @@
+sent_id	word	predicted_tag	unknown	unk_class
+1	ዝም	PRON	1	<UNK|other>
+1	በል	V	1	<UNK>
+1	፤	PUNC	0	
+1	እኔም	PRONC	1	<UNK|other|suf=ም>
+1	መናገሬን	N	1	<UNK|noun|suf=ን>
+1	እቀጥላለሁ	V	1	<UNK|verb|pre=እ|suf=ሁ>
+1	።	PUNC	0	
+2	በስንት	NP	1	<UNK|pre=በ+ስ|suf=ት>
+2	ሰአት	N	0	
+2	እናንተ	PRON	1	<UNK|other>
+2	ደረሳችሁ	V	1	<UNK>
+2	።	PUNC	0	
+3	የስብሀት	NP	1	<UNK|pre=የ+ስ|suf=ት>
+3	እየሱስ	V	1	<UNK>
+3	፤	PUNC	0	
+3	ቡድሀ	N	1	<UNK>
+3	ወዘተ	PRON	1	<UNK|other>
+3	ስብሀት	N	1	<UNK|pre=ስ|suf=ት>
+3	ግብሩ	N	1	<UNK|noun|suf=ኡ>
+3	ከእየሱስ	NP	1	<UNK|pre=ከ>
+3	፤	PUNC	0	
+3	ቡድሀ	N	1	<UNK>
+3	፤	PUNC	0	
+3	ጋንዲ	N	1	<UNK>
+3	ወዘተ	PRON	1	<UNK|other>
+3	ተቃራኒ	N	1	<UNK>
+3	ሆኖ	V	0	
+3	ሳለ	VP	1	<UNK>
+3	እነሱን	PRON	1	<UNK|other|suf=ን>
+3	ደጋግሞ	N	1	<UNK>
+3	ማንሳቱ	N	1	<UNK|noun|suf=ኡ>
+3	ለሚካኤል	N	1	<UNK>
+3	አስገራሚ	N	1	<UNK>
+3	መሆኑ	VN	0	
+3	እኔን	N	1	<UNK|other|suf=ን>
+3	ያስገርመኛል	V	1	<UNK|suf=ል>
+3	።	PUNC	0	
+4	የፈጠራ	NP	0	
+4	ቴክኖሎጂውን	N	1	<UNK|noun|suf=ን>
+4	ድንቅ	N	1	<UNK>
+4	የሚያደርገው	VREL	0	
+4	ተጠቃሚዎች	N	0	
+4	እራሳቸውን	VN	1	<UNK|suf=ን>
+4	ችለው	V	0	
+4	ያለ	VREL	0	
+4	ማንም	PRONC	1	<UNK|other|suf=ም>
+4	ረዳት	N	0	
+4	በቁም	ADJP	0	
+4	መንቀሳቀስ	N	0	
+4	ስለሚያስችላቸው	VP	1	<UNK|verb|pre=ስለ+ሚ+ይ|suf=ኣቸው>
+4	ነው	AUX	0	
+4	።	PUNC	0	
+5	በተከለከለ	NP	1	<UNK|pre=በ|suf=ለ>
+5	ፍራንኮ	N	1	<UNK>
+5	ቫሉታ	N	1	<UNK|suf=ታ>
+5	ፈቃድ	N	0	
+5	አገር	N	0	
+5	ቤት	N	0	
+5	የገባው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+5	ስሚንቶ	N	1	<UNK>
+5	በመቶ	NUMP	0	
+5	ሚሊዮን	N	0	
+5	የሚቆጠር	VREL	0	
+5	ትርፍ	N	0	
+5	አዜብና	NC	1	<UNK|suf=ና>
+5	ግብረአበሮቻቸው	N	1	<UNK|suf=ቸው>
+5	እንደዛቁበት	VP	1	<UNK|pre=እንደ|suf=በት>
+5	ያረጋገጡት	N	1	<UNK|suf=ት>
+5	ምንጮቹ	N	1	<UNK|noun|suf=ኡ>
+5	፣	PUNC	0	
+5	አያይዘውም	VC	0	
+5	ጉዳዩ	N	0	
+5	በደህንነት	NP	1	<UNK|noun|pre=በ>
+5	ሹም	N	0	
+5	አቶ	ADJ	0	
+5	ጌታቸው	N	0	
+5	አሰፋ	N	0	
+5	እጅ	N	0	
+5	እንደገባ	VP	1	<UNK|verb|pre=እንደ>
+5	አስታውቀዋል	V	0	
+5	።	PUNC	0	
+6	እንዲህ	PRON	1	<UNK|adverb>
+6	ማለት	VN	0	
+6	መብት	N	0	
+6	መጋፋት	VP	1	<UNK|suf=ት>
+6	ነው	AUX	0	
+6	ሊባል	VP	1	<UNK|verb|pre=ሊ>
+6	ይችላል	V	0	
+6	።	PUNC	0	
+7	የአስቸኳይ	ADJP	0	
+7	ጊዜ	N	0	
+7	አዋጁ	N	0	
+7	በሚኒስትሮች	NP	0	
+7	ምክር	N	0	
+7	ቤት	N	0	
+7	የካቲት	N	0	
+7	9	NUMCR	0	
+7	ቀን	N	0	
+7	2010	NUMCR	1	<UNK|num>
+7	አ	N	0	
+7	ም	N	1	<UNK>
+7	ከታወጀ	NP	1	<UNK|pre=ከ>
+7	በኋላ	NP	0	
+7	፣	PUNC	0	
+7	በአገሪቱ	NP	0	
+7	አንጻራዊ	N	1	<UNK>
+7	ሰላም	N	0	
+7	መስፈኑን	N	1	<UNK|suf=ን>
+7	ጠቅላይ	ADJ	0	
+7	አቃቤ	N	1	<UNK>
+7	ህጉ	N	0	
+7	አቶ	ADJ	0	
+7	ጌታቸው	N	0	
+7	አምባዬ	N	1	<UNK|suf=ዬ>
+7	ለህዝብ	NP	0	
+7	ተወካዮች	N	0	
+7	ምክር	N	0	
+7	ቤት	N	0	
+7	አስረድተው	V	0	
+7	ነበር	AUX	0	
+7	።	PUNC	0	
+8	በተባበሩት	NP	0	
+8	መንግስታት	N	0	
+8	ድርጅት	N	0	
+8	ዘንድ	PREP	0	
+8	የአሜሪካ	NP	0	
+8	አምባሳደር	N	0	
+8	የሆኑት	VREL	0	
+8	ሳማንታ	N	1	<UNK|suf=ታ>
+8	ፓወር	N	1	<UNK>
+8	በዚሁ	PRONP	0	
+8	የካሜሩን	NP	1	<UNK|pre=የ|suf=ን>
+8	ጉብኝታቸው	N	0	
+8	ሂደት	N	0	
+8	በናይጄሪያ	NP	1	<UNK|pre=በ>
+8	ወሰን	N	1	<UNK|suf=ን>
+8	አቅራቢያ	ADV	0	
+8	ለቦካሀራም	NP	1	<UNK|pre=ለ|suf=ም>
+8	የሽብር	NP	0	
+8	ጥቃት	N	0	
+8	ተጋልጠው	VP	1	<UNK|suf=ው>
+8	ከቆዩት	VP	1	<UNK|verb|pre=ከ|suf=ት>
+8	አካባቢዎች	N	0	
+8	መካከል	PREP	0	
+8	ከፊሎቹን	NP	1	<UNK|pre=ከ|suf=ን>
+8	በአካል	NP	1	<UNK|noun|pre=በ>
+8	ተገኝተው	V	0	
+8	መመልከታቸውን	VN	0	
+8	በሌላ	PRONP	0	
+8	በኩል	PREP	0	
+8	የአሶሺየት	VREL	1	<UNK|pre=የ|suf=ት>
+8	ፕሬስ	N	0	
+8	ዘገባ	N	0	
+8	አረጋግጧል	V	0	
+8	።	PUNC	0	
+9	ችግሩ	N	0	
+9	እየታወቀ	N	1	<UNK>
+9	ነገራችን	VN	1	<UNK|noun|suf=ኣችን>
+9	አለ	V	0	
+9	አይደል	V	1	<UNK|suf=ል>
+9	አለባብሶ	VP	1	<UNK>
+9	የማረስ	NP	1	<UNK|pre=የ+ማ>
+9	መሰለ	N	1	<UNK|verb>
+9	እንጂ	CONJ	0	
+9	!	PUNC	0	
+10	ምክንያቱም	N	1	<UNK|noun|suf=ም>
+10	፤	PUNC	0	
+10	እኔም	PRONC	1	<UNK|other|suf=ም>
+10	እሱም	PRON	1	<UNK|other|suf=ም>
+10	የፈጣሪ	NP	1	<UNK|noun|pre=የ>
+10	ፍጡሮች	N	1	<UNK|suf=ች>
+10	ነን	V	1	<UNK|verb>
+10	።	PUNC	0	
+11	መጽሀፍ	N	1	<UNK|noun>
+11	ቅዱስ	ADJ	0	
+11	ንስሀ	N	1	<UNK>
+11	የማይገባ	N	1	<UNK>
+11	ጢአተኛ	N	1	<UNK>
+11	ከባድ	ADJ	0	
+11	እርምጃ	N	0	
+11	እንደሚወሰድበት	VP	1	<UNK|pre=እንደ+ሚ|suf=በት>
+11	ይኸውም	N	1	<UNK|suf=ም>
+11	እንደሚወገድ	VP	1	<UNK|pre=እንደ+ሚ>
+11	ይገልጻል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+11	፤	PUNC	0	
+11	ይህ	PRON	0	
+11	እርምጃ	N	0	
+11	የሚያስገኛቸው	VREL	1	<UNK|pre=የ+ሚ|suf=ቸው>
+11	ጥቅሞች	N	0	
+11	አሉት	V	1	<UNK>
+11	።	PUNC	0	
+12	15	NUMCR	0	
+12	15	NUMCR	0	
+12	ማኪር	N	1	<UNK|pre=ማ>
+12	፣	PUNC	0	
+12	ሁፒምንና	NC	1	<UNK|suf=ና>
+12	ሹፒምን	N	1	<UNK|suf=ን>
+12	ሚስት	N	0	
+12	አጋባቸው	V	1	<UNK|suf=ባቸው>
+12	፤	PUNC	0	
+12	የእህቱም	NPC	1	<UNK|noun|pre=የ|suf=ም>
+12	ስም	N	0	
+12	ማአካ	VN	1	<UNK|pre=ማ>
+12	ይባላል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+12	።	PUNC	0	
+13	እንግዲህ	UNC	1	<UNK|conjunction>
+13	ከዚህ	PRONP	0	
+13	አልፎ	CONJ	0	
+13	ቫይረሱ	N	0	
+13	በደማችን	NP	1	<UNK|noun|pre=በ|suf=ኣችን>
+13	ከተገኘ	VP	1	<UNK|verb|pre=ከ>
+13	ደግሞ	CONJ	0	
+13	ኑሮአችንን	N	1	<UNK|suf=ን>
+13	ሳንበትን	VN	1	<UNK|suf=ን>
+13	አንተ	V	1	<UNK|other>
+13	ነህ	V	1	<UNK|verb>
+13	አንቺ	PRON	1	<UNK|other>
+13	ነሽ	N	1	<UNK|verb>
+13	ሳንባባል	N	1	<UNK|suf=ል>
+13	እን	N	1	<UNK>
+13	ዲሁ	N	1	<UNK>
+13	እንደተዋደድን	NP	1	<UNK|pre=እንደ|suf=ን>
+13	እንኖራለን	V	1	<UNK|verb|pre=እን|suf=ን>
+13	።	PUNC	0	
+14	በተለይ	ADV	0	
+14	በለስላሳ	NP	1	<UNK|pre=በ>
+14	ታሪክ	N	0	
+14	ውስጥ	PREP	0	
+14	በየቀኑ	ADV	0	
+14	በመላው	NP	0	
+14	አለም	N	0	
+14	እንደ	PREP	0	
+14	ጉድ	N	1	<UNK|noun>
+14	ስለሚቸበቸቡ	VP	1	<UNK|pre=ስለ+ሚ>
+14	የፍጆታ	NP	0	
+14	እቃዎችና	NC	1	<UNK|noun|suf=ና>
+14	አምራቾቻቸው	N	1	<UNK|suf=ቸው>
+14	ትርፋቸውን	N	1	<UNK|noun|suf=ን>
+14	ለማናር	NP	1	<UNK|pre=ለ+ማ>
+14	ስለሚያደርጉት	N	1	<UNK>
+14	ትንቅንቅ	V	1	<UNK>
+14	፤	PUNC	0	
+14	በዚህም	PRONP	0	
+14	ዋንኛ	ADJ	0	
+14	ኢላማ	N	1	<UNK|suf=ማ>
+14	፣	PUNC	0	
+14	እኛ	PRON	1	<UNK|other>
+14	ሸማቾች	N	1	<UNK|suf=ች>
+14	መሆናችንን	N	1	<UNK|noun|suf=ን>
+14	እንድናስተውልና	N	1	<UNK>
+14	በአዲስ	ADJP	0	
+14	አይን	N	1	<UNK|noun>
+14	እንድናየው	N	1	<UNK>
+14	ያደርገናል	V	1	<UNK|suf=ል>
+14	።	PUNC	0	
+15	በእሱ	PRONP	1	<UNK|other|pre=በ>
+15	ላይ	PREP	0	
+15	የሚመጣው	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ው>
+15	እንደፈለገው	VP	1	<UNK|verb|pre=እንደ|suf=ው>
+15	ያደርጋል	V	0	
+15	፤	PUNC	0	
+15	በፊቱም	NPC	1	<UNK|noun|pre=በ|suf=ም>
+15	የሚቆም	VREL	1	<UNK|verb|pre=የ+ሚ>
+15	አይኖርም	V	1	<UNK|verb|pre=አይ|suf=ም>
+15	።	PUNC	0	
+16	ግለሰቡና	NC	1	<UNK|noun|suf=ና>
+16	አብሮት	N	1	<UNK|suf=ት>
+16	የነበረው	VREL	0	
+16	የእህቱ	NP	1	<UNK|noun|pre=የ|suf=ኡ>
+16	ባለቤት	N	0	
+16	በትራንስፖርት	NP	0	
+16	አብረዋቸው	N	1	<UNK|suf=ቸው>
+16	ከተጓዙት	VP	1	<UNK|verb|pre=ከ|suf=ት>
+16	ሰዎች	N	0	
+16	ባሻገር	PREP	0	
+16	ከሌሎች	NP	0	
+16	ጋር	PREP	0	
+16	እንዳይገናኙ	N	1	<UNK>
+16	በማድረግ	NP	0	
+16	በለይቶ	NP	1	<UNK|pre=በ|suf=ቶ>
+16	ማቆያ	N	0	
+16	ውስጥ	PREP	0	
+16	በመሆን	NP	0	
+16	ምርመራና	NC	1	<UNK|noun|suf=ና>
+16	ክትትል	N	0	
+16	ወደሚያገኙበት	N	1	<UNK>
+16	ወደ	PREP	0	
+16	አዲስ	ADJ	0	
+16	አበባ	N	0	
+16	ክትትሉ	N	1	<UNK>
+16	ሲያደርጉ	VP	0	
+16	በነበሩት	AUX	0	
+16	የፌደራል	NP	1	<UNK|pre=የ|suf=ል>
+16	ፖሊስና	NC	0	
+16	የመከላከያ	NP	0	
+16	ሰራዊት	N	0	
+16	አባላት	N	0	
+16	ታጅበው	VP	1	<UNK|suf=ው>
+16	እንዲሄዱ	VP	1	<UNK|verb|pre=እንዲ|suf=ኡ>
+16	ተደርጓል	V	0	
+16	።	PUNC	0	
+17	በመጥፎ	ADJP	1	<UNK|adjective|pre=በ>
+17	አያያዝ	N	0	
+17	ይይዟቸዋል	V	1	<UNK|suf=ል>
+17	።	PUNC	0	
+18	ኤችአይቪ	N	1	<UNK>
+18	ቫይረስ	N	0	
+18	ከእናት	NP	1	<UNK|noun|pre=ከ>
+18	ወደ	PREP	0	
+18	ልጅ	N	0	
+18	እንዳይተላለፍ	N	1	<UNK>
+18	አስፈላገው	VP	1	<UNK|suf=ው>
+18	ስራ	N	0	
+18	ካልተሰራ	N	1	<UNK>
+18	ከ20	NUMP	0	
+18	45%	NUMCR	1	<UNK|num>
+18	የሚሆኑት	VREL	0	
+18	የሚወለዱ	VREL	1	<UNK|pre=የ+ሚ>
+18	ልጆች	N	0	
+18	በቫይረሱ	NP	0	
+18	ሊያዙ	VP	1	<UNK|verb|pre=ሊ|suf=ኡ>
+18	የሚችሉ	VREL	0	
+18	ሲሆን	VP	0	
+18	ከነዚህም	PRON	0	
+18	አብዛኞቹ	UNC	0	
+18	የሁለተኛውን	ADJP	1	<UNK|adjective|pre=የ|suf=ን>
+18	አመት	N	0	
+18	የልደት	NP	1	<UNK|pre=የ+ል|suf=ት>
+18	በአላቸውን	N	1	<UNK|noun|suf=ን>
+18	ሳያከብሩ	N	1	<UNK>
+18	ህይወታቸው	N	0	
+18	ያልፋል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+18	።	PUNC	0	
+19	ሰምና	NC	1	<UNK|suf=ና>
+19	ወርቅ	N	0	
+19	ሚዲያና	NC	1	<UNK|noun|suf=ና>
+19	ኢንተርቴይመንት	N	1	<UNK|suf=ት>
+19	በየወሩ	NP	0	
+19	የሚያዘጋጀው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+19	ስምንተኛው	ADJ	1	<UNK|pre=ስ|suf=ው>
+19	ዙር	N	0	
+19	የኪነ	NP	1	<UNK|pre=የ>
+19	ጥበብ	N	1	<UNK|noun>
+19	ምሽት	N	0	
+19	የፊታችን	NP	0	
+19	ሀሙስ	N	0	
+19	ከቀኑ	NP	1	<UNK|adjective|pre=ከ|suf=ኡ>
+19	11	NUMCR	0	
+19	፡	PUNC	0	
+19	00	NUMCR	1	<UNK|num>
+19	ጀምሮ	V	0	
+19	መገናኛ	VN	0	
+19	ፓኖርማ	ADJ	1	<UNK|suf=ማ>
+19	ሆቴል	N	0	
+19	አጠገብ	N	1	<UNK>
+19	በሚገኘው	VP	0	
+19	ቫምዳስ	N	1	<UNK>
+19	የመዝናኛ	NP	0	
+19	ማእከል	N	0	
+19	ይካሄዳል	V	0	
+19	።	PUNC	0	
+20	ባንኩ	N	0	
+20	የ2011	NUMCR	1	<UNK|num>
+20	የሂሳብ	NP	0	
+20	አመቱን	N	0	
+20	አፈጻጸሙን	N	0	
+20	ህዳር	N	0	
+20	27	NUMCR	0	
+20	ቀን	N	0	
+20	2012	NUMCR	1	<UNK|num>
+20	አ	N	0	
+20	ም	N	1	<UNK>
+20	ይፋ	N	0	
+20	ባደረገበት	VP	1	<UNK|verb|pre=በ|suf=በት>
+20	ጠቅላላ	ADJ	0	
+20	ጉባኤው	N	0	
+20	ላይ	PREP	0	
+20	እንዳስታወቀው	VP	0	
+20	፣	PUNC	0	
+20	በሂሳብ	NP	1	<UNK|noun|pre=በ>
+20	አመቱ	N	0	
+20	ከታክስ	NP	1	<UNK|pre=ከ>
+20	በፊት	PREP	0	
+20	ከ928	NUMCR	1	<UNK|num>
+20	4	NUMCR	0	
+20	ሚሊዮን	NUMCR	0	
+20	ብር	N	0	
+20	በላይ	PREP	0	
+20	አትርፏል	V	1	<UNK|suf=ል>
+20	።	PUNC	0	
+21	ልክ	N	1	<UNK|noun>
+21	በወባ	NP	0	
+21	በሽታ	N	0	
+21	ህይወቱ	N	1	<UNK|noun|suf=ኡ>
+21	እንዳለፈ	VP	1	<UNK|verb|pre=እንደ>
+21	ሰው	N	0	
+21	አስመስለው	VP	1	<UNK|suf=ው>
+21	ማለቴ	N	1	<UNK|noun|suf=ኤ>
+21	ነው	AUX	0	
+21	።	PUNC	0	
+22	ከመስክ	NP	0	
+22	ጉብኝት	N	0	
+22	በኋላም	PREP	0	
+22	እስካሁን	NP	0	
+22	ያለውን	VREL	0	
+22	የተፈጥሮ	NP	0	
+22	ሀብት	N	0	
+22	ልማት	N	0	
+22	አፈጻጸም	N	0	
+22	ጭምር	CONJ	0	
+22	የዞኑ	NP	0	
+22	ምክትል	N	0	
+22	ዋና	ADJ	0	
+22	አስተዳዳሪ	N	0	
+22	እና	CONJ	0	
+22	ብልጽግና	N	1	<UNK|noun>
+22	ፓርቲ	N	0	
+22	ጽ/ቤት	N	1	<UNK|suf=ት>
+22	ሀላፊ	N	0	
+22	በተገኙበት	VP	0	
+22	ምክክር	N	0	
+22	ተደርጓል	V	0	
+22	።	PUNC	0	
+23	እኔ	PRON	1	<UNK|other>
+23	መቼም	N	1	<UNK|suf=ም>
+23	እንደምታውቁኝ	N	1	<UNK>
+23	በእድሜም	NPC	1	<UNK|noun|pre=በ|suf=ም>
+23	በእውቀትም	NP	1	<UNK|noun|pre=በ|suf=ም>
+23	የእናንተው	N	1	<UNK>
+23	ታናሽ	N	1	<UNK|suf=ሽ>
+23	ነኝ	V	1	<UNK|verb>
+23	ሲል	VP	0	
+23	ከአባቱም	NPC	1	<UNK|noun|pre=ከ|suf=ም>
+23	በኋላም	NP	0	
+23	ከሙሄ	NP	1	<UNK|pre=ከ>
+23	ፊት	N	0	
+23	እንደሚያደርገው	VP	0	
+23	አንገቱን	N	1	<UNK|noun|suf=ን>
+23	በአክብሮት	NP	1	<UNK|pre=በ|suf=ት>
+23	ቀልበስ	N	1	<UNK>
+23	አደረገ	V	0	
+23	።	PUNC	0	
+24	አየር	N	0	
+24	እየታሸገ	N	1	<UNK>
+24	ወደ	PREP	0	
+24	ውጭ	N	0	
+24	ሀገር	N	0	
+24	የሚላክ	N	1	<UNK>
+24	ቢሆን	VP	0	
+24	ኖሮ	V	1	<UNK>
+24	፣	PUNC	0	
+24	እንደ	PREP	0	
+24	ኢትዮጵያ	N	0	
+24	ሀብታም	NC	1	<UNK|suf=ም>
+24	ሀገር	N	0	
+24	ይኖር	VP	1	<UNK|verb|pre=ይ>
+24	ይሆን	V	0	
+24	።	PUNC	0	
+25	ከልጅነት	N	1	<UNK>
+25	እስከ	PREP	0	
+25	እውቀት	N	0	
+25	አስቸጋሪ	ADJ	0	
+25	ፈተናዎችን	N	1	<UNK|noun|suf=ን>
+25	ተጋፍጠወ	N	1	<UNK>
+25	እንዳለፉ	VP	1	<UNK|verb|pre=እንደ|suf=ኡ>
+25	የሚገልጹት	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ት>
+25	የ59	NUMCR	1	<UNK|num>
+25	አመቱ	N	0	
+25	አዛውንት	V	1	<UNK|suf=ት>
+25	፤	PUNC	0	
+25	ዛሬ	ADV	0	
+25	በቻግኒ	NP	1	<UNK|pre=በ>
+25	ከተማ	N	0	
+25	ከሚገኙ	VP	0	
+25	ሆቴሎች	N	0	
+25	የትልቁ	VP	1	<UNK|adjective|pre=የ|suf=ኡ>
+25	የቀ	N	1	<UNK>
+25	ስ	N	1	<UNK>
+25	በር	N	0	
+25	ሆቴል	N	0	
+25	ባለቤት	V	0	
+25	ናቸው	AUX	0	
+25	።	PUNC	0	
+26	እንግዲህ	UNC	1	<UNK|conjunction>
+26	የአመጻውንና	NPC	1	<UNK|pre=የ|suf=ና>
+26	የቅኝ	NP	1	<UNK|pre=የ|suf=ኝ>
+26	ግዛቱን	N	1	<UNK|noun|suf=ን>
+26	ታሪክ	N	0	
+26	ስንመለከት	N	1	<UNK>
+26	ለምንድነው	VP	1	<UNK|pre=ለ+ም|suf=ው>
+26	ያስፈለገው	VP	0	
+26	ሲባል	V	0	
+26	፣	PUNC	0	
+26	በርካሽ	NP	1	<UNK|pre=በ|suf=ሽ>
+26	የሰራተኛ	NP	0	
+26	ጉልበት	N	0	
+26	አውሮፓን	N	1	<UNK|noun|suf=ን>
+26	ለማበልጸግ	NP	0	
+26	የተደረገ	VREL	0	
+26	ነው	AUX	0	
+26	።	PUNC	0	
+27	ፈቃዱን	N	0	
+27	አውጥቼ	N	1	<UNK>
+27	አዲስ	ADJ	0	
+27	አበባ	N	0	
+27	መመላለስ	N	1	<UNK>
+27	ጀመርኩ	N	1	<UNK>
+27	በአጠና	NPC	1	<UNK|pre=በ|suf=ና>
+27	ንግድ	N	0	
+27	።	PUNC	0	
+28	በተጨማሪም	NPC	0	
+28	የፕሮቲን	NP	1	<UNK|pre=የ|suf=ን>
+28	ሞለኪውሉ	N	1	<UNK>
+28	ተፈላጊውን	N	1	<UNK|suf=ን>
+28	ጥቅም	N	0	
+28	የሚሰጠው	VREL	0	
+28	የተወሰነ	ADJ	0	
+28	ቅርጽ	N	1	<UNK|noun>
+28	ይዞ	V	0	
+28	ከተጣጠፈ	NP	1	<UNK|pre=ከ>
+28	በኋላ	PREP	0	
+28	ነው	AUX	0	
+28	።	PUNC	0	
+29	የህዝበ	NP	1	<UNK|pre=የ>
+29	ውሳኔው	N	0	
+29	በሚካሄድበት	VP	1	<UNK|pre=በ+ሚ|suf=በት>
+29	እለተ	N	1	<UNK>
+29	ረቡእ	N	1	<UNK>
+29	የመንግስት	NP	0	
+29	መስሪያ	N	0	
+29	ቤቶች	N	0	
+29	እና	CONJ	0	
+29	ትምህርት	N	0	
+29	ቤቶች	N	0	
+29	ዝግ	N	1	<UNK>
+29	እንደሚሆኑ	VP	0	
+29	ቀድሞ	ADJ	0	
+29	ተገልጾ	N	1	<UNK|verb|suf=ኦ>
+29	የነበረ	VREL	0	
+29	ሲሆን	AUX	0	
+29	፤	PUNC	0	
+29	ይህ	PRON	0	
+29	የስራ	NP	0	
+29	ክልከላ	N	1	<UNK>
+29	የግል	NP	0	
+29	የንግድ	NP	0	
+29	ተቋማትንም	N	1	<UNK|noun|suf=ም>
+29	እንደሚጨምር	VP	0	
+29	ብርቱካን	N	1	<UNK|pre=ብ|suf=ን>
+29	ተናግረዋል	V	0	
+29	።	PUNC	0	
+30	ከዚህ	PRONP	0	
+30	ጊዜ	N	0	
+30	ወዲህም	PRONP	0	
+30	በከተማው	NP	0	
+30	የሚንቀሳቀሱት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+30	የሞተር	NP	1	<UNK|pre=የ>
+30	ብስክሌቶች	N	1	<UNK|pre=ብ|suf=ች>
+30	በድርጅት	NP	1	<UNK|noun|pre=በ>
+30	ስር	PREP	0	
+30	እንዲሆኑ	VP	0	
+30	፣	PUNC	0	
+30	ሰሌዳ	N	0	
+30	ቁጥራቸውን	N	1	<UNK|noun|suf=ን>
+30	ኮድ	N	0	
+30	ሶስት	NUMCR	0	
+30	እንዲያደርጉት	V	1	<UNK>
+30	፣	PUNC	0	
+30	የድርጅቱ	NP	0	
+30	አርማና	NC	1	<UNK|suf=ና>
+30	ስልክ	N	0	
+30	ቁጥር	N	0	
+30	እንዲለጠፍ	VP	1	<UNK|pre=እንዲ>
+30	እንዲሁም	PRONP	0	
+30	የደንብ	NP	0	
+30	ልብስ	N	0	
+30	እንዲለብሱ	VP	1	<UNK|pre=እንዲ>
+30	አዲሱ	ADJ	0	
+30	አሰራር	N	0	
+30	አስገድዷቸዋል	V	1	<UNK|suf=ል>
+30	።	PUNC	0	
+31	ትናንትም	ADV	1	<UNK|adverb|suf=ም>
+31	ለነጻነት	NP	1	<UNK|noun|pre=ለ>
+31	መታገሉን	N	1	<UNK|suf=ን>
+31	ያላቆመው	VP	1	<UNK|suf=ው>
+31	ህዝቧ	N	1	<UNK|noun|suf=ዋ>
+31	ዛሬ	ADV	0	
+31	በተለይም	NP	0	
+31	ወጣቱ	N	0	
+31	የግፍ	NP	1	<UNK|noun|pre=የ>
+31	አገዛዝ	N	0	
+31	እንዲያከትም	VP	1	<UNK|pre=እንዲ|suf=ም>
+31	ከዳር	NP	1	<UNK|noun|pre=ከ>
+31	ዳር	N	1	<UNK|noun>
+31	ተጠራርቶ	V	1	<UNK|suf=ቶ>
+31	ተነስቷል	V	0	
+31	።	PUNC	0	
+32	ይህ	PRON	0	
+32	አዋጅ	N	0	
+32	ከህዳር	NP	0	
+32	፲፰	V	1	<UNK>
+32	/	PUNC	0	
+32	፲፱፻፺፱	N	1	<UNK>
+32	ቀን	N	0	
+32	ጀምሮ	V	0	
+32	የጸና	VPC	1	<UNK|pre=የ|suf=ና>
+32	ይሆናል	V	0	
+32	።	PUNC	0	
+33	በኦሮሚያና	NPC	0	
+33	በሶማሌ	NP	0	
+33	ክልሎች	N	0	
+33	አዋሳኞች	N	1	<UNK|suf=ች>
+33	መካከል	PREP	0	
+33	እስከ	PREP	0	
+33	ዛሬ	ADV	0	
+33	ድረስ	PREP	0	
+33	ባልታወቀ	N	1	<UNK>
+33	ምክንያት	N	0	
+33	በተቀሰቀሰው	NP	1	<UNK|pre=በ|suf=ው>
+33	ግጭት	N	0	
+33	የሁለቱም	NUMP	0	
+33	ብሄሮች	N	1	<UNK|noun|suf=ኦች>
+33	ተወላጆች	N	0	
+33	ህይወታቸውን	N	1	<UNK|noun|suf=ን>
+33	አጥተዋል	V	1	<UNK|suf=ል>
+33	።	PUNC	0	
+34	ከዚህ	PRONP	0	
+34	በፊት	PREP	0	
+34	ቅድስት	N	1	<UNK|suf=ት>
+34	ቤተ	N	1	<UNK|noun|suf=ኧ>
+34	ክርስቲያን	N	1	<UNK|noun>
+34	የሚያጋጥሟትን	VREL	1	<UNK|pre=የ+ሚ|suf=ን>
+34	ችግሮች	N	0	
+34	ለመቅረፍ	NP	0	
+34	እንዲቻል	VP	0	
+34	በቅዱስ	ADJP	0	
+34	ሲኖዶስ	N	0	
+34	ውሳኔ	N	0	
+34	የተለያዩ	VREL	0	
+34	ኮሚቴዎች	N	0	
+34	መቋቋማቸው	VP	1	<UNK|suf=ቸው>
+34	አይዘነጋም	V	1	<UNK|suf=ም>
+34	።	PUNC	0	
+35	አንድ	NUMCR	0	
+35	ደርዘን	N	1	<UNK|suf=ን>
+35	ሙሉ	ADJ	0	
+35	ቢራ	N	1	<UNK>
+35	አንጠልጥሎ	N	1	<UNK>
+35	የወጣውን	VREL	0	
+35	ሰው	N	0	
+35	ለማስጣል	VP	1	<UNK|pre=ለ+ማ|suf=ል>
+35	ያገኘውን	VREL	0	
+35	ነገር	N	0	
+35	ይዞ	V	0	
+35	ካልተማታኹ	VN	1	<UNK>
+35	ብሎ	V	0	
+35	ይጋበዛል	V	1	<UNK|suf=ል>
+35	።	PUNC	0	
+36	በቅድሚያ	NP	0	
+36	ግን	CONJ	0	
+36	እውነት	N	1	<UNK|noun>
+36	መሆኑን	VN	0	
+36	አለመሆኑን	VN	0	
+36	ማረጋገጥ	VN	0	
+36	ያስፈልጋል	V	0	
+36	።	PUNC	0	
+37	የሚወዷቸው	VREL	1	<UNK|pre=የ+ሚ|suf=ቸው>
+37	የትግል	NP	0	
+37	ጓዶቻቸው	N	1	<UNK|suf=ቸው>
+37	ወደ	PREP	0	
+37	ትግሉ	N	0	
+37	በተቀላቀሉ	NP	1	<UNK|pre=በ>
+37	ማግስት	N	0	
+37	ያወጡላቸውና	NC	1	<UNK|suf=ና>
+37	አስከ	N	1	<UNK>
+37	ህልፈተ	N	1	<UNK>
+37	ህይወታቸው	N	0	
+37	ድረስ	PREP	0	
+37	የዘለቀው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+37	መለስ	N	0	
+37	የሚል	VREL	0	
+37	መጠሪያቸው	N	1	<UNK|suf=ቸው>
+37	ትላንትም	ADV	1	<UNK|adverb|suf=ም>
+37	ሆነ	V	0	
+37	ዛሬ	ADV	0	
+37	ማንነታቸውና	NC	1	<UNK|noun|suf=ና>
+37	ተግባራቸው	N	1	<UNK|noun|suf=ኣቸው>
+37	በትክክል	NP	0	
+37	የሚገልጽ	VREL	1	<UNK|verb|pre=የ+ሚ>
+37	ነው	AUX	0	
+37	።	PUNC	0	
+38	ከአዘጋጁ	NP	1	<UNK|pre=ከ>
+38	፡	PUNC	0	
+38	ጽሁፉ	N	1	<UNK|noun|suf=ኡ>
+38	የጸሀፊውን	NP	1	<UNK|noun|pre=የ|suf=ን>
+38	አመለካከት	N	0	
+38	ብቻ	ADV	0	
+38	የሚያንጸባርቅ	VREL	1	<UNK|pre=የ+ሚ>
+38	መሆኑን	VN	0	
+38	እየገለጽን	V	1	<UNK|suf=ን>
+38	፣	PUNC	0	
+38	በኢሜይል	NP	1	<UNK|pre=በ|suf=ል>
+38	አድራሻቸው	N	1	<UNK|suf=ቸው>
+38	ማግኘት	VN	0	
+38	ይቻላል	V	0	
+38	።	PUNC	0	
+39	ለ15	NUMP	1	<UNK|num>
+39	ሚሊዮን	NUMCR	0	
+39	ህዝብ	N	0	
+39	ስነ	N	1	<UNK|noun>
+39	ምህዳራዊ	N	1	<UNK|pre=ም>
+39	፣	PUNC	0	
+39	ኢኮኖሚያዊና	ADJC	0	
+39	ማህበራዊ	ADJ	0	
+39	ጠቀሜታ	N	0	
+39	የሚሰጠው	VREL	0	
+39	ይሄው	N	1	<UNK>
+39	ፓርክ	N	0	
+39	እንደ	PREP	0	
+39	አውሮፓውያን	N	1	<UNK|noun>
+39	አቆጣጠር	N	1	<UNK>
+39	በ2008	NUMCR	1	<UNK|num>
+39	በተባበሩት	NP	0	
+39	መንግስታት	N	0	
+39	የትምህርት	NP	0	
+39	፣	PUNC	0	
+39	የሳይንስና	NPC	0	
+39	የባህል	NP	0	
+39	ድርጅት	N	0	
+39	/	PUNC	0	
+39	ዩኔስኮ	N	1	<UNK>
+39	/	PUNC	0	
+39	በጊዜአዊ	NP	1	<UNK|pre=በ>
+39	ቅርስነት	N	0	
+39	ተመዝግቦ	V	1	<UNK>
+39	ነበር	AUX	0	
+39	።	PUNC	0	
+40	ህወሀት	N	0	
+40	መቀሌ	N	0	
+40	ላይ	PREP	0	
+40	ህንፍሽፍሹን	N	1	<UNK|suf=ን>
+40	አጠናቆ	VP	0	
+40	በጣም	ADJ	0	
+40	አደገኛውን	N	1	<UNK|suf=ን>
+40	አመራር	N	0	
+40	ሰይሞ	N	1	<UNK>
+40	ጓዙን	N	1	<UNK|suf=ን>
+40	ጠቅልሎ	N	1	<UNK>
+40	አዲስ	ADJ	0	
+40	አበባ	N	0	
+40	ሲገባ	VP	1	<UNK|verb|pre=ሲ|suf=ኣ>
+40	የጠበቀው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+40	የትላንቱ	NP	1	<UNK|adverb|pre=የ|suf=ኡ>
+40	ኦህዴድ	N	0	
+40	አይደለም	V	0	
+40	።	PUNC	0	
+41	በአፍሪካ	NP	0	
+41	ህብረት	N	0	
+41	ተመሳሳይ	ADJ	0	
+41	የጋራ	ADJ	0	
+41	አቋሞችን	N	1	<UNK|noun|suf=ን>
+41	ለማንጸባረቅ	NP	1	<UNK|pre=ለ+ማ>
+41	የተስማሙት	VREL	1	<UNK|pre=የ|suf=ት>
+41	ሁለቱ	NUMCR	0	
+41	መሪዎች	N	0	
+41	፣	PUNC	0	
+41	በተባበሩት	NP	0	
+41	መንግስታት	N	0	
+41	ድርጅት	N	0	
+41	ውስጥ	PREP	0	
+41	ጠንካራ	ADJ	0	
+41	ለውጥ	N	0	
+41	እንዲመጣ	VP	0	
+41	በጋራ	ADV	0	
+41	እንደሚሰሩ	VP	0	
+41	ቃል	N	0	
+41	ገብተዋል	V	0	
+41	።	PUNC	0	
+42	አሁን	ADV	0	
+42	አሁን	ADV	0	
+42	ደግሞ	ADV	0	
+42	ከብልጭ	NP	1	<UNK|pre=ከ+ብ>
+42	ድርግም	N	1	<UNK|suf=ም>
+42	ወጥቶ	V	0	
+42	ያልሆነ	VREL	0	
+42	ጥርጊያ	N	1	<UNK>
+42	ጎዳና	N	0	
+42	እየያዘ	V	1	<UNK>
+42	ነው	AUX	0	
+42	።	PUNC	0	
+43	እኔ	PRON	1	<UNK|other>
+43	እዚህ	VP	1	<UNK|adverb>
+43	ላይ	PREP	0	
+43	ቅን	ADJ	1	<UNK|adjective>
+43	አመለካከት	N	0	
+43	የሚለውን	VREL	0	
+43	ሀረግ	N	1	<UNK>
+43	አጽንኦት	N	1	<UNK|suf=ት>
+43	ልሰጠው	N	1	<UNK>
+43	የፈቀድኩበት	VREL	1	<UNK|pre=የ|suf=በት>
+43	ምክንያት	N	0	
+43	አለ	V	0	
+43	።	PUNC	0	
+44	/	PUNC	0	
+44	/	PUNC	0	
+44	ኢሳ	N	1	<UNK>
+44	9	NUMCR	0	
+44	9	NUMCR	0	
+44	፡	PUNC	0	
+44	2	NUMCR	0	
+44	2	NUMCR	0	
+44	/	PUNC	0	
+44	/	PUNC	0	
+44	ጌታችን	N	1	<UNK|noun|suf=ችን>
+44	መድ	N	1	<UNK>
+44	ኒታችን	N	1	<UNK|suf=ችን>
+44	ኢየሱስ	N	1	<UNK|noun>
+44	ክርስቶስ	N	1	<UNK|noun>
+44	ከተወለደ	NP	1	<UNK|pre=ከ>
+44	በኋላ	PREP	0	
+44	ግን	CONJ	0	
+44	በጨለማ	NP	1	<UNK|noun|pre=በ>
+44	ጥላ	N	0	
+44	ስር	PREP	0	
+44	ይንከራተትና	NC	1	<UNK|suf=ና>
+44	ፍዳውን	N	1	<UNK|suf=ን>
+44	ይቈጥር	N	1	<UNK>
+44	ይኖር	V	1	<UNK|verb|pre=ይ>
+44	የነበረ	VREL	0	
+44	ህዝብ	N	0	
+44	ብርሀን	N	1	<UNK|noun>
+44	አየ	V	1	<UNK|verb>
+44	፤	PUNC	0	
+44	ተስፋ	N	0	
+44	ያልነበረው	VP	1	<UNK|suf=ው>
+44	ህዝብ	N	0	
+44	የተስፋ	NP	1	<UNK|noun|pre=የ>
+44	ባለቤት	N	0	
+44	ሆነ	V	0	
+44	፣	PUNC	0	
+44	የጨለማና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+44	የሀዘን	NP	0	
+44	የስቃይ	NP	1	<UNK|noun|pre=የ>
+44	፣	PUNC	0	
+44	የፍዳ	NP	1	<UNK|pre=የ>
+44	፣	PUNC	0	
+44	የገፊና	NPC	1	<UNK|pre=የ|suf=ና>
+44	የተገፊ	NP	1	<UNK|pre=የ>
+44	መናኸሪያ	N	0	
+44	የነበረው	VREL	0	
+44	አሮጌው	N	1	<UNK|suf=ው>
+44	አለም	N	0	
+44	በክርስቶስ	NP	1	<UNK|noun|pre=በ>
+44	ኢየሱስ	N	1	<UNK|noun>
+44	አዲስ	ADJ	0	
+44	አለም	N	0	
+44	ሆኗል	V	0	
+44	።	PUNC	0	
+45	ወያኔ	N	0	
+45	ስልጣኑን	N	1	<UNK|noun|suf=ን>
+45	ከተቆጣጠረበት	VP	1	<UNK|pre=ከ|suf=በት>
+45	ጊዜ	N	0	
+45	ጀምሮ	V	0	
+45	ዜግነት	N	0	
+45	የሚለውን	VREL	0	
+45	ቃል	N	0	
+45	ብሄረሰብ	N	0	
+45	በሚለው	VP	0	
+45	የጥፋት	NP	0	
+45	ቋንቋው	N	1	<UNK|noun|suf=ው>
+45	የለወጠበት	VREL	1	<UNK|pre=የ|suf=በት>
+45	ዋና	ADJ	0	
+45	ምክንያት	N	0	
+45	፤	PUNC	0	
+45	የኢትዮጵያዊነት	NP	1	<UNK|pre=የ|suf=ት>
+45	እምነትና	NC	0	
+45	አስትሳሰብ	N	1	<UNK>
+45	በሂደት	NP	0	
+45	ከህዝቡ	NP	0	
+45	ውስጥ	PREP	0	
+45	ይጠፋል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+45	በሚል	VP	0	
+45	ከንቱ	N	0	
+45	ምኞት	ADJ	1	<UNK|pre=ም|suf=ት>
+45	ነው	AUX	0	
+45	።	PUNC	0	
+46	የመንፈስዎን	NP	1	<UNK|noun|pre=የ|suf=ን>
+46	ደግሞ	CONJ	0	
+46	መገመት	N	1	<UNK|suf=ት>
+46	ይቻላል::	N	1	<UNK>
+46	ኢትዮጵያን	N	0	
+46	የሚያህል	VREL	1	<UNK|pre=የ+ሚ|suf=ል>
+46	ሀገር	N	0	
+46	፣	PUNC	0	
+46	ከመቶ	NUMP	0	
+46	ሚሊዮን	NUMCR	0	
+46	ህዝብ	N	0	
+46	ጋር	PREP	0	
+46	መምራት	VP	1	<UNK|suf=ት>
+46	ከባድ	ADJ	0	
+46	እንደሆነ	VP	0	
+46	ለመረዳት	NP	0	
+46	አይቸግርም	N	1	<UNK|suf=ም>
+46	።	PUNC	0	
+47	በአንድ	NUMP	0	
+47	ወቅት	N	0	
+47	/	PUNC	0	
+47	2006	NUMCR	0	
+47	አ	N	0	
+47	ም	V	1	<UNK>
+47	/	PUNC	0	
+47	የዜማ	NP	1	<UNK|noun|pre=የ>
+47	ደራሲው	N	1	<UNK|noun|suf=ው>
+47	አበበ	N	0	
+47	መለሰ	N	0	
+47	፤	PUNC	0	
+47	ከእስራኤል	NP	1	<UNK|noun|pre=ከ>
+47	ሆኖ	V	0	
+47	ከሸገር	NP	1	<UNK|pre=ከ>
+47	ሬዲዮ	N	0	
+47	ጋር	PREP	0	
+47	ባደረገው	VP	0	
+47	ቃለ	N	0	
+47	ምልልስ	N	0	
+47	፤	PUNC	0	
+47	የሙሉቀን	NP	1	<UNK|pre=የ|suf=ን>
+47	፣	PUNC	0	
+47	የኤፍሬምና	NPC	1	<UNK|pre=የ|suf=ና>
+47	የቴዎድሮስ	NP	1	<UNK|pre=የ>
+47	ዘፈኖች	N	1	<UNK|noun|suf=ኦች>
+47	እንዴት	PRON	0	
+47	ከያሬድ	NP	1	<UNK|pre=ከ>
+47	የትካዜ	NP	1	<UNK|pre=የ>
+47	ዜማዎች	N	1	<UNK|noun|suf=ዎች>
+47	ተፈልቅቀው	VP	1	<UNK|suf=ው>
+47	እንደወጡ	VP	1	<UNK|verb|pre=እንደ|suf=ኡ>
+47	አስረድቷል	V	0	
+47	።	PUNC	0	
+48	የግምገማው	NP	1	<UNK|pre=የ|suf=ው>
+48	አይነት	N	0	
+48	አውጫጭኝ	N	1	<UNK|suf=ኝ>
+48	አይነት	N	0	
+48	ግምገማ	N	0	
+48	ተፈጥሮ	N	0	
+48	ያለው	VREL	0	
+48	ነው	AUX	0	
+48	።	PUNC	0	
+49	ድርጊቱ	N	0	
+49	በድንገት	NP	1	<UNK|pre=በ|suf=ት>
+49	የተካሄደ	VREL	0	
+49	ነው	AUX	0	
+49	ብለው	VP	0	
+49	እንደማያምኑ	VP	1	<UNK|verb|pre=እንደ+ማ+ይ|suf=ኡ>
+49	የጠቆሙት	VREL	0	
+49	ምሁሩ	N	1	<UNK|noun|suf=ኡ>
+49	፤	PUNC	0	
+49	በሚገባ	NP	0	
+49	ተመክሮበትና	NC	1	<UNK|suf=ና>
+49	ታቅዶበት	VP	1	<UNK|suf=በት>
+49	የተደረገ	VREL	0	
+49	መሆኑ	AUX	0	
+49	፣	PUNC	0	
+49	ድርጊቱን	N	0	
+49	አደገኛ	ADJ	0	
+49	አዝማሚያ	N	0	
+49	ያለው	VREL	0	
+49	ያደርገዋል	V	0	
+49	ሲሉ	VP	0	
+49	ግምታቸውን	N	1	<UNK|noun|suf=ን>
+49	ሰጥተዋል	V	0	
+49	።	PUNC	0	
+50	ጊዜውን	N	1	<UNK|noun|suf=ን>
+50	የሚመጥን	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ን>
+50	አካሄድ	N	0	
+50	በመከተል	NP	0	
+50	ህዝቡ	N	0	
+50	መሪውን	N	1	<UNK|noun|suf=ን>
+50	ብቻ	ADV	0	
+50	ሳይሆን	VP	0	
+50	የመንግስቱን	NP	1	<UNK|noun|pre=የ|suf=ን>
+50	አይነት	N	0	
+50	ጭምር	N	0	
+50	እንዲመርጥ	VP	0	
+50	ቢደረግ	VP	1	<UNK|verb|pre=ቢ>
+50	የሚመሰረተው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+50	መንግስት	N	0	
+50	የህዝብ	NP	0	
+50	መንግስት	N	0	
+50	ለመሆኑ	NP	1	<UNK|noun|pre=ለ|suf=ኡ>
+50	ዋስትና	N	0	
+50	በመስጠት	NP	0	
+50	ያጸናዋል	V	1	<UNK|suf=ል>
+50	።	PUNC	0	
+51	ንቡረ	N	1	<UNK>
+51	እድ	N	0	
+51	ኤልያስ	N	1	<UNK>
+51	አብርሀ	N	0	
+51	በልኡካን	N	1	<UNK>
+51	ቡድኑ	N	0	
+51	ውስጥ	PREP	0	
+51	ተካተዋል	N	1	<UNK|suf=ል>
+51	እርቀ	N	1	<UNK>
+51	ሰላሙ	N	1	<UNK|noun|suf=ኡ>
+51	ሰፊ	ADJ	0	
+51	የአገልጋዮችና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+51	ምእመናን	N	0	
+51	ንቅናቄ	N	0	
+51	ሊደረግበት	V	1	<UNK|verb|pre=ሊ|suf=በት>
+51	ይገባል	V	0	
+51	በሰሜን	NP	0	
+51	አሜሪካ	N	0	
+51	በስደት	N	0	
+51	ከሚገኙት	VP	0	
+51	አባቶች	N	0	
+51	ጋራ	N	1	<UNK>
+51	የሚነጋገረው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+51	የቅዱስ	ADJ	0	
+51	ሲኖዶስ	N	0	
+51	ልኡክ	N	1	<UNK>
+51	ዛሬ	ADV	0	
+51	፣	PUNC	0	
+51	ህዳር	N	0	
+51	24	NUMCR	0	
+51	24	NUMCR	0	
+51	ቀን	N	0	
+51	2005	NUMCR	1	<UNK|num>
+51	2005	NUMCR	1	<UNK|num>
+51	አ	N	0	
+51	ም	N	1	<UNK>
+51	ማምሻውን	ADV	0	
+51	ወደዚያው	PRON	1	<UNK|adverb|pre=ወደ|suf=ው>
+51	አምርቷል	V	1	<UNK|suf=ል>
+51	።	PUNC	0	
+52	ፍጹም	ADJ	0	
+52	አንባገነናዊነት	N	1	<UNK|suf=ት>
+52	በሰፈነባቸው	NP	1	<UNK|pre=በ|suf=ባቸው>
+52	እንደ	PREP	0	
+52	ኢትዮጵያ	N	0	
+52	ባሉ	VP	0	
+52	ሀገሮች	N	0	
+52	፤	PUNC	0	
+52	ህግ	N	0	
+52	አውጭው	VP	1	<UNK|suf=ው>
+52	ህግ	N	0	
+52	አስፈጻሚውን	N	0	
+52	፣	PUNC	0	
+52	ህግ	N	0	
+52	አስፈጻሚው	N	0	
+52	ደግሞ	CONJ	0	
+52	ህግ	N	0	
+52	ተርጓሚውን	N	1	<UNK|suf=ን>
+52	እርስ	N	1	<UNK>
+52	በርስ	NP	1	<UNK|pre=በ>
+52	የሚቆጣጠሩበት	VREL	1	<UNK|pre=የ+ሚ|suf=በት>
+52	እና	CONJ	0	
+52	የሚያስተከክሉበት	VREL	1	<UNK|pre=የ+ሚ|suf=በት>
+52	አካሄድ	N	0	
+52	የለም	V	0	
+52	።	PUNC	0	
+53	የድርጅቱ	NP	0	
+53	ልሳን	N	0	
+53	የሆነውም	VREL	1	<UNK|verb|pre=የ|suf=ም>
+53	የኢትዮጵያ	NP	0	
+53	ድምጽ	N	0	
+53	ጋዜጣ	N	0	
+53	ተቋቁሞ	V	0	
+53	የፋሺስት	NP	1	<UNK|pre=የ|suf=ት>
+53	ኢጣሊያን	N	1	<UNK|suf=ን>
+53	የግፍ	NP	1	<UNK|noun|pre=የ>
+53	ወረራ	N	0	
+53	በማውገዝ	NP	1	<UNK|pre=በ+ማ>
+53	የኢትዮጵያ	NP	0	
+53	ህዝብ	N	0	
+53	ለነጻነቱ	NP	1	<UNK|noun|pre=ለ|suf=ኡ>
+53	የሚያደርገውን	VREL	0	
+53	ትግልና	NC	1	<UNK|noun|suf=ና>
+53	በአጠቃላይ	NP	0	
+53	የጥቁር	ADJ	1	<UNK|adjective|pre=የ>
+53	ህዝቦች	N	0	
+53	እንቅስቃሴን	N	0	
+53	የሚያወሱ	VREL	1	<UNK|pre=የ+ሚ>
+53	መረጃዎችን	N	0	
+53	በማቅረብ	NP	0	
+53	ረገድ	N	0	
+53	ከፍተኛ	ADJ	0	
+53	አስተዋጽኦ	N	1	<UNK|noun>
+53	ማበርከቱን	VN	0	
+53	በንግግራቸው	NP	1	<UNK|noun|pre=በ|suf=ኣቸው>
+53	ላይ	PREP	0	
+53	አመልክተዋል	V	0	
+53	።	PUNC	0	
+54	ይህ	PRON	0	
+54	ሀሳብ	N	0	
+54	የተገለጸው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+54	የአሁኑን	NP	1	<UNK|adverb|pre=የ|suf=ን>
+54	የኢትዮጵያ	NP	0	
+54	ህገ	N	1	<UNK|noun|suf=ኧ>
+54	መንግስት	N	0	
+54	ለማርቀቅ	NP	1	<UNK|pre=ለ+ማ>
+54	የተቋቋመው	VREL	0	
+54	የህገ	NP	1	<UNK|noun|pre=የ|suf=ኧ>
+54	መንግስት	N	0	
+54	ኮሚሽን	N	0	
+54	ሰብሳቢ	N	0	
+54	በነበሩት	NP	0	
+54	አቶ	ADJ	0	
+54	ክፍሌ	N	0	
+54	ወዳጆ	N	1	<UNK>
+54	ጳጉሜ	N	1	<UNK>
+54	በኮሚሽኑ	NP	0	
+54	39ኛ	NUMCR	1	<UNK|num>
+54	መደበኛ	ADJ	0	
+54	ጉባኤ	N	0	
+54	ላይ	PREP	0	
+54	ነው	AUX	0	
+54	።	PUNC	0	
+55	በአፍሪካ	NP	0	
+55	ህብረት	N	0	
+55	ሰነድ	N	0	
+55	ላይ	PREP	0	
+55	እንደሰፈረው	VP	1	<UNK|pre=እንደ|suf=ው>
+55	ከፍተኛ	ADJ	0	
+55	የሆኑ	VREL	0	
+55	ወንጀሎች	N	0	
+55	ሲፈጸሙ	VP	1	<UNK|verb|pre=ሲ|suf=ኡ>
+55	ህብረቱ	N	1	<UNK|noun|suf=ኡ>
+55	ጣልቃ	N	1	<UNK>
+55	እንደሚገባ	VP	0	
+55	መደንገጉ	N	1	<UNK>
+55	ይታወቃል	V	0	
+55	።	PUNC	0	
+56	ይህም	PRON	0	
+56	በአንጎላችን	N	1	<UNK>
+56	ውስጥ	PREP	0	
+56	ያለውን	VREL	0	
+56	የኦክስጅን	NP	1	<UNK|pre=የ|suf=ን>
+56	ክምችት	N	0	
+56	ይቀንሳል	V	1	<UNK|suf=ል>
+56	።	PUNC	0	
+57	በአማራ	NP	0	
+57	ክልል	N	0	
+57	በምስራቅ	NP	0	
+57	ጎጃም	N	0	
+57	ደብረ	N	1	<UNK>
+57	ማርቆስ	VN	1	<UNK|pre=ማ>
+57	ከተማ	N	0	
+57	ውስጥ	PREP	0	
+57	ሰኔ	N	0	
+57	8	NUMCR	0	
+57	ቀን	N	0	
+57	2007	NUMCR	1	<UNK|num>
+57	አ	N	0	
+57	ም	N	1	<UNK>
+57	የተገደለው	VREL	1	<UNK|pre=የ|suf=ው>
+57	የሰማያዊ	NP	1	<UNK|adjective|pre=የ>
+57	ፓርቲ	N	0	
+57	የዞን	NP	0	
+57	አመራርና	NC	0	
+57	የህግ	NP	0	
+57	ባለሙያው	N	0	
+57	የአቶ	NP	0	
+57	ሳሙኤል	N	0	
+57	አወቀ	N	0	
+57	ገዳይ	V	1	<UNK>
+57	ነው	AUX	0	
+57	የተባለ	VREL	0	
+57	ግለሰብ	N	1	<UNK|noun>
+57	፣	PUNC	0	
+57	በ19	NUMP	0	
+57	አመታት	N	0	
+57	ጽኑ	N	1	<UNK>
+57	እስራት	N	0	
+57	እንዲቀጣ	VP	1	<UNK|pre=እንዲ>
+57	ሰኔ	N	0	
+57	25	NUMCR	0	
+57	ቀን	N	0	
+57	2007	NUMCR	1	<UNK|num>
+57	አ	N	0	
+57	ም	N	1	<UNK>
+57	ፍርድ	N	0	
+57	ተሰጠ	V	0	
+57	።	PUNC	0	
+58	በጂቡቲ	NP	1	<UNK|pre=በ>
+58	በኮሮና	NPC	1	<UNK|pre=በ|suf=ና>
+58	ቫይረስ	N	0	
+58	የተያዘ	NP	1	<UNK|pre=የ>
+58	ሰው	N	0	
+58	ተገኘ	V	0	
+58	በቫይረሱ	NP	0	
+58	የተያዘው	VREL	0	
+58	ግለሰብ	N	1	<UNK|noun>
+58	ከአራት	NUMP	0	
+58	ቀን	N	0	
+58	በፊት	PREP	0	
+58	ጂቡቲ	N	1	<UNK>
+58	የደረሰ	VREL	0	
+58	ስፔናዊው	ADJ	1	<UNK|pre=ስ|suf=ው>
+58	ግለሰብ	N	1	<UNK|noun>
+58	ሲሆን	VP	0	
+58	ከጂቡቲ	NP	1	<UNK|pre=ከ>
+58	ዜጋ	N	0	
+58	ጋር	PREP	0	
+58	እንዳልተገናኘ	N	1	<UNK>
+58	የሀገሪቱ	NP	0	
+58	ጤና	N	0	
+58	ሚኒስቴር	N	0	
+58	አስታውቋል	V	0	
+58	።	PUNC	0	
+59	ነገር	N	0	
+59	ግን	CONJ	0	
+59	በወርቅ	NP	1	<UNK|noun|pre=በ>
+59	ሜዳሊያ	N	1	<UNK>
+59	ያሰብነውን	VN	1	<UNK|suf=ን>
+59	ያህል	V	0	
+59	አላሳካንም	V	1	<UNK|suf=ም>
+59	፤	PUNC	0	
+59	በዚህም	PRONP	0	
+59	በጣም	ADJ	0	
+59	አዝነናል	N	1	<UNK|suf=ል>
+59	አሰልጣኞች	N	0	
+59	፤	PUNC	0	
+59	በሪዮ	NP	1	<UNK|pre=በ>
+59	ኦሎምፒክ	N	1	<UNK|suf=ክ>
+59	የተሳተፉ	VREL	0	
+59	ኦሎምፒያኖች	N	1	<UNK|suf=ች>
+59	በዘመናዊ	ADJP	0	
+59	ስልጠና	N	0	
+59	ያለፉ	VREL	1	<UNK|verb|pre=የ|suf=ኡ>
+59	፣	PUNC	0	
+59	የብቃት	NP	0	
+59	ችግር	N	0	
+59	የሌለባቸውና	NPC	1	<UNK|pre=የ|suf=ና>
+59	በቡድን	NP	0	
+59	ስራ	N	0	
+59	ውጤታማ	N	0	
+59	ነበሩ	V	0	
+59	ብለዋቸዋል	N	1	<UNK|pre=ብ|suf=ል>
+59	።	PUNC	0	
+60	በአገር	NP	0	
+60	ውስጥ	PREP	0	
+60	የሚሰጠው	VREL	0	
+60	የህክምና	NP	0	
+60	አገልግሎት	N	0	
+60	ጥራት	N	0	
+60	ላይ	PREP	0	
+60	ችግር	N	0	
+60	መኖሩ	VN	0	
+60	ቢነገርም	VP	1	<UNK|verb|pre=ቢ|suf=ም>
+60	የተሻለና	NPC	1	<UNK|pre=የ|suf=ና>
+60	ደረጃውን	N	0	
+60	የጠበቀ	VREL	0	
+60	አገልግሎት	N	0	
+60	የሚሰጡ	VREL	0	
+60	ተቋማት	N	0	
+60	መኖራቸውም	N	1	<UNK|noun|suf=ም>
+60	ይወሳል	V	1	<UNK|suf=ል>
+60	።	PUNC	0	
+61	የሚፈቀደው	VP	0	
+61	ጊዜ	N	0	
+61	ርዝማኔም	NC	1	<UNK|suf=ም>
+61	ሰዎች	N	0	
+61	በፖለቲካዊ	ADJP	0	
+61	፣	PUNC	0	
+61	በኢንዱስትሪ	NP	0	
+61	፣	PUNC	0	
+61	በሳይንሳዊና	N	1	<UNK>
+61	በህክምና	NP	0	
+61	ግኝቶች	N	0	
+61	ከፍተኛ	ADJ	0	
+61	ነው	AUX	0	
+61	ብለው	VP	0	
+61	የሚያስቡት	N	1	<UNK>
+61	ደረጃ	N	0	
+61	ላይ	PREP	0	
+61	እንዲደርሱ	VP	1	<UNK|verb|pre=እንዲ|suf=ኡ>
+61	የሚያስችል	VREL	0	
+61	መሆን	VN	0	
+61	ነበረበት	V	1	<UNK|verb|suf=በት>
+61	።	PUNC	0	
+62	በሁሉም	PRONP	0	
+62	አካባቢና	NC	0	
+62	መንደሮች	N	1	<UNK|noun|suf=ኦች>
+62	በታጋይ	NP	1	<UNK|noun|pre=በ>
+62	መለስ	N	0	
+62	ዜናዊ	N	0	
+62	ስም	N	0	
+62	የተሰየሙ	NP	1	<UNK|pre=የ>
+62	ፓርኮች	N	0	
+62	የአረንጓዴ	NP	1	<UNK|pre=የ>
+62	ልማት	N	0	
+62	ተምሳሌት	N	1	<UNK|suf=ት>
+62	ሆነው	V	0	
+62	እያገለገሉ	V	0	
+62	መሆናቸውን	VN	0	
+62	የማእከላዊ	ADJP	0	
+62	ኮሚቴው	N	0	
+62	መግለጫ	N	0	
+62	አመልክቷል	V	0	
+62	።	PUNC	0	
+63	ለሁሉም	PRONP	0	
+63	ለመንፈሳዊያኑ	NP	1	<UNK|pre=ለ>
+63	መልካም	ADJ	0	
+63	በአል	N	0	
+63	፣	PUNC	0	
+63	ለስጋዊያን	NP	1	<UNK|pre=ለ+ስ|suf=ን>
+63	ደግሞ	CONJ	0	
+63	መልካም	ADJ	0	
+63	የዋንጫ	NP	1	<UNK|noun|pre=የ>
+63	ልቅለቃና	NC	1	<UNK|pre=ል|suf=ና>
+63	የድሰቃ	NP	1	<UNK|pre=የ>
+63	ጊዜ	N	0	
+63	ይሁንላችሁ	V	1	<UNK|suf=ችሁ>
+63	።	PUNC	0	
+64	ከዚህ	PRONP	0	
+64	ይልቅ	ADJ	0	
+64	ከጥልቅ	NP	1	<UNK|pre=ከ>
+64	አክብሮትና	NC	1	<UNK|suf=ና>
+64	አድናቆት	N	0	
+64	የሚመነጭ	VREL	1	<UNK|pre=የ+ሚ>
+64	ነው	AUX	0	
+64	።	PUNC	0	
+65	በእነ	PRONP	1	<UNK|other|pre=በ>
+65	አቶ	ADJ	0	
+65	በረከት	N	0	
+65	ስምኦን	N	1	<UNK|pre=ስ|suf=ን>
+65	፣	PUNC	0	
+65	በአቶ	NP	0	
+65	አዲሱ	ADJ	0	
+65	ለገሰና	NPC	1	<UNK|pre=ለ|suf=ና>
+65	በአቶ	NP	0	
+65	ህላዊ	N	1	<UNK>
+65	ዬሴፍ	N	1	<UNK>
+65	ይደገፋል	V	1	<UNK|suf=ል>
+65	ከሚባለው	VP	1	<UNK|verb|pre=ከ+ሚ|suf=ው>
+65	የአቶ	NP	0	
+65	አለምነው	N	1	<UNK|suf=ው>
+65	ቡድን	N	0	
+65	በተጨማሪ	NP	0	
+65	ከሁለቱ	NUMP	0	
+65	ውጭ	N	0	
+65	የቆሙት	VREL	1	<UNK|verb|pre=የ|suf=ት>
+65	እነ	PRON	1	<UNK|other>
+65	ደመቀ	N	0	
+65	መኮንን	N	0	
+65	ናቸው	V	0	
+65	።	PUNC	0	
+66	በከተማ	NP	0	
+66	በአነስተኛና	NPC	0	
+66	ጥቃቅን	N	1	<UNK|suf=ን>
+66	ተቋማት	N	0	
+66	መስኮች	N	0	
+66	በመልካም	ADJP	0	
+66	ተሞክሮነት	N	1	<UNK|suf=ት>
+66	የሚወሰድ	VREL	1	<UNK|pre=የ+ሚ>
+66	ሆኖ	AUX	0	
+66	ተመዝግቧል	V	0	
+66	።	PUNC	0	
+67	ማንጠልጠያዎቻቸውም	ADV	1	<UNK|pre=ማ|suf=ም>
+67	ከወርቅ	NP	1	<UNK|noun|pre=ከ>
+67	የተሰሩ	VP	0	
+67	ይሁኑ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+67	።	PUNC	0	
+68	ስለሆነም	CONJ	0	
+68	ያለምክንያት	N	1	<UNK|suf=ያት>
+68	ተገደሉ	V	1	<UNK>
+68	።	PUNC	0	
+69	ችግሩም	NC	1	<UNK|noun|suf=ም>
+69	ዛሬም	NP	0	
+69	እልባት	N	0	
+69	ያላገኘ	N	1	<UNK>
+69	መሆኑ	VN	0	
+69	ይታወቃል	V	0	
+69	።	PUNC	0	
+70	የመግቢያውን	NP	1	<UNK|noun|pre=የ|suf=ን>
+70	ሰአት	N	0	
+70	አክብሮ	N	1	<UNK>
+70	ስራ	N	0	
+70	የገባ	VREL	1	<UNK|verb|pre=የ>
+70	ሁሉ	PRON	0	
+70	በስራ	NP	0	
+70	ገበታው	N	1	<UNK|noun|suf=ው>
+70	ላይ	PREP	0	
+70	ሆኖ	VP	0	
+70	ብዙ	ADJ	0	
+70	ውጤት	N	0	
+70	ያስገኛል	V	0	
+70	ብለን	VN	1	<UNK|verb|suf=ን>
+70	ሙሉ	ADJ	0	
+70	በሙሉ	ADJP	0	
+70	ባናረጋግጥም	N	1	<UNK|suf=ም>
+70	/	PUNC	0	
+70	ከገባ	VP	1	<UNK|verb|pre=ከ>
+70	በኋላ	PREP	0	
+70	ሊለግም	VP	1	<UNK|pre=ሊ|suf=ም>
+70	ይችላልና	V	1	<UNK>
+70	/	PUNC	0	
+70	ጥሩ	ADJ	0	
+70	ተቆጣጣሪ	N	1	<UNK>
+70	ገምጋሚ	N	1	<UNK>
+70	ካገኘ	VP	0	
+70	ብዙ	ADJ	0	
+70	ሊያመርት	N	1	<UNK|pre=ሊ|suf=ት>
+70	እንደሚችል	VP	0	
+70	ይታመናል	V	1	<UNK|suf=ል>
+70	።	PUNC	0	
+71	ስልጣን	N	0	
+71	እንዴትና	NC	1	<UNK|adverb|suf=ና>
+71	ለምን	PRONP	1	<UNK|other|pre=ለ>
+71	እንደሚያዝና	VPC	1	<UNK|verb|pre=እንደ+ሚ|suf=ና>
+71	ወሰኑንም	V	1	<UNK|verb|suf=ም>
+71	ያሳውቃል	V	1	<UNK|suf=ል>
+71	።	PUNC	0	
+72	ሰነፍ	N	1	<UNK>
+72	ሰው	N	0	
+72	ይመኛል	V	1	<UNK|suf=ል>
+72	፤	PUNC	0	
+72	ነገር	N	0	
+72	ግን	CONJ	0	
+72	ምንም	PRON	0	
+72	አያገኝም	V	1	<UNK|verb|pre=አይ|suf=ም>
+72	፤	PUNC	0	
+72	ትጉ	N	1	<UNK>
+72	ሰው	N	0	
+72	ግን	CONJ	0	
+72	በሚገባ	VP	0	
+72	ይጠግባል	V	1	<UNK|suf=ል>
+72	።	PUNC	0	
+73	የምንሰጠው	VREL	1	<UNK|verb|pre=የ+ም+ን|suf=ው>
+73	መፍትሄም	NC	1	<UNK|noun|suf=ም>
+73	የ	N	1	<UNK>
+73	ከአንገት	NP	1	<UNK|noun|pre=ከ>
+73	በላይ	PREP	0	
+73	መሆን	VN	0	
+73	የለበትም	V	1	<UNK|verb|suf=ም>
+73	።	PUNC	0	
+74	አንድነትን	N	1	<UNK|noun|suf=ን>
+74	መምራት	N	1	<UNK|suf=ት>
+74	አይችሉም	V	1	<UNK|verb|pre=አይ|suf=ም>
+74	ሲል	VP	0	
+74	ውሳኔ	N	0	
+74	ያስተላለፈባቸው	VP	1	<UNK|suf=ባቸው>
+74	የእነ	PRON	1	<UNK|other|pre=የ>
+74	አቶ	ADJ	0	
+74	በላይ	NP	0	
+74	ካቢኔ	N	0	
+74	አባልና	NC	0	
+74	የፓርቲው	NP	0	
+74	የህዝብ	NP	0	
+74	ግንኙነት	N	0	
+74	ምክትል	ADJ	0	
+74	ሀላፊ	N	0	
+74	የነበሩት	VREL	0	
+74	አቶ	ADJ	0	
+74	አስራት	N	0	
+74	አብርሀ	N	0	
+74	በበኩላቸው	NP	0	
+74	፤	PUNC	0	
+74	በነገው	NP	0	
+74	እለት	N	0	
+74	ሊያከናውኑ	VP	1	<UNK|pre=ሊ>
+74	አቅደው	V	1	<UNK|suf=ው>
+74	የነበረው	VREL	0	
+74	ሰላማዊ	ADJ	0	
+74	ሰልፍ	N	0	
+74	አመራሩ	N	1	<UNK|noun|suf=ኡ>
+74	እውቅና	N	0	
+74	በመነፈጉ	NP	1	<UNK|pre=በ>
+74	መሰረዙን	VN	0	
+74	ጠቁመው	V	0	
+74	፤	PUNC	0	
+74	የአቶ	NP	0	
+74	በላይ	PREP	0	
+74	ስራ	N	0	
+74	አስፈጻሚ	N	0	
+74	በፓርቲው	NP	1	<UNK|noun|pre=በ|suf=ው>
+74	ጉዳይ	N	0	
+74	በቀጣይ	ADV	0	
+74	እንደሚመክር	VP	1	<UNK|pre=እንደ+ሚ>
+74	አስታውቀዋል	V	0	
+74	።	PUNC	0	
+75	ይሄንኑ	N	1	<UNK>
+75	ሙከራዬን	N	1	<UNK|noun|suf=ን>
+75	ለቤተሰቦቼ	NP	1	<UNK|noun|pre=ለ|suf=ኤ>
+75	ለማስረዳት	NP	1	<UNK|pre=ለ+ማ|suf=ት>
+75	ጥሬአልተሳካልኝም	N	1	<UNK|suf=ም>
+75	።	PUNC	0	
+76	ምንም	PRON	0	
+76	እንኳ	UNC	0	
+76	የሆቴሎቹን	NP	1	<UNK|noun|pre=የ|suf=ን>
+76	ያህል	UNC	0	
+76	ከፍተኛ	ADJ	0	
+76	የሰው	NP	0	
+76	ይል	VP	1	<UNK|verb|pre=ይ>
+76	ባይኖራቸውም	V	1	<UNK|suf=ም>
+76	፣	PUNC	0	
+76	አስጎብኚ	ADJ	0	
+76	ድርጅቶችም	NC	0	
+76	የእዳ	NP	0	
+76	ክፍያ	N	0	
+76	ማራዘሚያ	VN	0	
+76	የሚጠይቁት	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ት>
+76	በአሁኑ	NP	0	
+76	ወቅት	N	0	
+76	ምንም	PRON	0	
+76	አይነት	N	0	
+76	ገቢ	N	0	
+76	እያገኙ	N	1	<UNK>
+76	እንዳልሆነ	VP	0	
+76	ተጠቁሟል	V	0	
+76	።	PUNC	0	
+77	አሮጊቷ	N	1	<UNK>
+77	ከሁለት	NUMP	0	
+77	አስርት	N	1	<UNK|suf=ት>
+77	አመታት	N	0	
+77	በፊት	PREP	0	
+77	ነበር	AUX	0	
+77	ይህን	PRON	0	
+77	አይነት	N	0	
+77	ያአኗኗር	N	1	<UNK>
+77	ስልት	N	0	
+77	ይከተሉ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+77	የነበረው	VREL	0	
+77	ነገር	N	0	
+77	ግን	CONJ	0	
+77	ይህ	PRON	0	
+77	የኑሮ	NP	0	
+77	ሂደት	N	0	
+77	ተቀይሯል	N	1	<UNK|suf=ል>
+77	ብለህ	N	1	<UNK>
+77	ካሰብክ	N	1	<UNK>
+77	መሳሳትህን	VN	1	<UNK|suf=ን>
+77	እነግርሀለሁ	V	1	<UNK|suf=ሁ>
+77	።	PUNC	0	
+78	ይሁንንና	N	1	<UNK>
+78	የምግብ	NP	0	
+78	የልብስና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+78	የውሀ	NP	0	
+78	እጥረት	N	0	
+78	በመኖሩ	NP	0	
+78	ተፈናቃዮቹን	N	1	<UNK|suf=ን>
+78	ለማቆየት	NP	0	
+78	ችግር	N	0	
+78	መግጠሙን	N	1	<UNK|suf=ን>
+78	ልሳነ	ADJ	1	<UNK|pre=ል>
+78	ግፏን	N	1	<UNK|noun|suf=ን>
+78	ገልጿል	V	0	
+78	።	PUNC	0	
+79	ጃንሆይ	N	1	<UNK>
+79	ይህም	PRON	0	
+79	አላረካቸውም	V	1	<UNK|suf=ም>
+79	።	PUNC	0	
+80	ከፓርላማ	NP	1	<UNK|noun|pre=ከ>
+80	ውጪ	N	0	
+80	ባለው	VP	0	
+80	የመንግስት	NP	0	
+80	መዋቅር	N	0	
+80	፣	PUNC	0	
+80	ገዢው	PRON	0	
+80	ፓርቲ	N	0	
+80	የህዝብን	NP	0	
+80	የልብ	NP	0	
+80	ትርታ	N	1	<UNK|suf=ታ>
+80	እና	CONJ	0	
+80	ጥያቄዎች	N	0	
+80	ሊያገኝ	VP	0	
+80	የሚችልባቸው	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ባቸው>
+80	የተለያዩ	VREL	0	
+80	መዋቅሮች	N	0	
+80	እንዳሉት	VP	0	
+80	ይታወቃል	V	0	
+80	።	PUNC	0	
+81	አቤት	N	1	<UNK|suf=ት>
+81	የቪላቸው	VREL	1	<UNK|pre=የ|suf=ቸው>
+81	ውበት	N	1	<UNK|noun>
+81	።	PUNC	0	
+82	/	PUNC	0	
+82	ምእራፍ	N	0	
+82	ዘአርያም	V	1	<UNK|suf=ም>
+82	/	PUNC	0	
+82	ንግስት	ADJ	0	
+82	እሌኒ	N	1	<UNK>
+82	የእጣን	NP	1	<UNK|noun|pre=የ|suf=ን>
+82	ጢስ	N	1	<UNK>
+82	ያመለከተውን	N	1	<UNK|suf=ን>
+82	ስፍራ	N	0	
+82	ወዲያው	VP	1	<UNK|suf=ው>
+82	መስከረም	N	0	
+82	16	NUMCR	0	
+82	ቀን	N	0	
+82	ማስቆፈር	VN	1	<UNK|pre=ማ>
+82	ጀመረች::	N	1	<UNK>
+82	በብዙ	ADJP	0	
+82	ድካም	N	0	
+82	በብዙ	ADJP	0	
+82	ጥረት	N	0	
+82	በተፋጠነ	NP	1	<UNK|pre=በ>
+82	ቁፋሮ	N	0	
+82	መስቀሉ	N	1	<UNK|noun|suf=ኡ>
+82	መጋቢት	N	0	
+82	10	NUMCR	0	
+82	ቀን	N	0	
+82	ተገኘ	V	0	
+82	።	PUNC	0	
+83	ይህ	PRON	0	
+83	ብቻ	ADV	0	
+83	ሳይሆን	AUX	0	
+83	፣	PUNC	0	
+83	በየመን	NP	1	<UNK|noun|pre=በ>
+83	ውስጥ	PREP	0	
+83	እነሱ	PRON	1	<UNK|other>
+83	የሚቆጣጠሩት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+83	ወይም	CONJ	0	
+83	ለነሱ	PRONP	1	<UNK|other|pre=ለ>
+83	ታማኝ	ADJ	0	
+83	ያልሆነ	VREL	0	
+83	መንግስት	N	0	
+83	እንዳይመሰረት	N	1	<UNK|suf=ት>
+83	እጅግ	ADV	0	
+83	ይሰጋሉ	V	1	<UNK>
+83	።	PUNC	0	
+84	ይሁን	NP	0	
+84	እንጂ	CONJ	0	
+84	አምና	ADV	0	
+84	የተመዘገበው	VREL	0	
+84	ገቢ	N	0	
+84	ከ2007	NUMCR	1	<UNK|num>
+84	አ	N	0	
+84	ም	N	1	<UNK>
+84	ከተመዘገበውም	VPC	1	<UNK|pre=ከ|suf=ም>
+84	ያነሰ	VREL	0	
+84	ነበር	AUX	0	
+84	።	PUNC	0	
+85	ሊያጠፏቸው	VP	1	<UNK|pre=ሊ|suf=ቸው>
+85	የቻሉት	VREL	0	
+85	በዚህ	ADJ	0	
+85	ምክንያት	N	0	
+85	ነው	AUX	0	
+85	።	PUNC	0	
+86	በፊት	PREP	0	
+86	የነበረህን	VREL	1	<UNK|pre=የ|suf=ን>
+86	አስተሳሰብ	N	0	
+86	፣	PUNC	0	
+86	ንግግርና	NC	1	<UNK|noun|suf=ና>
+86	ጠባይ	N	1	<UNK>
+86	ቀስ	N	1	<UNK>
+86	በቀስ	NP	1	<UNK|pre=በ>
+86	መለወጥ	VN	0	
+86	የጀመርከው	VREL	1	<UNK|pre=የ|suf=ው>
+86	የመጽሀፍ	NP	0	
+86	ቅዱስን	ADJ	1	<UNK|adjective|suf=ን>
+86	መሰረታዊ	ADJ	0	
+86	ስርአቶች	N	1	<UNK|noun|suf=ኦች>
+86	በህይወትህ	NP	1	<UNK|noun|pre=በ|suf=ህ>
+86	ውስጥ	PREP	0	
+86	ተግባራዊ	ADJ	0	
+86	ማድረግን	N	1	<UNK|noun|suf=ን>
+86	ስትማር	V	1	<UNK|verb|pre=ስ+ት>
+86	ነበር	AUX	0	
+86	።	PUNC	0	
+87	ሁለተኛ	NUMOR	0	
+87	ትምህርት	N	0	
+87	መክሊታዊ	V	1	<UNK>
+87	ነው	AUX	0	
+87	፤	PUNC	0	
+87	ማለት	VN	0	
+87	ሰው	N	0	
+87	በተፈጥሮው	NP	1	<UNK|noun|pre=በ|suf=ው>
+87	ዝንባሌ	N	1	<UNK>
+87	መሰረት	N	0	
+87	አንድ	NUMCR	0	
+87	ሀብት	N	0	
+87	፤	PUNC	0	
+87	ጥሪ	N	0	
+87	፤	PUNC	0	
+87	ወይም	CONJ	0	
+87	መክሊት	N	1	<UNK|suf=ት>
+87	አለው	V	0	
+87	፤	PUNC	0	
+87	በዚህ	PRONP	0	
+87	መክሊት	N	1	<UNK|suf=ት>
+87	መሪነት	N	1	<UNK|suf=ት>
+87	በማህበራዊ	ADJP	1	<UNK|adjective|pre=በ>
+87	ኑሮ	N	0	
+87	ውስት	N	1	<UNK|suf=ት>
+87	ተከፋፍለው	VP	1	<UNK|suf=ው>
+87	ከሚገኙት	VP	0	
+87	ስራዎች	N	0	
+87	ላንዱ	NUMP	1	<UNK|other|pre=ለ|suf=ኡ>
+87	መሰልጠን	N	1	<UNK|suf=ን>
+87	መዘጋጀት	VN	0	
+87	አለበት	V	0	
+87	።	PUNC	0	
+88	ይህ	PRON	0	
+88	በጎልጉል	NP	1	<UNK|pre=በ|suf=ል>
+88	የድረገጽ	NP	1	<UNK|pre=የ>
+88	ጋዜጣ	N	0	
+88	በ	PREP	0	
+88	የኔ	PRON	1	<UNK|other|pre=የ>
+88	ሀሳብ	N	0	
+88	አምድ	N	1	<UNK>
+88	የታተመ	NP	1	<UNK|pre=የ>
+88	ጽሁፍ	N	1	<UNK|noun>
+88	የጎልጉል	NP	1	<UNK|pre=የ|suf=ል>
+88	የድረገጽ	NP	1	<UNK|pre=የ>
+88	ጋዜጣ	N	0	
+88	አቋም	N	0	
+88	ሳይሆን	VP	0	
+88	የጸሀፊው	NP	1	<UNK|noun|pre=የ|suf=ው>
+88	ነው	AUX	0	
+88	።	PUNC	0	
+89	ማንኛውም	PRON	0	
+89	የትግሉ	NP	1	<UNK|noun|pre=የ|suf=ኡ>
+89	እንቅስቃሴ	N	0	
+89	፤	PUNC	0	
+89	በመሳተፍ	NP	0	
+89	ተወዳድሮ	N	1	<UNK>
+89	ለማቸነፍ	VP	1	<UNK|pre=ለ+ማ>
+89	ሳይሆን	AUX	0	
+89	፤	PUNC	0	
+89	የውድድሩን	NP	1	<UNK|noun|pre=የ|suf=ን>
+89	መድረክ	N	0	
+89	፤	PUNC	0	
+89	ህዝቡን	N	0	
+89	ለመድረሻና	NPC	1	<UNK|pre=ለ|suf=ና>
+89	ለመቀስቀሻ	NP	1	<UNK|pre=ለ>
+89	ለመጠቀም	NP	0	
+89	ነው	AUX	0	
+89	።	PUNC	0	
+90	ኤክሳይዝ	N	1	<UNK>
+90	ታክስ	N	0	
+90	ለምን	ADV	1	<UNK|other|pre=ለ>
+90	እንደሚጣል	VP	1	<UNK|pre=እንደ+ሚ|suf=ል>
+90	ከሚያስገነዝቡ	VP	1	<UNK|pre=ከ+ሚ>
+90	መረጃዎች	N	0	
+90	መረዳት	VN	0	
+90	እንደሚቻለው	VP	1	<UNK|verb|pre=እንደ+ሚ|suf=ው>
+90	የቅንጦትና	NPC	1	<UNK|pre=የ|suf=ና>
+90	መሰረታዊ	ADJ	0	
+90	በመሆናቸው	NP	0	
+90	ምክንያት	N	0	
+90	የገበያ	NP	0	
+90	ፍላጎታቸው	N	1	<UNK|noun|suf=ኣቸው>
+90	በማይቀንስ	NP	1	<UNK|pre=በ+ማ>
+90	እቃዎች	N	0	
+90	ላይ	PREP	0	
+90	፣	PUNC	0	
+90	እንዲሁም	PRONP	0	
+90	የህብረተሰቡን	NP	1	<UNK|noun|pre=የ|suf=ን>
+90	ጤንነት	N	0	
+90	የሚጎዱና	VPC	1	<UNK|pre=የ+ሚ|suf=ና>
+90	ማህበራዊ	ADJ	0	
+90	ችግር	N	0	
+90	የሚያስከትሉ	VREL	1	<UNK|pre=የ+ሚ>
+90	እቃዎችን	N	0	
+90	አጠቃቀም	N	0	
+90	ለመቀነስ	NP	0	
+90	ሲባል	VP	0	
+90	የሚጣል	VREL	1	<UNK|pre=የ+ሚ|suf=ል>
+90	ነው	AUX	0	
+90	።	PUNC	0	
+91	ሀሙስ	N	0	
+91	፣	PUNC	0	
+91	ነሀሴ	N	0	
+91	9	NUMCR	0	
+91	ቀን	N	0	
+91	2011	NUMCR	1	<UNK|num>
+91	አ	N	0	
+91	ም	N	1	<UNK>
+91	ለምርቃት	N	1	<UNK>
+91	የበቁት	VREL	0	
+91	ሁለት	NUMCR	0	
+91	ማምረቻዎች	N	1	<UNK|pre=ማ|suf=ዎች>
+91	ትኩረት	N	0	
+91	ስበዋል	N	1	<UNK|pre=ስ|suf=ል>
+91	።	PUNC	0	
+92	ሀሎ	N	1	<UNK>
+92	፣	PUNC	0	
+92	መኩሪያ	N	0	
+92	ብሎ	VP	0	
+92	በተጣራ	NP	1	<UNK|pre=በ>
+92	ጊዜ	N	0	
+92	ብቻ	ADV	0	
+92	በድምጹ	NP	1	<UNK|noun|pre=በ|suf=ኡ>
+92	አወቁት	V	1	<UNK>
+92	።	PUNC	0	
+93	እነዚህ	PRON	0	
+93	ወገኖቻችን	N	0	
+93	ህይወታቸውን	N	1	<UNK|noun|suf=ን>
+93	ሳይቀር	VP	1	<UNK|verb|pre=ሳይ>
+93	ሲገብሩ	VP	1	<UNK|pre=ሲ>
+93	በየቀኑ	NP	0	
+93	እየሰማንና	NC	1	<UNK|suf=ና>
+93	እያየን	N	1	<UNK|suf=ን>
+93	ነው	AUX	0	
+93	።	PUNC	0	
+94	በርግጥ	PRONP	1	<UNK|adverb|pre=በ>
+94	ቤት	N	0	
+94	ውስጥ	PREP	0	
+94	ሁለት	NUMCR	0	
+94	በመገራት	NP	1	<UNK|pre=በ|suf=ት>
+94	ላይ	PREP	0	
+94	ያሉ	VREL	0	
+94	እና	CONJ	0	
+94	አንድ	NUMCR	0	
+94	የተገራ	NP	1	<UNK|pre=የ>
+94	ፈረስ	N	1	<UNK|noun>
+94	ነበራቸው	V	1	<UNK>
+94	፤	PUNC	0	
+94	ይሄ	PRON	1	<UNK|other>
+94	ፈረስ	N	1	<UNK|noun>
+94	ሰጋር	N	1	<UNK>
+94	ቢሆንም	VP	0	
+94	ቀዝቃዛ	N	1	<UNK>
+94	ስለሆነ	VP	0	
+94	አይኮሩበትም	N	1	<UNK|suf=ም>
+94	በወጣቶች	NP	0	
+94	ላይ	PREP	0	
+94	የነበራቸው	VREL	0	
+94	ተስፋ	N	0	
+94	ደግሞ	PREP	0	
+94	ሲገሩ	VP	1	<UNK|pre=ሲ>
+94	አይተው	V	1	<UNK|verb|suf=ው>
+94	ተሞጠጠ	V	1	<UNK>
+94	።	PUNC	0	
+95	ትርጓሜውም	N	1	<UNK|suf=ም>
+95	በችግር	NP	0	
+95	ጊዜ	N	0	
+95	ተራዳኢ	N	1	<UNK>
+95	በሀዘን	NP	1	<UNK|pre=በ|suf=ን>
+95	ጊዜ	N	0	
+95	አጽናኝ	N	1	<UNK|suf=ኝ>
+95	መዘንጋት	N	1	<UNK|suf=ት>
+95	ላለበት	NP	1	<UNK|verb|pre=ለ|suf=በት>
+95	ልብ	N	1	<UNK|noun>
+95	አስተዋሽ	N	1	<UNK|suf=ሽ>
+95	በአላውያን	NP	1	<UNK|pre=በ|suf=ን>
+95	ፊት	N	0	
+95	ተከራካሪ	N	1	<UNK>
+95	ጠበቃ	N	1	<UNK|noun>
+95	ማለት	V	0	
+95	ነው	AUX	0	
+95	።	PUNC	0	
+96	ማንነትን	N	1	<UNK|noun|suf=ን>
+96	ከማወቅ	NP	1	<UNK|noun|pre=ከ>
+96	አኳያ	N	0	
+96	የተለያዩ	VREL	0	
+96	ፍላጎቶችና	NC	1	<UNK|noun|suf=ና>
+96	ጥቅሞችን	N	1	<UNK|noun|suf=ን>
+96	መለየት	VN	0	
+96	ያስፈልጋል	V	0	
+96	።	PUNC	0	
+97	ቢሆንም	VP	0	
+97	ግን	CONJ	0	
+97	የእኛ	PRON	1	<UNK|other|pre=የ>
+97	ሰዎች	N	0	
+97	ሳያጉረመርሙ	N	1	<UNK>
+97	አንዳንዴም	ADV	1	<UNK|other|suf=ም>
+97	በደስታ	NP	0	
+97	ይሰሩታል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+97	።	PUNC	0	
+98	እነኚህ	N	1	<UNK|suf=ህ>
+98	ሰዎች	N	0	
+98	እንዲህ	VP	1	<UNK|adverb>
+98	የሚሉት	VN	0	
+98	የሆነ	VREL	0	
+98	የሚያውቁት	N	1	<UNK>
+98	ነገር	N	0	
+98	ቢኖር	VP	1	<UNK|verb|pre=ቢ>
+98	ነው	AUX	0	
+98	!	PUNC	0	
+99	በዩሮ	NP	0	
+99	ምንዛሪ	N	0	
+99	መውረድ	N	1	<UNK>
+99	ሌላም	ADJ	1	<UNK|adjective|suf=ም>
+99	ተጽእኖ	N	1	<UNK|noun>
+99	እንዳለው	VP	0	
+99	የሚያስረዱት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+99	እኚሁ	ADJ	1	<UNK|suf=ሁ>
+99	ላፊ	N	1	<UNK>
+99	፣	PUNC	0	
+99	በዩሮ	NP	0	
+99	ምንዛሪ	N	0	
+99	የተጎዱ	VREL	0	
+99	ላኪዎች	N	0	
+99	ሊፈጽሟቸው	VP	1	<UNK|pre=ሊ|suf=ቸው>
+99	የሚገቡ	VREL	0	
+99	ስምምቶችን	N	1	<UNK|pre=ስ|suf=ችን>
+99	ላይፈጽሙ	N	1	<UNK>
+99	ይችላሉ	V	0	
+99	ብለዋል	V	0	
+99	።	PUNC	0	
+100	የሰባት	NUMP	0	
+100	አመት	N	0	
+100	ልጅ	N	0	
+100	ሳለሁ	V	1	<UNK|suf=ሁ>
+100	አንድ	NUMCR	0	
+100	አሰቃቂ	N	1	<UNK>
+100	ነገር	N	0	
+100	ገጠመኝ	V	1	<UNK|suf=ኝ>
+100	።	PUNC	0	
+101	ሁለተኛ	NUMOR	0	
+101	ህዝብ	N	0	
+101	መንግስት	N	0	
+101	ላይ	PREP	0	
+101	ያጣውን	N	1	<UNK|suf=ን>
+101	ኮንፊደንስ	N	1	<UNK>
+101	እየገነባ	N	1	<UNK>
+101	ይሄዳል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+101	።	PUNC	0	
+102	ይህ	PRON	0	
+102	ከሆነ	VP	0	
+102	ከጥቂት	ADJP	1	<UNK|adjective|pre=ከ>
+102	ወራት	N	0	
+102	በኋላ	PREP	0	
+102	አንዳንድ	PRON	0	
+102	ሰዎች	N	0	
+102	ልጆቻቸውን	N	0	
+102	ወደ	PREP	0	
+102	ኢየሱስ	VN	1	<UNK|noun>
+102	አመጧቸው	V	1	<UNK|suf=ቸው>
+102	።	PUNC	0	
+103	ጋዜጠኞቻችን	N	1	<UNK|noun|suf=ኣችን>
+103	እጅግ	ADV	0	
+103	በሚያሳፍር	VP	1	<UNK|pre=በ+ሚ>
+103	ሁኔታ	N	0	
+103	ለብ	N	1	<UNK>
+103	ለብ	V	1	<UNK>
+103	ናቸው	AUX	0	
+103	።	PUNC	0	
+104	ለምሳሌ	NP	1	<UNK|noun|pre=ለ>
+104	በዩጎዝላቪያ	NP	1	<UNK|pre=በ>
+104	የእርስ	VREL	1	<UNK|pre=የ>
+104	በርስ	NP	1	<UNK|pre=በ>
+104	ግጭት	N	0	
+104	ከመጀመሩ	NP	1	<UNK|pre=ከ>
+104	ጥቂት	ADJ	0	
+104	ቀደም	N	0	
+104	ብሎ	VP	0	
+104	እኤአ	NP	0	
+104	ሚሎሶቪች	N	1	<UNK|pre=ሚ|suf=ች>
+104	ከ600	NUMP	0	
+104	አመት	N	0	
+104	በፊት	PREP	0	
+104	ሰርቦች	N	1	<UNK|suf=ች>
+104	በቱርኮች	NP	1	<UNK|pre=በ|suf=ች>
+104	መሬታቸውን	N	1	<UNK|noun|suf=ን>
+104	መቀማታቸውን	N	1	<UNK|suf=ን>
+104	የተመለከተ	VREL	0	
+104	ንግግር	N	0	
+104	በማድረግ	NP	0	
+104	ህዝቡን	N	0	
+104	ለጦርነት	NP	1	<UNK|noun|pre=ለ>
+104	አነሳስቶ	V	1	<UNK|suf=ቶ>
+104	ነበር	AUX	0	
+104	።	PUNC	0	
+105	በስራ	NP	0	
+105	ባህሪው	N	1	<UNK|suf=ው>
+105	ምክንያት	N	0	
+105	በመዘዋወር	NP	0	
+105	የሚሰራ	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ኣ>
+105	ተቀጣሪ	N	1	<UNK>
+105	ለአንድ	NUMP	0	
+105	ወር	N	0	
+105	የሚከፈል	VREL	1	<UNK|verb|pre=የ+ሚ>
+105	የትራንስፖርት	NP	0	
+105	አበል	N	1	<UNK|suf=ል>
+105	ከገቢ	NP	1	<UNK|noun|pre=ከ>
+105	ግብር	N	0	
+105	ነጻ	N	0	
+105	የሚደረገው	VP	0	
+105	፣	PUNC	0	
+105	ከጠቅላላ	ADJP	0	
+105	የወር	NP	1	<UNK|noun|pre=የ>
+105	ደመወዙ	N	1	<UNK>
+105	ከአንድ	NUMP	0	
+105	አራተኛ	NUMOR	0	
+105	የበለጠ	ADJ	0	
+105	እንደማይሆንም	N	1	<UNK>
+105	ረቂቅ	N	0	
+105	መመርያው	VP	1	<UNK|suf=ው>
+105	ያመለክታል	V	0	
+105	።	PUNC	0	
+106	አንዲት	NUMCR	0	
+106	ሀገር	N	0	
+106	፣	PUNC	0	
+106	የማያነቡ	NP	1	<UNK|pre=የ+ማ>
+106	ግን	CONJ	0	
+106	የተማሩ	VREL	1	<UNK|verb|pre=የ|suf=ኡ>
+106	ሰዎች	N	0	
+106	በብዛት	NP	0	
+106	የሚገኙባት	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ባት>
+106	ከሆነች	N	1	<UNK>
+106	ትጎዳለች	V	1	<UNK|suf=ች>
+106	።	PUNC	0	
+107	ይሄን	PRON	1	<UNK|other|suf=ን>
+107	ምሰሶ	N	1	<UNK|pre=ም>
+107	ከሌሎቹ	NP	1	<UNK|adjective|pre=ከ|suf=ኡ>
+107	ምሰሶዎች	N	1	<UNK|pre=ም|suf=ዎች>
+107	ጋር	PREP	0	
+107	ስናወዳድረው	VP	1	<UNK|pre=ስ|suf=ው>
+107	፡	PUNC	0	
+107	1	NUMCR	0	
+107	/	PUNC	0	
+107	ምሰሶውን	N	1	<UNK|pre=ም|suf=ን>
+107	ያቆመው	VP	1	<UNK|suf=ው>
+107	የውሸት	NP	1	<UNK|pre=የ|suf=ት>
+107	ፕሮፖጋንዳና	N	1	<UNK|suf=ና>
+107	፤	PUNC	0	
+107	ህዝቡ	N	0	
+107	አይኑን	N	1	<UNK|noun|suf=ን>
+107	ያለመክፈቱ	V	1	<UNK>
+107	መሆኑ	AUX	0	
+107	፡	PUNC	0	
+107	2	NUMCR	0	
+107	/	PUNC	0	
+107	በቁሳዊ	NP	1	<UNK|pre=በ>
+107	ንጥረ	N	1	<UNK>
+107	ነገር	N	0	
+107	ያልታሰረ	N	1	<UNK>
+107	መሆኑ	VN	0	
+107	ገዢዎች	N	1	<UNK|noun|suf=ዎች>
+107	ከፋፍለው	VP	1	<UNK|pre=ከ|suf=ው>
+107	ለሚገዙት	VP	1	<UNK|verb|pre=ለ+ሚ|suf=ት>
+107	ህዝብ	N	0	
+107	ሁሉ	PRON	0	
+107	በገንዘብ	NP	0	
+107	መደለል	N	1	<UNK|suf=ል>
+107	አይቻልም	V	1	<UNK|verb|pre=አይ|suf=ም>
+107	።	PUNC	0	
+108	አንድ	NUMCR	0	
+108	የማይገባኝ	N	1	<UNK>
+108	ነግር	N	1	<UNK>
+108	ሰው	N	0	
+108	ለምን	ADV	1	<UNK|other|pre=ለ>
+108	ከሀይማኖት	NP	0	
+108	ጋር	PREP	0	
+108	እንደሚአገኛኘው	VP	1	<UNK|pre=እንደ+ሚ|suf=ው>
+108	ነው	AUX	0	
+108	ክርስትናም	N	1	<UNK|noun|suf=ም>
+108	ሆነ	CONJ	0	
+108	እስልምና	N	0	
+108	አታድርጉት	N	1	<UNK|suf=ት>
+108	እንጅ	UNC	1	<UNK|conjunction>
+108	አታስደርጉት	N	1	<UNK|suf=ት>
+108	ያሉ	VREL	0	
+108	አይመስለኝም	NC	1	<UNK|suf=ም>
+108	ሀገሪቱ	N	0	
+108	እኮ	PRON	1	<UNK|other>
+108	በህገ	NP	0	
+108	መንግስት	N	0	
+108	እንጅ	UNC	1	<UNK|conjunction>
+108	በመጽሀፍ	NP	1	<UNK|noun|pre=በ>
+108	ቅዱስ	N	0	
+108	ወይም	CONJ	0	
+108	በ	PREP	0	
+108	ሸሪያ	N	1	<UNK>
+108	አትተዳደርም	NC	1	<UNK|suf=ም>
+108	ህገ	N	1	<UNK|noun|suf=ኧ>
+108	መንግስቱም	NC	1	<UNK|noun|suf=ም>
+108	ለሀይማኖት	NP	1	<UNK|noun|pre=ለ>
+108	ጥገኛ	N	1	<UNK>
+108	ቢሆንም	VP	0	
+108	ቅሉ	N	1	<UNK>
+108	እዚህ	VP	1	<UNK|adverb>
+108	ላይ	PREP	0	
+108	ግን	CONJ	0	
+108	የሀይማኖት	NP	0	
+108	አባቶች	N	0	
+108	ተከታዮቻቸውን	N	1	<UNK|suf=ን>
+108	ማስተማር	VN	0	
+108	ሊከለከሉ	VP	1	<UNK|pre=ሊ>
+108	አየገባም	V	1	<UNK|suf=ም>
+108	ነበር	AUX	0	
+108	ማስተማር	VN	0	
+108	የነሱ	ADJ	1	<UNK|other|pre=የ>
+108	ሀላፊነት	N	0	
+108	ነውና	NC	1	<UNK|verb|suf=ና>
+108	።	PUNC	0	
+109	እኔን	PRON	1	<UNK|other|suf=ን>
+109	ጨምሮ	ADV	0	
+109	በርከት	NP	1	<UNK|pre=በ|suf=ት>
+109	ያልን	VREL	1	<UNK|verb|pre=የ|suf=ን>
+109	ግን	CONJ	0	
+109	ጥቂት	ADJ	0	
+109	ሰዎች	N	0	
+109	ከበብናቸው	NP	1	<UNK|pre=ከ|suf=ቸው>
+109	።	PUNC	0	
+110	ሆኖም	VC	0	
+110	በህይወቷ	NP	1	<UNK|noun|pre=በ|suf=ዋ>
+110	ውስጥ	PREP	0	
+110	ትልቅ	ADJ	0	
+110	ለውጥ	N	0	
+110	ማድረግ	VN	0	
+110	ያስፈልጋት	V	1	<UNK|suf=ት>
+110	ነበር	AUX	0	
+110	።	PUNC	0	
+111	ነፍስ	N	1	<UNK|noun>
+111	አትሞትም	N	1	<UNK|suf=ም>
+111	የሚለው	VREL	0	
+111	ትምህርት	N	0	
+111	ከአጋንንት	NP	1	<UNK|pre=ከ|suf=ት>
+111	ትምህርቶች	N	0	
+111	አንዱ	NUMCR	0	
+111	ነው	AUX	0	
+111	።	PUNC	0	
+112	በዚህም	PRONP	0	
+112	መሰረት	N	0	
+112	ሚኒስቴር	N	0	
+112	መስሪያ	N	0	
+112	ቤቱ	N	0	
+112	ህዳር	N	0	
+112	12	NUMCR	0	
+112	ቀን	N	0	
+112	2012	NUMCR	1	<UNK|num>
+112	አ	N	0	
+112	ም	N	1	<UNK>
+112	በቁጥር	NP	1	<UNK|noun|pre=በ>
+112	03	NUMCR	1	<UNK|num>
+112	14/8297	NUMCR	1	<UNK|num>
+112	በሰጠው	VP	0	
+112	ምላሽ	N	0	
+112	ሁሉም	PRON	0	
+112	አባል	N	0	
+112	ምክር	N	0	
+112	ቤቶች	N	0	
+112	ምርጫ	N	0	
+112	ሳያካሂዱ	N	1	<UNK>
+112	በተለይም	ADV	0	
+112	የደቡብ	NP	0	
+112	ክልል	N	0	
+112	ንግድና	NC	0	
+112	ዘርፍ	N	0	
+112	ማህበራት	N	0	
+112	ምክር	N	0	
+112	ቤት	N	0	
+112	ያልተሳተፉበት	VP	1	<UNK|suf=በት>
+112	ምርጫ	N	0	
+112	ማከናወን	VN	0	
+112	በአገር	NP	0	
+112	አቀፍ	N	0	
+112	ምክር	N	0	
+112	ቤቱ	N	0	
+112	ላይ	PREP	0	
+112	አሉታዊ	ADJ	0	
+112	ተጽእኖ	N	1	<UNK|noun>
+112	የሚፈጠጥርና	VPC	1	<UNK|pre=የ+ሚ|suf=ና>
+112	የጋራ	ADJP	0	
+112	ምክር	N	0	
+112	ቤትነቱ	N	1	<UNK>
+112	ላይ	PREP	0	
+112	ጥያቄ	N	0	
+112	የሚስነሳ	VREL	1	<UNK|pre=የ+ሚ>
+112	እንደሆነ	VP	0	
+112	አቶ	ADJ	0	
+112	መላኩ	N	0	
+112	የጻፉት	NP	1	<UNK|pre=የ|suf=ት>
+112	ደብዳቤ	N	0	
+112	ይጠቅሳል	V	1	<UNK|suf=ል>
+112	።	PUNC	0	
+113	ደርግ	N	1	<UNK|noun>
+113	ከወያኔ	NP	1	<UNK|noun|pre=ከ>
+113	እና	CONJ	0	
+113	ሻአቢያ	N	1	<UNK>
+113	ጋር	PREP	0	
+113	በሚያደርገው	VP	0	
+113	ጦርነት	N	0	
+113	ወቅት	N	0	
+113	አዲስ	ADJ	0	
+113	ዘመን	N	0	
+113	ጋዜጣ	N	0	
+113	ላይ	PREP	0	
+113	የወቅቱን	NP	0	
+113	ሁኔታ	N	0	
+113	የሚያመላክቱ	VREL	0	
+113	በርካታ	ADJ	0	
+113	ስራዎች	N	0	
+113	ሰርተዋል	V	1	<UNK|verb|suf=ኣል>
+113	።	PUNC	0	
+114	ይህ	PRON	0	
+114	ንግግሯና	NC	1	<UNK|noun|suf=ና>
+114	ድፍረቷ	N	1	<UNK>
+114	ሞራሉን	N	1	<UNK|suf=ን>
+114	የነካው	VP	1	<UNK|pre=የ|suf=ው>
+114	የመሰለው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+114	እብሪተኛ	N	1	<UNK>
+114	መንግስትም	NC	0	
+114	በጸጥታ	NP	1	<UNK|pre=በ|suf=ታ>
+114	ይሎች	N	1	<UNK>
+114	እያዋከበ	N	1	<UNK>
+114	ቃሊቲ	N	1	<UNK>
+114	እስር	N	0	
+114	ቤት	N	0	
+114	ከወረወራት	VP	1	<UNK|pre=ከ|suf=ት>
+114	አንድ	NUMCR	0	
+114	አመት	N	0	
+114	አልፏል	V	0	
+114	።	PUNC	0	
+115	መለያየቱ	N	1	<UNK|noun|suf=ኡ>
+115	በሚሰጠው	VP	0	
+115	አገልግሎት	N	0	
+115	ላይ	PREP	0	
+115	ከፍተኛ	ADJ	0	
+115	ጫና	N	0	
+115	ማሳደሩን	VN	1	<UNK|pre=ማ|suf=ን>
+115	በተጨባጭ	ADJ	0	
+115	ያየው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+115	ማህበረ	N	1	<UNK|pre=ማ>
+115	ቅዱሳን	N	0	
+115	ለሁሉም	PRONP	0	
+115	የቤተ	NP	1	<UNK|noun|pre=የ|suf=ኧ>
+115	ክርስቲያን	N	1	<UNK|noun>
+115	የአገልግሎት	NP	0	
+115	ቤተሰቦች	N	0	
+115	ጉዳዩ	N	0	
+115	አንገብጋቢ	N	1	<UNK>
+115	መሆኑን	VN	0	
+115	ይረዳል	V	0	
+115	።	PUNC	0	
+116	እንዲህ	PRON	1	<UNK|adverb>
+116	አይነት	N	0	
+116	አስተሳሰብ	N	0	
+116	የሚመጣው	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ው>
+116	ነገሮችን	N	1	<UNK|noun|suf=ን>
+116	ከስር	NP	1	<UNK|noun|pre=ከ>
+116	መሰረቱ	N	0	
+116	ለማየት	NP	0	
+116	አቅም	N	0	
+116	ከማጣት	NP	1	<UNK|noun|pre=ከ>
+116	ብቻ	ADV	0	
+116	ሳይሆን	VP	0	
+116	የራስን	NP	1	<UNK|noun|pre=የ|suf=ን>
+116	ችሎታና	NC	1	<UNK|noun|suf=ና>
+116	እውቀት	N	0	
+116	ፈልጎ	VP	1	<UNK|verb|suf=ኦ>
+116	ካለማግኝትም	N	1	<UNK|suf=ም>
+116	ጭምር	PREP	0	
+116	የሚፈጠር	VREL	1	<UNK|verb|pre=የ+ሚ>
+116	እምነት	N	0	
+116	ነው	AUX	0	
+116	።	PUNC	0	
+117	ሁለቱም	NUMP	0	
+117	፤	PUNC	0	
+117	አመራር	N	0	
+117	ሰጪ	N	0	
+117	ሳይሆን	VP	0	
+117	፤	PUNC	0	
+117	አስተያየት	N	0	
+117	ሰጪ	N	0	
+117	ነው	AUX	0	
+117	የሆኑት	VP	0	
+117	።	PUNC	0	
+118	ህዝቦቹም	NC	1	<UNK|noun|suf=ም>
+118	እንግዳን	N	1	<UNK|noun|suf=ን>
+118	እንደ	PREP	0	
+118	ህጻን	N	1	<UNK|noun>
+118	ልጅ	N	0	
+118	በፍቅር	NP	1	<UNK|noun|pre=በ>
+118	ነው	AUX	0	
+118	የሚንከባከቡት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+118	።	PUNC	0	
+119	ወረርሽኙን	N	1	<UNK|suf=ን>
+119	ለመከላከል	VP	0	
+119	በጋራ	NP	0	
+119	እየተረባረቡና	NC	1	<UNK|suf=ና>
+119	የሰራተኛውን	NP	1	<UNK|noun|pre=የ|suf=ን>
+119	መብትና	NC	0	
+119	ጥቅም	N	0	
+119	ለማስከበር	NP	0	
+119	የሚመለከታቸው	VREL	0	
+119	ሁሉ	PRON	0	
+119	እየሰሩ	N	1	<UNK>
+119	እንደሚገኙ	VP	0	
+119	በተለይም	ADV	0	
+119	በዚህ	PRON	0	
+119	ወቅት	N	0	
+119	መንግስት	N	0	
+119	እያደረገ	V	0	
+119	ያለውን	VREL	0	
+119	ጥረት	N	0	
+119	ያደነቁት	N	1	<UNK|suf=ት>
+119	የኢሰማኮ	NP	1	<UNK|pre=የ>
+119	ፕሬዚዳንት	N	0	
+119	አቶ	ADJ	0	
+119	ካሳሁን	N	0	
+119	ፎሎ	V	1	<UNK>
+119	፣	PUNC	0	
+119	በሌላ	PRONP	0	
+119	በኩል	PREP	0	
+119	ግን	CONJ	0	
+119	በዚህ	PRON	0	
+119	አስከፊ	ADJ	0	
+119	ወቅት	N	0	
+119	የሰራተኞችን	NP	1	<UNK|noun|pre=የ|suf=ን>
+119	ህልውና	N	0	
+119	አደጋ	N	0	
+119	ላይ	PREP	0	
+119	የሚጥሉ	VREL	1	<UNK|pre=የ+ሚ>
+119	ተግባራት	N	0	
+119	እንደተስተዋሉ	VP	1	<UNK|pre=እንደ>
+119	አስታውቀዋል	V	0	
+119	።	PUNC	0	
+120	ከዚህ	PRONP	0	
+120	ወጥተው	VP	0	
+120	ትዳር	N	1	<UNK|noun>
+120	የመሰረቱም	NPC	1	<UNK|noun|pre=የ|suf=ም>
+120	ይገኛሉ	V	0	
+120	።	PUNC	0	
+121	በምንም	PRON	0	
+121	የማይሞላ	N	1	<UNK>
+121	ኦና	V	1	<UNK>
+121	!	PUNC	0	
+122	በቀጣይም	ADJPC	0	
+122	ውጤታማ	ADJ	0	
+122	የሆኑ	VREL	0	
+122	የጥቃቅንና	ADJPC	0	
+122	አነስተኛ	ADJ	0	
+122	ልማት	N	0	
+122	ኢንተርፕራይዞች	N	1	<UNK|suf=ች>
+122	በደቡብ	NP	0	
+122	ኮሪያ	N	0	
+122	ያለውን	VREL	0	
+122	ልምድ	N	0	
+122	ሄደው	V	1	<UNK|verb|suf=ው>
+122	እንዲጎበኙ	VP	0	
+122	የሚደረግ	VREL	0	
+122	መሆኑን	VN	0	
+122	ገልጸዋል	V	0	
+122	።	PUNC	0	
+123	ይህ	PRON	0	
+123	ደብዳቤ	N	0	
+123	የደረሳቸው	VREL	1	<UNK|verb|pre=የ|suf=ኣቸው>
+123	በርካታ	ADJ	0	
+123	ሰራተኞች	N	0	
+123	ከስራ	NP	0	
+123	መባረራቸውን	N	1	<UNK|suf=ን>
+123	፣	PUNC	0	
+123	አንዳንዶች	N	1	<UNK>
+123	በእስራት	NP	1	<UNK|noun|pre=በ>
+123	መቀጣታቸውን	N	1	<UNK|suf=ን>
+123	፣	PUNC	0	
+123	ሌሎች	PRON	0	
+123	ደግሞ	ADV	0	
+123	ደሞዛቸው	VP	1	<UNK|suf=ቸው>
+123	መቆረጡን	N	1	<UNK|suf=ን>
+123	ለኢሳት	NP	1	<UNK|noun|pre=ለ>
+123	ገልጠዋል	V	1	<UNK|suf=ል>
+123	።	PUNC	0	
+124	እርግጥ	PRON	1	<UNK|adverb>
+124	የፌዴራል	NP	0	
+124	መንግስትና	NC	0	
+124	የክልል	NP	0	
+124	መንግስታት	N	0	
+124	ከመልካም	ADJP	1	<UNK|adjective|pre=ከ>
+124	አስተዳደርና	NC	0	
+124	ከሙስና	NP	0	
+124	ችግርሮች	N	1	<UNK|suf=ች>
+124	ጋር	PREP	0	
+124	በተያያዘ	VP	0	
+124	ህዝቡን	N	0	
+124	በማወያየት	NP	0	
+124	እርምጃ	N	0	
+124	ለመውሰድ	VP	0	
+124	ተንቀሳቅሰዋል	V	1	<UNK|suf=ል>
+124	።	PUNC	0	
+125	ይህ	PRON	0	
+125	ነው	AUX	0	
+125	አንዱ	PRON	0	
+125	የጸረ	ADJP	0	
+125	ሽብር	N	0	
+125	ትግል	N	0	
+125	ታክቲክ	N	1	<UNK|suf=ክ>
+125	።	PUNC	0	
+126	ኢትዮጵያ	N	0	
+126	ማለት	VN	0	
+126	ምድሪቱ	N	1	<UNK|pre=ም>
+126	፤	PUNC	0	
+126	ባህሩ	N	1	<UNK|noun|suf=ኡ>
+126	፤	PUNC	0	
+126	ደሴቶቹና	NC	1	<UNK|suf=ና>
+126	ከላይ	NP	0	
+126	የከበበው	VREL	1	<UNK|pre=የ|suf=ው>
+126	ሰማይ	N	1	<UNK|noun>
+126	ጭምር	V	0	
+126	ነው	AUX	0	
+126	ይልና	V	1	<UNK>
+126	ይህ	PRON	0	
+126	የማይደፈርና	NPC	1	<UNK|pre=የ+ማ|suf=ና>
+126	የማይቆራረስ	NP	1	<UNK|pre=የ+ማ>
+126	ነው	AUX	0	
+126	ይላል	V	0	
+126	።	PUNC	0	
+127	ሌላኛው	PRON	0	
+127	ባህሪይ	N	1	<UNK>
+127	የተደራጀ	NP	1	<UNK|pre=የ>
+127	የሙስና	NPC	0	
+127	ወንጀል	N	0	
+127	አይነት	N	0	
+127	ሲሆን	VP	0	
+127	፣	PUNC	0	
+127	በተቋም	NP	1	<UNK|noun|pre=በ>
+127	ውስጥ	PREP	0	
+127	ከታች	PREP	1	<UNK|preposition|pre=ከ>
+127	እስከ	PREP	0	
+127	ላይ	PREP	0	
+127	ድረስ	ADV	0	
+127	በጥቅም	NP	1	<UNK|noun|pre=በ>
+127	ተሳስረው	N	1	<UNK|suf=ው>
+127	የመንግስትን	NP	0	
+127	ሀብትና	NC	0	
+127	ንብረት	N	0	
+127	በጋራ	ADV	0	
+127	የሚቆራመቱበት	VREL	1	<UNK|pre=የ+ሚ|suf=በት>
+127	ዘዴ	N	0	
+127	ነው	AUX	0	
+127	።	PUNC	0	
+128	ኑና	N	1	<UNK>
+128	ህዝብ	N	0	
+128	እንዳይሆኑ	N	1	<UNK>
+128	እንደምስሳቸው	N	1	<UNK>
+128	አሉ	V	0	
+128	።	PUNC	0	
+129	በቤት	NP	0	
+129	ውስጥ	PREP	0	
+129	ግጭት	N	0	
+129	እንዳይፈጠር	N	1	<UNK>
+129	ምን	PRON	0	
+129	ማድረግ	VN	0	
+129	ይቻላል	V	0	
+129	።	PUNC	0	
+130	የተፈጠረው	VP	0	
+130	ግንኙነትም	NC	1	<UNK|noun|suf=ም>
+130	በሁለቱ	NUMP	0	
+130	ሀገራት	N	1	<UNK|noun|suf=ኣት>
+130	ዜጎች	N	0	
+130	መካከል	PREP	0	
+130	ለረጅም	ADJP	0	
+130	ጊዜ	N	0	
+130	የዘለቀውን	VREL	1	<UNK|verb|pre=የ|suf=ን>
+130	የባህል	NP	0	
+130	፣	PUNC	0	
+130	የቋንቋ	NP	0	
+130	፣	PUNC	0	
+130	የንግድ	NP	0	
+130	፣	PUNC	0	
+130	የፖለቲካና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+130	መሰል	ADJ	0	
+130	ትስስሮችን	N	1	<UNK|suf=ችን>
+130	ለወጣቱ	NP	0	
+130	ትውልድ	N	0	
+130	ለማሸጋገር	NP	0	
+130	መልካም	ADJ	0	
+130	አጋጣሚ	N	0	
+130	ይፈጥራል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+130	ብለዋል	V	0	
+130	።	PUNC	0	
+131	እኔ	PRON	1	<UNK|other>
+131	ለአመታት	NP	1	<UNK|noun|pre=ለ|suf=ኣት>
+131	ያወራሁትን	N	1	<UNK|suf=ን>
+131	እሱ	PRON	1	<UNK|other>
+131	ለአምስት	NUMP	0	
+131	ደቂቃ	N	0	
+131	ዘፈነውና	NC	1	<UNK|suf=ና>
+131	ትቶኝ	N	1	<UNK|suf=ኝ>
+131	ተፈተለከ	V	1	<UNK>
+131	።	PUNC	0	
+132	በዚያን	N	1	<UNK>
+132	ጊዜ	N	0	
+132	ራሴን	N	1	<UNK|noun|suf=ን>
+132	ከፊትህ	N	1	<UNK>
+132	አልሰውርም	NC	1	<UNK|suf=ም>
+132	፦	N	1	<UNK>
+132	ይህ	PRON	0	
+132	የሆነው	VREL	0	
+132	ጥር	N	0	
+132	ወር	N	0	
+132	የጥምቀት	NP	1	<UNK|pre=የ|suf=ት>
+132	በአልን	N	0	
+132	አንድ	NUMCR	0	
+132	ቀን	N	0	
+132	ወደፊት	NP	0	
+132	አልፎ	CONJ	0	
+132	በ13	NUMP	0	
+132	በቀዳሚት	NP	1	<UNK|pre=በ|suf=ት>
+132	ሰንበት	N	1	<UNK|noun>
+132	ነው	AUX	0	
+132	።	PUNC	0	
+133	በሴቶች	NP	0	
+133	5ሺህ	NUMCR	1	<UNK|num>
+133	ሜትር	N	0	
+133	የ	N	1	<UNK>
+133	ኦሎምፒክ	N	1	<UNK|suf=ክ>
+133	ውድድር	N	0	
+133	ድንቅ	N	1	<UNK>
+133	ታሪክ	N	0	
+133	ተሰራ	N	0	
+133	።	PUNC	0	
+134	ሆን	N	1	<UNK>
+134	ተብለው	VP	0	
+134	የተመረቱና	NPC	1	<UNK|pre=የ|suf=ና>
+134	ጤንነት	N	0	
+134	ላይ	PREP	0	
+134	ጠንቅ	N	1	<UNK>
+134	የሚያመጡ	VREL	1	<UNK|pre=የ+ሚ>
+134	ከሆነ	VP	0	
+134	ደግሞ	CONJ	0	
+134	አምራቹ	N	1	<UNK>
+134	ፈቃዱን	N	0	
+134	ይነጠቃል	V	1	<UNK|suf=ል>
+134	።	PUNC	0	
+135	ስትቆጣ	N	1	<UNK|pre=ስ>
+135	፣	PUNC	0	
+135	ግን	CONJ	0	
+135	እግዜር	N	1	<UNK>
+135	አያድርስ	V	1	<UNK>
+135	!	PUNC	0	
+136	ለዚህ	PRONP	0	
+136	ደግሞ	CONJ	0	
+136	ታላቁን	ADJ	1	<UNK|adjective|suf=ን>
+136	የአባይን	NP	1	<UNK|noun|pre=የ|suf=ን>
+136	ወንዝ	N	0	
+136	ማልማት	VN	0	
+136	ለነገ	ADJP	1	<UNK|adverb|pre=ለ>
+136	የማይባል	VREL	1	<UNK|verb|pre=የ+ማ+ይ>
+136	የቤት	NP	0	
+136	ስራዋ	N	1	<UNK|noun|suf=ዋ>
+136	ነው	AUX	0	
+136	።	PUNC	0	
+137	እንዲያውም	CONJ	0	
+137	አንድ	NUMCR	0	
+137	ሰው	N	0	
+137	ልምድ	N	0	
+137	እያገኘና	NC	1	<UNK|suf=ና>
+137	በሙያው	NP	0	
+137	እየተካነ	N	1	<UNK>
+137	ሲሄድ	VP	1	<UNK|verb|pre=ሲ>
+137	ስራውን	N	0	
+137	ይበልጥ	ADV	0	
+137	እንደሚወደው	VP	1	<UNK|verb|pre=እንደ+ሚ|suf=ው>
+137	ማስተዋል	VN	1	<UNK|pre=ማ|suf=ል>
+137	ተችሏል	V	0	
+137	።	PUNC	0	
+138	ለዚህ	PRON	0	
+138	ነው	AUX	0	
+138	እድገት	N	0	
+138	ካለ	VP	0	
+138	ኢንፍሌሽን	N	1	<UNK|suf=ን>
+138	የለም	V	0	
+138	የሚያሰኘን	AUX	1	<UNK|pre=የ+ሚ|suf=ን>
+138	።	PUNC	0	
+139	ከዚያ	PRONP	0	
+139	ጊዜ	N	0	
+139	በኋላ	PREP	0	
+139	ሌሎች	PRON	0	
+139	ብዙዎችም	ADJ	1	<UNK|adjective|suf=ም>
+139	ከዚህ	PRONP	0	
+139	ንግግር	N	0	
+139	ጥቅም	N	0	
+139	አግኝተዋል	V	0	
+139	።	PUNC	0	
+140	በህጻናቱ	NP	1	<UNK|noun|pre=በ|suf=ኡ>
+140	ላይ	PREP	0	
+140	ደግሞ	CONJ	0	
+140	ጦሱ	N	1	<UNK>
+140	ቀላል	ADJ	0	
+140	አይደለም	AUX	0	
+140	።	PUNC	0	
+141	ከሁለት	NUMP	0	
+141	አመት	N	0	
+141	በፊት	PREP	0	
+141	የተገኘው	VREL	0	
+141	81	NUMCR	1	<UNK|num>
+141	ሚሊዮን	NUMCR	0	
+141	ዶላር	N	0	
+141	መሆኑ	VN	0	
+141	ሲታይ	VP	0	
+141	፣	PUNC	0	
+141	ከአምስት	NUMP	0	
+141	አመት	N	0	
+141	በኋላ	PREP	0	
+141	ሊመዘገብ	VP	1	<UNK|pre=ሊ>
+141	የቻለው	VREL	0	
+141	ለውጥ	N	0	
+141	ብዙ	ADJ	0	
+141	የሚባልለት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+141	አለመሆኑን	VN	0	
+141	የሚጠቁም	VREL	1	<UNK|verb|pre=የ+ሚ>
+141	ነው	AUX	0	
+141	።	PUNC	0	
+142	ከእንግዲህ	PRONP	1	<UNK|conjunction|pre=ከ>
+142	በተግባር	NP	0	
+142	ስለሚታይ	VP	1	<UNK|verb|pre=ስለ+ሚ>
+142	እንጂ	CONJ	0	
+142	በቃል	NP	1	<UNK|noun|pre=በ>
+142	ስለሚነገር	VP	1	<UNK|verb|pre=ስለ+ሚ>
+142	ትግል	N	0	
+142	ድጋፍ	N	0	
+142	አንስጥ	V	1	<UNK>
+142	።	PUNC	0	
+143	በተለይ	ADV	0	
+143	በአሰልጣኝ	NP	1	<UNK|pre=በ|suf=ኝ>
+143	ትምህርት	N	0	
+143	ቤቶች	N	0	
+143	መካከል	PREP	0	
+143	ያለው	VREL	0	
+143	ብዙ	ADJ	0	
+143	የማሳለፍና	NPC	1	<UNK|pre=የ+ማ|suf=ና>
+143	የበለጠ	ADJ	0	
+143	ተመራጭ	N	1	<UNK>
+143	ተቋም	N	0	
+143	የማድረግ	NP	0	
+143	ስራ	N	0	
+143	የሚለካው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+143	በዚህ	ADJ	0	
+143	ሁኔታ	N	0	
+143	ይመስላል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+143	።	PUNC	0	
+144	ዋልያዎቹ	UNC	1	<UNK>
+144	ዝግጅታቸውን	UNC	0	
+144	ከ3	NUMP	0	
+144	ሳምንታት	N	0	
+144	ቀደም	V	0	
+144	ብሎ	AUX	0	
+144	ለመስራት	NP	0	
+144	ታቅዶላቸው	N	1	<UNK|suf=ቸው>
+144	የነበረ	VREL	0	
+144	ቢሆንም	VP	0	
+144	ለብሄራዊ	ADJP	0	
+144	ቡድኑ	N	0	
+144	ከተመረጡ	NP	1	<UNK|pre=ከ>
+144	ተጨዋቾች	N	1	<UNK|suf=ች>
+144	ብዙዎቹ	N	1	<UNK|adjective|suf=ኡ>
+144	የቅዱስ	ADJ	0	
+144	ጊዮርጊስና	NC	0	
+144	የደደቢት	NP	1	<UNK|pre=የ|suf=ት>
+144	ተጨዋቾች	N	1	<UNK|suf=ች>
+144	በመሆናቸውና	NPC	0	
+144	ሁለቱ	NUMCR	0	
+144	ክለቦች	N	1	<UNK|suf=ች>
+144	በአህጉራዊ	NP	1	<UNK|pre=በ>
+144	የክለብ	NP	1	<UNK|pre=የ>
+144	ውድድሮች	N	0	
+144	በነበራቸው	NP	1	<UNK|verb|pre=በ|suf=ኣቸው>
+144	ተሳትፎ	N	0	
+144	ምክንያት	N	0	
+144	ሙሉ	ADJ	0	
+144	ቡድኑን	N	1	<UNK|noun|suf=ን>
+144	ለመሰብሰብ	VP	0	
+144	ባለመቻሉ	NP	0	
+144	የዝግጅት	NP	1	<UNK|noun|pre=የ>
+144	ጊዜው	N	0	
+144	እንዲያጥር	VP	1	<UNK|pre=እንዲ>
+144	አስገድዷል	V	1	<UNK|suf=ል>
+144	።	PUNC	0	
+145	ለዚህ	PRON	0	
+145	ነው	AUX	0	
+145	አሁን	ADV	0	
+145	በመብትና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+145	ነጻነት	N	0	
+145	፣	PUNC	0	
+145	በእኩልነትና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+145	በፍትሀዊ	NP	1	<UNK|pre=በ>
+145	የሀብት	NP	0	
+145	ክፍፍል	N	0	
+145	ጥያቄዎች	N	0	
+145	የተጨናነቅነው	V	1	<UNK|pre=የ|suf=ው>
+145	።	PUNC	0	
+146	ኢየሱስ	N	1	<UNK|noun>
+146	ስለ	PREP	0	
+146	መጨረሻዎቹ	N	1	<UNK|noun|suf=ኡ>
+146	ቀናት	N	0	
+146	የተናገረው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+146	ትንቢት	N	1	<UNK|suf=ት>
+146	ከአርማጌዶን	NP	1	<UNK|pre=ከ|suf=ን>
+146	በፊት	PREP	0	
+146	ባለው	VP	0	
+146	ጊዜ	N	0	
+146	፣	PUNC	0	
+146	ትልቅ	ADJ	0	
+146	ትርጉም	N	0	
+146	ያላቸው	VREL	0	
+146	የተለያዩ	VREL	0	
+146	ክስተቶች	N	0	
+146	እንደሚኖሩ	VP	0	
+146	ይጠቁማል	V	0	
+146	።	PUNC	0	
+147	ሰሎሞን	N	1	<UNK|suf=ን>
+147	ታምሩ	N	1	<UNK>
+147	አየለ	VP	1	<UNK|suf=ለ>
+147	ካሊፎርኒያ	N	1	<UNK>
+147	ክፍል	N	0	
+147	፪	N	1	<UNK>
+147	ካለፈው	VP	0	
+147	የቀጠለ	VREL	1	<UNK|verb|pre=የ>
+147	በክፍል	NP	0	
+147	፩	N	1	<UNK>
+147	ስለ	PREP	0	
+147	ድርቅ	N	0	
+147	ምንነት	N	0	
+147	አጭር	ADJ	0	
+147	ማብራሪያና	NC	1	<UNK|pre=ማ|suf=ና>
+147	የካሊፎርኒያው	NP	1	<UNK|pre=የ|suf=ው>
+147	ድርቅን	N	0	
+147	ገጽታ	N	1	<UNK|noun>
+147	በተለይም	ADV	0	
+147	በምጣኔ	NP	1	<UNK|noun|pre=በ>
+147	ሀብታቸው	N	1	<UNK|noun|suf=ኣቸው>
+147	ላይ	PREP	0	
+147	ያስከተለውን	VREL	0	
+147	ችግር	N	0	
+147	ገረፍ	N	1	<UNK>
+147	ገረፍ	N	1	<UNK>
+147	አድርገናል	V	1	<UNK|verb|suf=ኣል>
+147	።	PUNC	0	
+148	እነዚህ	PRON	0	
+148	አካላት	N	0	
+148	ህግን	N	0	
+148	ለማስከበርና	NPC	1	<UNK|pre=ለ+ማ|suf=ና>
+148	ህዝብን	N	0	
+148	ለመጠበቅ	NP	0	
+148	የሚሰሩ	VREL	0	
+148	መሆናቸው	VN	0	
+148	እየታወቀ	V	1	<UNK>
+148	፣	PUNC	0	
+148	በተቃራኒው	NP	1	<UNK|pre=በ|suf=ው>
+148	የሚያስከብሩትን	VREL	1	<UNK|pre=የ+ሚ|suf=ን>
+148	ህግ	N	0	
+148	ሲጥሱ	VP	1	<UNK|pre=ሲ>
+148	ይታያል	V	0	
+148	።	PUNC	0	
+149	ከነዚህም	PRONP	0	
+149	ስራዎች	N	0	
+149	ውስጥ	PREP	0	
+149	1	NUMCR	0	
+149	/	PUNC	0	
+149	የኢትዮጵያ	NP	0	
+149	ሙስሊሞች	N	0	
+149	ታሪክን	N	1	<UNK|noun|suf=ን>
+149	በካሴት	NP	1	<UNK|pre=በ|suf=ት>
+149	ያስቀረጹት	N	1	<UNK|suf=ት>
+149	ሸህ	N	1	<UNK>
+149	መሀመድ	N	0	
+149	ወሌ	V	1	<UNK>
+149	፣	PUNC	0	
+149	2	NUMCR	0	
+149	/	PUNC	0	
+149	የአውሊያዎችንና	NPC	1	<UNK|pre=የ|suf=ና>
+149	ሙሻኢኮችን	N	1	<UNK|suf=ችን>
+149	የሚያወድሱት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+149	ሸህ	N	1	<UNK>
+149	ሙሀመድ	N	1	<UNK>
+149	አወልና	NC	1	<UNK|suf=ና>
+149	አብዱል	N	0	
+149	ወሀብ	N	1	<UNK>
+149	ሸህ	N	1	<UNK>
+149	በድሪዲን	NP	1	<UNK|pre=በ|suf=ን>
+149	።	PUNC	0	
+150	የነጻዪቱ	NP	1	<UNK|pre=የ>
+150	ኢትዮጵያ	N	0	
+150	በአፍሪካ	NP	0	
+150	ብቻዋን	ADV	1	<UNK|adverb|suf=ን>
+150	መገኘት	VN	0	
+150	ለአፍሪካ	NP	0	
+150	የነጻነት	NP	1	<UNK|noun|pre=የ>
+150	በር	N	0	
+150	ይከፍታል	V	1	<UNK|suf=ል>
+150	ብለው	VP	0	
+150	ያምኑ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+150	የነበሩት	VREL	0	
+150	አፍሪካውያን	N	1	<UNK|suf=ን>
+150	ሁሉ	PRON	0	
+150	በዚህ	PRONP	0	
+150	እምነታቸው	N	1	<UNK|noun|suf=ኣቸው>
+150	እንዳልተሳሳቱ	N	1	<UNK>
+150	ጊዜ	N	0	
+150	መሰከረላቸው	V	1	<UNK|suf=ቸው>
+150	።	PUNC	0	
+151	በማለት	NP	0	
+151	በሚሊኒየም	VP	1	<UNK|pre=በ+ሚ|suf=ም>
+151	የልማት	NP	0	
+151	ግቡ	N	1	<UNK|noun|suf=ኡ>
+151	የተቀመጠውን	VP	1	<UNK|pre=የ|suf=ን>
+151	አሳክተናል	V	1	<UNK|suf=ል>
+151	ማለት	VN	0	
+151	የሰውን	NP	1	<UNK|noun|pre=የ|suf=ን>
+151	ልጅ	N	0	
+151	ልማት	N	0	
+151	አሳክተናል	V	1	<UNK|suf=ል>
+151	ማለት	VN	0	
+151	እንዳልሆነ	VP	0	
+151	ጠቁመዋል	V	0	
+151	።	PUNC	0	
+152	በዚህም	PRONP	0	
+152	በፍትህ	NP	0	
+152	፣	PUNC	0	
+152	በትምህርት	NP	0	
+152	፣	PUNC	0	
+152	በሴቶች	NP	0	
+152	ላይ	PREP	0	
+152	ያሉትን	VREL	0	
+152	ክፍተቶች	N	1	<UNK|suf=ች>
+152	ሊሞላ	VP	1	<UNK|verb|pre=ሊ|suf=ኣ>
+152	በሚችል	VP	1	<UNK|verb|pre=በ+ሚ>
+152	መልኩ	N	0	
+152	ስልጠናው	N	0	
+152	ይሰጣል	V	0	
+152	።	PUNC	0	
+153	ፋውንዴሽኑ	N	1	<UNK>
+153	ያደረገው	VREL	0	
+153	ድጋፍ	N	0	
+153	የሰውነት	NP	0	
+153	ሙቀት	N	0	
+153	ልኬት	N	1	<UNK|pre=ል|suf=ት>
+153	ለማካሄድ	NP	0	
+153	፣	PUNC	0	
+153	የኮቪድ	NP	1	<UNK|pre=የ>
+153	19	NUMCR	0	
+153	ምልክት	N	0	
+153	የሆኑትን	VP	0	
+153	እንደ	PREP	0	
+153	ሳል	N	1	<UNK>
+153	እና	CONJ	0	
+153	መተንፈስ	N	1	<UNK>
+153	መቸገር	N	1	<UNK>
+153	ያለባቸውን	VREL	0	
+153	ነጥብ	N	0	
+153	ሚሊዮን	NUMCR	0	
+153	ሰዎችን	N	0	
+153	ለመድረስ	NP	1	<UNK|pre=ለ>
+153	ታሳቢ	N	1	<UNK>
+153	ያደረገ	VREL	0	
+153	የቤት	NP	0	
+153	ለቤት	NP	0	
+153	ልየታ	N	1	<UNK>
+153	ስራ	N	0	
+153	ለማከናወን	NP	0	
+153	እንደሚውል	VP	0	
+153	ታውቋል	V	0	
+153	።	PUNC	0	
+154	በዚህ	PRONP	0	
+154	አለም	N	0	
+154	ውስጥ	PREP	0	
+154	ማሰብ	N	1	<UNK|noun>
+154	የሚሳነው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+154	ህዝብ	N	0	
+154	እንደመፍጠር	NP	1	<UNK|noun|pre=እንደ>
+154	ያለ	PREP	0	
+154	ወንጀል	N	0	
+154	ደግሞ	PREP	0	
+154	ሊኖር	VP	0	
+154	አይችልም	V	1	<UNK|verb|pre=አይ|suf=ም>
+154	አእምሮንና	NC	1	<UNK|noun|suf=ና>
+154	ህሊናን	N	1	<UNK|noun|suf=ን>
+154	መግደል	VN	0	
+154	ስጋን	N	1	<UNK|noun|suf=ን>
+154	እንደመግደል	VP	1	<UNK|noun|pre=እንደ>
+154	በቀላል	ADJP	1	<UNK|adjective|pre=በ>
+154	ቅጣት	N	0	
+154	የሚገላገሉት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+154	ወንጀል	N	0	
+154	አይደለም	V	0	
+154	ነፍስን	N	1	<UNK|noun|suf=ን>
+154	ለመግደል	NP	1	<UNK|noun|pre=ለ>
+154	የመሞከር	NP	1	<UNK|noun|pre=የ>
+154	ያህል	UNC	0	
+154	አካላዊም	N	1	<UNK|suf=ም>
+154	ሆነ	CONJ	0	
+154	መንፈሳዊ	ADJ	0	
+154	አመክሮ	N	1	<UNK>
+154	የሌለው	VREL	0	
+154	ትልቅ	ADJ	0	
+154	ጢአት	N	1	<UNK|suf=ት>
+154	ነውና	NC	1	<UNK|verb|suf=ና>
+154	።	PUNC	0	
+155	በግሌ	N	1	<UNK>
+155	ወደ	PREP	0	
+155	እዚህ	VP	1	<UNK|adverb>
+155	ላፊነት	N	1	<UNK|suf=ት>
+155	ከመጣሁበት	VP	1	<UNK|verb|pre=ከ|suf=በት>
+155	ቀን	N	0	
+155	ጀምሮ	V	0	
+155	የምስራቅ	NP	0	
+155	አፍሪካ	N	0	
+155	እግር	N	0	
+155	መሪዎችን	N	0	
+155	ከሚባሉት	VP	1	<UNK|verb|pre=ከ+ሚ|suf=ት>
+155	ከአንዳቸውም	NUMP	1	<UNK|other|pre=ከ|suf=ም>
+155	ጋር	PREP	0	
+155	ተገናኝቼ	N	1	<UNK>
+155	ስለምስራቅ	NP	1	<UNK|noun|pre=ስለ>
+155	አፍሪካ	N	0	
+155	እግር	N	0	
+155	ኳስ	N	0	
+155	የተነጋገርኩበት	VREL	1	<UNK|pre=የ|suf=በት>
+155	ወቅት	N	0	
+155	ትዝ	N	1	<UNK>
+155	አይለኝም	V	1	<UNK|suf=ም>
+155	።	PUNC	0	
+156	በተጨማሪም	NP	0	
+156	ቫይረሱ	N	0	
+156	በደማቸው	NP	0	
+156	የሚገኝ	VREL	0	
+156	የአስተዳደር	NP	0	
+156	ሰራተኞች	N	0	
+156	ተመርምረው	VP	1	<UNK|suf=ው>
+156	ከሆስፒታል	NP	1	<UNK|noun|pre=ከ>
+156	መረጃ	N	0	
+156	በማምጣትና	NPC	1	<UNK|pre=በ+ማ|suf=ና>
+156	ቋሚ	ADJ	0	
+156	ሰራተኛ	N	0	
+156	መሆናቸውን	VN	0	
+156	የሚገልጽ	VREL	1	<UNK|verb|pre=የ+ሚ>
+156	ደብዳቤ	N	0	
+156	ላዳይሬክተር	N	1	<UNK>
+156	ጽ/ቤቱ	N	1	<UNK>
+156	በማቅረብ	NP	0	
+156	የድጋፍ	NP	0	
+156	ተጠቃሚመሆን	N	1	<UNK|suf=ን>
+156	እንደሚችሉም	VP	1	<UNK|verb|pre=እንደ+ሚ|suf=ም>
+156	ዳይረክተሯ	N	1	<UNK>
+156	መልእክታቸውን	N	1	<UNK|noun|suf=ን>
+156	አስተላልፈዋል	V	1	<UNK|suf=ል>
+156	።	PUNC	0	
+157	በተቃራኒው	NP	1	<UNK|pre=በ|suf=ው>
+157	ደግሞ	CONJ	0	
+157	በእነዚህ	PRON	0	
+157	ብሄረሰቦች	N	0	
+157	በርካታ	ADJ	0	
+157	ጎጅ	N	1	<UNK>
+157	ልማዳዊ	ADJ	0	
+157	ድርጊች	N	1	<UNK|suf=ች>
+157	በመፈጸም	NP	0	
+157	ላይ	PREP	0	
+157	ይገኛሉ	V	0	
+157	።	PUNC	0	
+158	100	NUMCR	0	
+158	ሰዎች	N	0	
+158	የመረጡት	NP	1	<UNK|pre=የ|suf=ት>
+158	እና	CONJ	0	
+158	200	NUMCR	0	
+158	ሰዎች	N	0	
+158	የመረጡት	NP	1	<UNK|pre=የ|suf=ት>
+158	ድምጽ	N	0	
+158	በእኩል	NP	1	<UNK|pre=በ|suf=ል>
+158	መመዘን	N	1	<UNK|suf=ን>
+158	አለበት	V	0	
+158	።	PUNC	0	
+159	በመጨረሻም	NP	0	
+159	ጸሀይ	N	1	<UNK|noun>
+159	ሙቀቷን	N	1	<UNK|suf=ን>
+159	እንደምትሰጠው	VP	1	<UNK|verb|pre=እንደ+ም+ት|suf=ው>
+159	ሁሉ	PRON	0	
+159	እግዚአብሄርም	N	1	<UNK|noun|suf=ም>
+159	የማይታየውን	VREL	1	<UNK|verb|pre=የ+ማ+ይ|suf=ን>
+159	የመንፈስ	NP	1	<UNK|noun|pre=የ>
+159	ቅዱስን	ADJ	1	<UNK|adjective|suf=ን>
+159	ህልውና	N	0	
+159	ወደ	PREP	0	
+159	አማኞች	N	1	<UNK|suf=ች>
+159	ህይወት	N	0	
+159	ውስጥ	PREP	0	
+159	ይልካል	V	1	<UNK|suf=ል>
+159	።	PUNC	0	
+160	ሶስቱም	PRONC	1	<UNK|other|suf=ም>
+160	አብይ	ADJ	0	
+160	ልቦለዶች	N	1	<UNK>
+160	ጠነን	N	1	<UNK|suf=ን>
+160	ያለ	VREL	0	
+160	ሂስ	N	1	<UNK>
+160	ሊደፍራቸው	VP	1	<UNK|pre=ሊ|suf=ቸው>
+160	ይገባል	V	0	
+160	።	PUNC	0	
+161	የቅዱስ	ADJ	0	
+161	ሲኖዶስ	N	0	
+161	ጉባኤው	N	0	
+161	የአዲስ	ADJP	1	<UNK|adjective|pre=የ>
+161	አበባ	N	0	
+161	ሀገረ	N	0	
+161	ስብከትን	N	1	<UNK|noun|suf=ን>
+161	በአምስት	NUMP	0	
+161	ዞኖች	N	0	
+161	መመደብ	V	1	<UNK>
+161	፣	PUNC	0	
+161	የአዲስ	ADJP	1	<UNK|adjective|pre=የ>
+161	አበባ	N	0	
+161	ሀገረ	N	0	
+161	ስብከት	N	0	
+161	ስራ	N	0	
+161	ጉዳይ	N	0	
+161	እንዲያጣራ	VP	1	<UNK|pre=እንዲ>
+161	የተሰየመው	VREL	1	<UNK|pre=የ|suf=ው>
+161	ገለልተኛ	ADJ	0	
+161	ኮሚቴ	N	0	
+161	ሪፖርት	N	0	
+161	ላይ	PREP	0	
+161	ተወያይቶ	VP	0	
+161	ውሳኔ	N	0	
+161	መስጠት	VN	0	
+161	እንደሆኑም	VP	0	
+161	አመልክቷል	V	0	
+161	።	PUNC	0	
+162	ስለዚህም	PRONP	0	
+162	በተወሰኑ	ADJP	0	
+162	ጊዜያት	N	0	
+162	ከሶስት	NUMP	0	
+162	እስከ	PREP	0	
+162	አራት	NUMCR	0	
+162	ጊዜያት	N	0	
+162	ያህል	V	0	
+162	መታረም	VN	1	<UNK|suf=ም>
+162	አለበት	V	0	
+162	።	PUNC	0	
+163	ከታላላቅ	ADJP	1	<UNK|adjective|pre=ከ>
+163	ኢንቨስትመንቶችና	NC	1	<UNK|suf=ና>
+163	የግል	NP	0	
+163	ባለሀብቶች	N	0	
+163	ስኬት	N	1	<UNK|noun>
+163	ጋርም	PREP	0	
+163	ተያይዞ	VP	0	
+163	በአለም	NP	0	
+163	ላይ	PREP	0	
+163	በዝናቸው	NP	1	<UNK|pre=በ|suf=ቸው>
+163	የሚታወቁ	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ኡ>
+163	የስፖርት	NP	1	<UNK|noun|pre=የ>
+163	ክለቦች	N	1	<UNK|suf=ች>
+163	ሁሉ	PRON	0	
+163	በለውጥ	NP	1	<UNK|noun|pre=በ>
+163	ሂደት	N	0	
+163	ውስጥ	PREP	0	
+163	እያለፉ	N	1	<UNK>
+163	በሚሊዮን	NP	1	<UNK|noun|pre=በ>
+163	ዶላር	N	0	
+163	ለሚቆጠር	VP	1	<UNK|verb|pre=ለ+ሚ>
+163	ኢንቨስትመንት	N	0	
+163	እጃቸውን	N	0	
+163	እየሰጡ	V	0	
+163	በሚገኙበት	VP	0	
+163	በአሁኑ	NP	0	
+163	ዘመን	N	0	
+163	በኢትዮጵያም	NPC	1	<UNK|noun|pre=በ|suf=ም>
+163	ይህንኑ	PRON	0	
+163	የአሰራር	NP	0	
+163	ሂደት	N	0	
+163	መነሻ	N	0	
+163	ያደረገ	VREL	0	
+163	እንቅስቃሴና	NC	0	
+163	የሀሳብ	NP	0	
+163	ክርክር	N	0	
+163	መደመጥ	N	1	<UNK>
+163	ጀምሯል	V	0	
+163	።	PUNC	0	
+164	የያእቆብ	NP	1	<UNK|pre=የ>
+164	12	NUMCR	0	
+164	ወንዶች	N	0	
+164	ልጆች	N	0	
+164	ዘሮች	N	0	
+164	ብዙውን	ADJ	0	
+164	ጊዜ	N	0	
+164	የእስራኤል	NP	0	
+164	ልጆች	N	0	
+164	፣	PUNC	0	
+164	የእስራኤል	NP	0	
+164	ቤት	N	0	
+164	፣	PUNC	0	
+164	የእስራኤል	NP	0	
+164	ህዝብ	N	0	
+164	ወይም	CONJ	0	
+164	እስራኤላውያን	N	1	<UNK|suf=ን>
+164	ተብለው	VP	0	
+164	ተጠርተዋል	V	1	<UNK|verb|suf=ኣል>
+164	።	PUNC	0	
+165	በዚህ	PRONP	0	
+165	መሰረት	N	0	
+165	በእጅጉ	NP	1	<UNK|adverb|pre=በ|suf=ኡ>
+165	የተጎዱ	VREL	0	
+165	ህጻናት	N	0	
+165	ቁጥር	N	0	
+165	450	NUMCR	1	<UNK|num>
+165	ሺህ	V	1	<UNK|other>
+165	መድረሱን	VN	0	
+165	አስታውቋል	V	0	
+165	።	PUNC	0	
+166	ሰዎች	N	0	
+166	ካንዱ	PRONP	1	<UNK|other|pre=ከ|suf=ኡ>
+166	ሌላውን	ADJ	1	<UNK|adjective|suf=ን>
+166	ያምናሉ	VP	1	<UNK|verb|pre=ይ|suf=ኡ>
+166	ካልክ	N	1	<UNK>
+166	እስማማለሁ	V	1	<UNK|suf=ሁ>
+166	።	PUNC	0	
+167	በዚህ	PRONP	0	
+167	ትልቅ	ADJ	0	
+167	የባህል	NP	0	
+167	ቡድን	N	0	
+167	ውስጥ	PREP	0	
+167	መስራቱ	N	1	<UNK|noun|suf=ኡ>
+167	ደግሞ	CONJ	0	
+167	ወደ	PREP	0	
+167	ብሄር	N	0	
+167	ብሄረሰቦች	N	0	
+167	ሙዚቃና	NC	1	<UNK|noun|suf=ና>
+167	ባህል	N	0	
+167	እንዲሳብና	VPC	1	<UNK|pre=እንዲ|suf=ና>
+167	ብቃቱን	N	1	<UNK|noun|suf=ን>
+167	እንዲያሳድግ	VP	1	<UNK|pre=እንዲ>
+167	አግዞታል	V	1	<UNK|suf=ል>
+167	።	PUNC	0	
+168	ዛሬ	ADV	0	
+168	ደግሞ	NP	0	
+168	ከወደ	PREP	1	<UNK|preposition|pre=ከ>
+168	ኒውዮርክ	N	0	
+168	ከተማ	N	0	
+168	ስጋትና	NC	1	<UNK|noun|suf=ና>
+168	ተስፋን	N	1	<UNK|noun|suf=ን>
+168	የቀላቀለ	VREL	1	<UNK|pre=የ|suf=ለ>
+168	ዜና	N	0	
+168	ተሰምቷል	V	0	
+168	።	PUNC	0	
+169	/	PUNC	0	
+169	ሆኖም	VC	0	
+169	የአገር	NP	0	
+169	ውስጥ	PREP	0	
+169	ተቃዋሚዎች	N	0	
+169	የዳያስፖራዎቹ	NP	1	<UNK|pre=የ>
+169	አይነት	N	0	
+169	ጭካኔና	NC	1	<UNK|suf=ና>
+169	ኢ	N	1	<UNK>
+169	ሰብአዊነት	N	1	<UNK|suf=ት>
+169	ፈጽሞ	VP	1	<UNK|verb|suf=ኦ>
+169	አላሳዩም	V	1	<UNK|suf=ም>
+169	/	PUNC	0	
+169	ሰው	N	0	
+169	ከአገሩ	NP	1	<UNK|noun|pre=ከ|suf=ኡ>
+169	አፈር	N	0	
+169	ከተለየ	NP	1	<UNK|pre=ከ>
+169	እርባና	NC	1	<UNK|suf=ና>
+169	የለውም	NC	1	<UNK|verb|suf=ም>
+169	እንዳልል	N	1	<UNK|suf=ል>
+169	ስንት	N	1	<UNK|pre=ስ|suf=ት>
+169	ውሀ	N	0	
+169	የሚያነሱ	VREL	1	<UNK|pre=የ+ሚ>
+169	ዳያስፖራዎች	N	1	<UNK|suf=ዎች>
+169	አሉ	V	0	
+169	መሰላችሁ	V	1	<UNK>
+169	!	PUNC	0	
+170	በንግግር	NP	0	
+170	ደረጃ	N	0	
+170	ላይ	PREP	0	
+170	ያሉ	VREL	0	
+170	የውጭ	NP	0	
+170	ስራዎች	N	0	
+170	አሉ	V	0	
+170	።	PUNC	0	
+171	ይሁንና	VC	0	
+171	ግን	CONJ	0	
+171	በዚህ	PRON	0	
+171	አይነቱ	N	1	<UNK|noun|suf=ኡ>
+171	የፖለቲካ	NP	0	
+171	መስመር	N	0	
+171	የተወሳሰበውን	VREL	1	<UNK|pre=የ|suf=ን>
+171	የኢኮኖሚ	NP	0	
+171	፣	PUNC	0	
+171	የማሀበራዊ	ADJP	0	
+171	፣	PUNC	0	
+171	የባህል	NP	0	
+171	፣	PUNC	0	
+171	የህብረተሰብና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+171	የፖለቲካ	NP	0	
+171	ምስቅልቅልና	NC	1	<UNK|pre=ም|suf=ና>
+171	ችግር	N	0	
+171	እንዴት	PRON	0	
+171	ደረጃ	N	0	
+171	በደረጃ	NP	0	
+171	ሊፈቱ	VP	1	<UNK|pre=ሊ>
+171	እንደሚችሉ	VP	0	
+171	ሲያብራሩ	VP	1	<UNK|pre=ሲ>
+171	አይሰማም	V	1	<UNK|verb|pre=አይ|suf=ም>
+171	።	PUNC	0	
+172	ለእግሩ	NP	1	<UNK|noun|pre=ለ|suf=ኡ>
+172	ጫማ	N	0	
+172	የለውም	V	1	<UNK|verb|suf=ም>
+172	።	PUNC	0	
+173	በዚህም	PRONP	0	
+173	ጥሩ	ADJ	0	
+173	ባል	N	1	<UNK|noun>
+173	ነኝ	V	1	<UNK|verb>
+173	ብዬ	V	1	<UNK>
+173	ነው	AUX	0	
+173	የማስበው	V	1	<UNK>
+173	።	PUNC	0	
+174	አቶ	ADJ	0	
+174	ኤርሚያስ	N	1	<UNK>
+174	አመልጋ	N	1	<UNK>
+174	በተለይም	ADV	0	
+174	ወደ	PREP	0	
+174	ኢትዮጵያ	N	0	
+174	ከተመለሱ	VP	0	
+174	በኋላ	PREP	0	
+174	የወጠኗቸውን	VREL	1	<UNK|pre=የ|suf=ን>
+174	አዳዲስና	ADJC	0	
+174	ሰፋፊ	ADJ	0	
+174	የፋይናንስ	NP	0	
+174	፣	PUNC	0	
+174	የንግድና	NPC	0	
+174	ኢንቨስትመንት	N	0	
+174	እቅዶቻቸውን	N	1	<UNK|noun|suf=ን>
+174	ከዳር	NP	1	<UNK|noun|pre=ከ>
+174	ለማድረስ	NP	0	
+174	ባደረጉት	VP	0	
+174	እልህ	N	1	<UNK|noun>
+174	አስጨራሽ	N	1	<UNK|suf=ሽ>
+174	ጉዞ	N	0	
+174	ውስጥ	PREP	0	
+174	ያጋጠሟቸውን	N	1	<UNK|suf=ን>
+174	እሾህ	N	1	<UNK|suf=ህ>
+174	አሜካላዎች	N	1	<UNK|suf=ዎች>
+174	፣	PUNC	0	
+174	የተጋፈጧቸውን	NP	1	<UNK|pre=የ|suf=ን>
+174	ፈተናና	NC	1	<UNK|noun|suf=ና>
+174	እንቅፋቶች	N	0	
+174	በዝርዝር	NP	0	
+174	የተረኩበት	VREL	1	<UNK|pre=የ|suf=በት>
+174	መጽሀፉ	N	1	<UNK|noun|suf=ኡ>
+174	፣	PUNC	0	
+174	ከባለታሪኩ	NP	1	<UNK|pre=ከ|suf=ኩ>
+174	የግልና	NPC	0	
+174	የስራ	NP	0	
+174	ህይወት	N	0	
+174	ጋር	PREP	0	
+174	በተያያዘ	VP	0	
+174	ከዚህ	PRON	0	
+174	ቀደም	ADV	0	
+174	ተሰምተው	VP	1	<UNK|suf=ው>
+174	የማይታወቁ	VREL	1	<UNK|verb|pre=የ+ማ+ይ|suf=ኡ>
+174	በርካታ	ADJ	0	
+174	አዳዲስና	ADJC	0	
+174	አነጋጋሪ	ADJ	1	<UNK>
+174	መረጃዎችን	N	0	
+174	ያካተተ	VREL	0	
+174	ነው	AUX	0	
+174	።	PUNC	0	
+175	ጥናቱ	N	0	
+175	ሲጠናቀቅ	VP	0	
+175	ረቂቅ	ADJ	0	
+175	ህጉ	N	0	
+175	ለመንግስት	NP	0	
+175	እንደሚቀርብና	VPC	1	<UNK|verb|pre=እንደ+ሚ|suf=ና>
+175	ከጸደቀም	NPC	1	<UNK|pre=ከ|suf=ም>
+175	ተግባራዊ	ADJ	0	
+175	እንቅስቃሴ	N	0	
+175	ውስጥ	PREP	0	
+175	ይገባል	V	0	
+175	፤	PUNC	0	
+175	በማለት	NP	0	
+175	ምላሽ	N	0	
+175	ሰጥተዋል	V	0	
+175	።	PUNC	0	
+176	ባለፈው	NP	0	
+176	ሳምንት	N	0	
+176	የመካከለኛው	ADJP	0	
+176	አፍሪካ	N	0	
+176	ሬፐብሊክ	N	1	<UNK|suf=ክ>
+176	/	PUNC	0	
+176	መአሬ	N	1	<UNK>
+176	/	PUNC	0	
+176	የሯንዳ	NP	1	<UNK|noun|pre=የ>
+176	አምሳያ	N	1	<UNK>
+176	የሆነ	VREL	0	
+176	ለመናገር	NP	1	<UNK|noun|pre=ለ>
+176	የሚዘገንን	VREL	1	<UNK|pre=የ+ሚ|suf=ን>
+176	አስፈሪ	N	1	<UNK>
+176	ቅዠታቸውን	N	1	<UNK|suf=ን>
+176	መጋፈጥ	N	1	<UNK>
+176	ቀጥለዋል	V	1	<UNK|verb|suf=ኣል>
+176	።	PUNC	0	
+177	6	NUMCR	0	
+177	አምላኬ	N	1	<UNK|noun|suf=ኤ>
+177	ሆይ	V	1	<UNK|other>
+177	፣	PUNC	0	
+177	ተስፋ	N	0	
+177	ቆርጫለሁ	V	1	<UNK|suf=ሁ>
+177	።	PUNC	0	
+178	እንዲያውም	PRONPC	0	
+178	ያንግጥም	N	1	<UNK|suf=ም>
+178	እስኪገባኝ	N	1	<UNK|suf=ኝ>
+178	ድረስ	PREP	0	
+178	ደጋግሜ	N	1	<UNK>
+178	ካነበብኩት	N	1	<UNK|suf=ት>
+178	በኋላ	PREP	0	
+178	ነው	AUX	0	
+178	እኔ	PRON	1	<UNK|other>
+178	ራሴ	N	1	<UNK|noun|suf=ኤ>
+178	የአባይን	NP	1	<UNK|noun|pre=የ|suf=ን>
+178	ጉዳይ	N	0	
+178	በአንክሮ	NP	1	<UNK|pre=በ>
+178	ማስላሰል	N	1	<UNK|pre=ማ|suf=ል>
+178	የጀመርኩት	NP	1	<UNK|pre=የ|suf=ት>
+178	።	PUNC	0	
+179	በግምገማው	NP	1	<UNK|pre=በ|suf=ው>
+179	ውጤት	N	0	
+179	መሰረትም	NC	0	
+179	የስዊዝ	NP	1	<UNK|pre=የ+ስ>
+179	ባንክና	NC	0	
+179	ሌሎች	PRON	0	
+179	የአውሮፓ	NP	0	
+179	አገሮች	N	0	
+179	በሚጠቀሙበት	VP	1	<UNK|verb|pre=በ+ሚ|suf=በት>
+179	ኢኳቶሪያል	V	1	<UNK|suf=ል>
+179	ፕሪንሲፕል	V	1	<UNK|suf=ል>
+179	መመዘኛ	VN	0	
+179	መሰረት	N	0	
+179	፣	PUNC	0	
+179	በአካባቢና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+179	ማህበራዊ	ADJ	0	
+179	ተጽእኖ	N	1	<UNK|noun>
+179	ጥናቱ	N	0	
+179	17	NUMCR	0	
+179	17	NUMCR	0	
+179	ንኡስ	N	1	<UNK>
+179	መገምገሚያ	N	1	<UNK>
+179	ርእሶች	N	0	
+179	የ	N	1	<UNK>
+179	ኢኳቶሪያል	V	1	<UNK|suf=ል>
+179	ፕሪንሲፕል	V	1	<UNK|suf=ል>
+179	ደረጃዎችን	N	1	<UNK|noun|suf=ን>
+179	እንደማያሟሉ	VP	1	<UNK|pre=እንደ+ማ>
+179	ግምገማውን	N	1	<UNK|suf=ን>
+179	የሰራው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+179	ድርጅት	N	0	
+179	ማረጋገጡን	VN	0	
+179	ምንጮቹ	N	1	<UNK|noun|suf=ኡ>
+179	ገልጿል	V	0	
+179	።	PUNC	0	
+180	በስራ	NP	0	
+180	እና	CONJ	0	
+180	በትምህርት	NP	0	
+180	ቦታ	N	0	
+180	ነቀፌታ	N	1	<UNK|suf=ታ>
+180	ሲደርስባቸው	VP	1	<UNK|verb|pre=ሲ|suf=ባቸው>
+180	፣	PUNC	0	
+180	የሚወዷቸውን	VREL	1	<UNK|pre=የ+ሚ|suf=ን>
+180	ሲያጡ	V	1	<UNK|pre=ሲ>
+180	፣	PUNC	0	
+180	ሊያመልጡ	VP	1	<UNK|pre=ሊ>
+180	የማይችሉት	N	1	<UNK>
+180	ተስፋ	N	0	
+180	አስቆራጭ	N	1	<UNK>
+180	አጣብቂኝ	N	1	<UNK|suf=ኝ>
+180	ውስጥ	PREP	0	
+180	ሲገቡ	VP	0	
+180	ድንጋጤ	N	1	<UNK>
+180	ያጋጥማቸዋል	V	1	<UNK|suf=ል>
+180	።	PUNC	0	
+181	አቶ	ADJ	0	
+181	አወቀ	N	0	
+181	የኤሌክትሪክ	NP	0	
+181	ይል	VP	1	<UNK|verb|pre=ይ>
+181	አቅርቦት	N	0	
+181	ቢስተካከል	N	1	<UNK|pre=ቢ|suf=ል>
+181	በአንድ	NUMP	0	
+181	ወር	N	0	
+181	ውስጥ	PREP	0	
+181	የሙከራ	NP	0	
+181	ስራ	N	0	
+181	ተሰርቶ	VP	1	<UNK|suf=ቶ>
+181	ው	N	1	<UNK>
+181	ው	N	1	<UNK>
+181	ለተጠቃሚ	NP	1	<UNK|noun|pre=ለ>
+181	ይሰራጫል	V	0	
+181	ብለዋል	V	0	
+181	።	PUNC	0	
+182	መጀመሪያ	N	0	
+182	ክለቡ	N	1	<UNK>
+182	ጠንካራ	ADJ	0	
+182	የሚባል	VREL	1	<UNK|verb|pre=የ+ሚ>
+182	እንዳልነበረ	N	1	<UNK>
+182	የሚያስታውሱት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+182	ሻምበል	N	1	<UNK|suf=ል>
+182	መገርሳ	V	1	<UNK>
+182	፣	PUNC	0	
+182	ከጊዜ	NP	0	
+182	ወደ	PREP	0	
+182	ጊዜ	N	0	
+182	እየተሻሻለ	V	0	
+182	በአለምአቀፍ	NP	1	<UNK|pre=በ>
+182	ደረጃ	N	0	
+182	ተፎካካሪ	N	0	
+182	የሆኑ	VREL	0	
+182	አትሌቶችን	N	1	<UNK|suf=ችን>
+182	ማፍራት	VN	1	<UNK|pre=ማ|suf=ት>
+182	እንደቻለም	VP	1	<UNK|verb|pre=እንደ|suf=ም>
+182	ይናገራሉ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+182	።	PUNC	0	
+183	ከአዘጋጁ	NP	1	<UNK|pre=ከ>
+183	፡	PUNC	0	
+183	ጽሁፉ	N	1	<UNK|noun|suf=ኡ>
+183	የጸሀፊውን	NP	1	<UNK|noun|pre=የ|suf=ን>
+183	አመለካከት	N	0	
+183	የሚያንጸባርቅ	VREL	1	<UNK|pre=የ+ሚ>
+183	ሲሆን	AUX	0	
+183	፣	PUNC	0	
+183	ጸሀፊውን	N	1	<UNK|noun|suf=ን>
+183	በኢሜይል	NP	1	<UNK|pre=በ|suf=ል>
+183	አድራሻቸው	N	1	<UNK|suf=ቸው>
+183	ማግኘት	VN	0	
+183	ይቻላል	V	0	
+183	።	PUNC	0	
+184	ልሰማራ	ADJ	1	<UNK|pre=ል>
+184	ብፈልግ	N	1	<UNK|pre=ብ>
+184	ታዋቂ	ADJ	0	
+184	ስም	N	0	
+184	አለኝ	V	1	<UNK>
+184	፤	PUNC	0	
+184	ነገር	N	0	
+184	ግን	CONJ	0	
+184	አልፈለግኩም	V	1	<UNK|verb|pre=አል|suf=ም>
+184	።	PUNC	0	
+185	በተጨማሪም	NPC	0	
+185	በፕሮግራሙ	NP	0	
+185	981	NUMCR	1	<UNK|num>
+185	የገበሬ	NP	1	<UNK|pre=የ>
+185	ማሰልጠኛ	N	0	
+185	፣	PUNC	0	
+185	የአማራጭ	NP	1	<UNK|noun|pre=የ>
+185	ትምህርት	N	0	
+185	ቤቶች	N	0	
+185	፣	PUNC	0	
+185	ተጨማሪ	ADJ	0	
+185	የመማሪያ	NP	0	
+185	ክፍሎች	N	0	
+185	፣	PUNC	0	
+185	የመምህራንና	NPC	1	<UNK|pre=የ|suf=ና>
+185	የልማት	NP	0	
+185	ጣቢያ	N	0	
+185	ሰራተኞች	N	0	
+185	መኖሪያ	N	0	
+185	፣	PUNC	0	
+185	የቀበሌ	NP	0	
+185	መጋዝኖችና	NC	1	<UNK|suf=ና>
+185	መሰል	N	0	
+185	የማህበራዊ	ADJP	1	<UNK|adjective|pre=የ>
+185	አገልግሎት	N	0	
+185	ተቋማት	N	0	
+185	ተገንብተዋል	V	1	<UNK|suf=ል>
+185	።	PUNC	0	
+186	/	PUNC	0	
+186	ሉቃስ	N	1	<UNK>
+186	22	NUMCR	0	
+186	43	NUMCR	0	
+186	/	PUNC	0	
+186	ኢየሱስ	N	1	<UNK|noun>
+186	የአምላክን	NP	1	<UNK|noun|pre=የ|suf=ን>
+186	ፈቃድ	N	0	
+186	ለመፈጸም	VP	0	
+186	የመላእክት	NP	1	<UNK|noun|pre=የ>
+186	እርዳታ	N	0	
+186	በሚያስፈልገው	VP	1	<UNK|verb|pre=በ+ሚ+ይ|suf=ው>
+186	ጊዜ	N	0	
+186	ሁሉ	PRON	0	
+186	ያህዌ	N	1	<UNK>
+186	እንደሚልክለት	VP	1	<UNK|pre=እንደ+ሚ|suf=ት>
+186	እርግጠኛ	V	1	<UNK>
+186	ነበር	AUX	0	
+186	።	PUNC	0	
+187	/	PUNC	0	
+187	አፓርታይድ	N	1	<UNK>
+187	የሚለው	VREL	0	
+187	የአፍሪካ	NP	0	
+187	ቃል	N	0	
+187	ጥሬ	N	0	
+187	ትርጉሙ	N	1	<UNK|noun|suf=ኡ>
+187	መለያየት	N	1	<UNK|noun>
+187	ማለት	VN	0	
+187	ሲሆን	VP	0	
+187	ከደች/ኔዘርላንድ	NP	1	<UNK|pre=ከ>
+187	ቋንቋ	N	0	
+187	መለየት	VN	0	
+187	ሲደመር	VP	1	<UNK|pre=ሲ>
+187	ጎረቤት	N	0	
+187	ከሚሉት	VP	1	<UNK|verb|pre=ከ+ሚ|suf=ት>
+187	ተጣምረው	V	1	<UNK|suf=ው>
+187	ሲነበቡ	VP	1	<UNK|pre=ሲ>
+187	ከጎረቤት	NP	0	
+187	መለየት	VN	0	
+187	የሚለውን	VREL	0	
+187	የሀረግ	NP	1	<UNK|pre=የ>
+187	ትርጉም	N	0	
+187	ይሰጣሉ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+187	።	PUNC	0	
+188	ስለዚህ	PRONP	0	
+188	መታሰሩ	N	1	<UNK|noun|suf=ኡ>
+188	አስጨንቆ	N	1	<UNK>
+188	አላማውን	N	0	
+188	ጥሎ	N	1	<UNK>
+188	እጁን	N	1	<UNK|noun|suf=ን>
+188	እንዲሰጥ	VP	0	
+188	አያስገድደውም	V	1	<UNK|suf=ም>
+188	።	PUNC	0	
+189	እናላችሁ	N	1	<UNK|suf=ችሁ>
+189	ልክ	N	1	<UNK|noun>
+189	እንደ	PREP	0	
+189	አጎቴ	N	1	<UNK>
+189	ታየር	N	1	<UNK>
+189	በአደባባይ	NP	1	<UNK|noun|pre=በ>
+189	ሩህሩህ	N	1	<UNK|suf=ህ>
+189	፣	PUNC	0	
+189	ደግ	ADJ	1	<UNK|adjective>
+189	ምናምን	N	1	<UNK|pre=ም|suf=ን>
+189	ሆነን	VN	1	<UNK|verb|suf=ን>
+189	በየጓዳችን	N	1	<UNK>
+189	ሉሲፈር	N	1	<UNK>
+189	እንኳን	N	0	
+189	ሊያስበው	VP	1	<UNK|verb|pre=ሊ+ይ|suf=ው>
+189	የማይችለው	VREL	1	<UNK|verb|pre=የ+ማ+ይ|suf=ው>
+189	ተንኮል	N	1	<UNK|suf=ል>
+189	የምንሰራ	N	1	<UNK>
+189	ስንት	N	1	<UNK|pre=ስ|suf=ት>
+189	አለን	VN	1	<UNK|verb|suf=ን>
+189	አይደል	V	1	<UNK|suf=ል>
+189	!	PUNC	0	
+190	ይህ	PRON	0	
+190	ከሆነስ	NP	1	<UNK|pre=ከ>
+190	የእነዚህ	PRON	1	<UNK|other|pre=የ>
+190	ወገኖቻችንን	N	1	<UNK|noun|suf=ን>
+190	ስቃይ	N	1	<UNK|noun>
+190	ለራሱ	NP	1	<UNK|noun|pre=ለ|suf=ኡ>
+190	የፖለቲካ	NP	0	
+190	አላማ	N	0	
+190	እየተጠቀመበት	VP	1	<UNK|suf=በት>
+190	ያለው	VREL	0	
+190	ማነው	N	1	<UNK|pre=ማ|suf=ው>
+190	።	PUNC	0	
+191	በመስኩ	NP	0	
+191	የክልሉ	NP	0	
+191	አቅም	N	0	
+191	ምን	PRON	0	
+191	ያህል	UNC	0	
+191	እንደሆነ	VP	0	
+191	ለማወቅ	NP	0	
+191	የተሰጥዎና	NPC	1	<UNK|pre=የ|suf=ና>
+191	ክህሎት	N	0	
+191	አካባቢዎች	N	0	
+191	ተለይተው	V	0	
+191	መታወቃቸውንም	VN	1	<UNK|suf=ም>
+191	ያስረዳሉ	V	1	<UNK>
+191	።	PUNC	0	
+192	የወልዲያ	NP	1	<UNK|pre=የ>
+192	ወጣቶች	N	0	
+192	አስቸኳይ	ADJ	0	
+192	መፍትሄ	N	0	
+192	ሲጠይቁ	VP	1	<UNK|verb|pre=ሲ|suf=ኡ>
+192	ለነገ	ADJP	1	<UNK|adverb|pre=ለ>
+192	ሳይሆን	VP	0	
+192	ለዛሬ	ADJP	1	<UNK|adverb|pre=ለ>
+192	እንዲሆን	VP	0	
+192	ነው	AUX	0	
+192	ማለታቸውን	VN	0	
+192	ጠቅሰው	V	0	
+192	መልእክት	N	0	
+192	አስተላልፈዋል	V	1	<UNK|suf=ል>
+192	።	PUNC	0	
+193	በዛን	ADV	1	<UNK|verb|suf=ን>
+193	ጊዜ	N	0	
+193	ሰው	N	0	
+193	በዘሩ	NP	1	<UNK|noun|pre=በ|suf=ኡ>
+193	ስለማይቆጠር	VP	1	<UNK|verb|pre=ስለ+ማ+ይ>
+193	ባይታወቅም	VP	0	
+193	።	PUNC	0	
+194	ጦር	N	0	
+194	ይሎች	N	1	<UNK>
+194	አካባቢ	N	0	
+194	የተገነቡት	VREL	0	
+194	ማእከሉና	NC	1	<UNK|noun|suf=ና>
+194	ቤተመጻህፍቱ	N	1	<UNK>
+194	ወደ	PREP	0	
+194	ግማሽ	NUMCR	0	
+194	ሚሊዮን	NUMCR	0	
+194	ብር	N	0	
+194	እንደወጣባቸውና	VPC	1	<UNK|verb|pre=እንደ|suf=ና>
+194	ከምርቃቱ	N	1	<UNK>
+194	እለት	N	0	
+194	በኋላ	PREP	0	
+194	ለህዝብ	NP	0	
+194	ክፍት	N	0	
+194	እንደሆኑ	VP	0	
+194	አክላለች	V	1	<UNK|suf=ች>
+194	።	PUNC	0	
+195	እናንተ	PRON	1	<UNK|other>
+195	ሰውም	N	1	<UNK|noun|suf=ም>
+195	ሆነ	CONJ	0	
+195	እንስሳ	N	0	
+195	የማይኖርባት	N	1	<UNK>
+195	ጠፍ	N	1	<UNK>
+195	መሬት	N	0	
+195	ናት	V	1	<UNK|verb>
+195	፤	PUNC	0	
+195	ለከለዳውያንም	NP	1	<UNK|pre=ለ|suf=ም>
+195	ተሰጥታለች	N	1	<UNK|verb|suf=ች>
+195	ብትሉም	N	1	<UNK>
+195	በዚህች	NP	1	<UNK|pre=በ|suf=ች>
+195	ምድር	N	0	
+195	ላይ	PREP	0	
+195	እንደገና	ADV	0	
+195	መሬት	N	0	
+195	ይገዛል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+195	።	PUNC	0	
+196	በተጠበቀው	NP	1	<UNK|verb|pre=በ|suf=ው>
+196	ሰአት	N	0	
+196	ሁሌም	N	1	<UNK|suf=ም>
+196	ሲደርሱ	VP	1	<UNK|verb|pre=ሲ|suf=ኡ>
+196	ቆሞ	VP	1	<UNK|verb|suf=ኦ>
+196	ጸሀይ	N	1	<UNK|noun>
+196	ለሚሞቀው	VP	1	<UNK|pre=ለ+ሚ|suf=ው>
+196	ሰራተኛ	N	0	
+196	እንደ	PREP	0	
+196	ዱብ	N	1	<UNK>
+196	እዳ	N	0	
+196	ነው	AUX	0	
+196	የወደቁበት	VREL	1	<UNK|verb|pre=የ|suf=በት>
+196	የሚመስለው	NP	1	<UNK|verb|pre=የ+ሚ|suf=ው>
+196	።	PUNC	0	
+197	መረጃዎች	N	0	
+197	እንደሚያመለክቱትም	VP	1	<UNK|pre=እንደ+ሚ|suf=ም>
+197	ከ60	NUMP	0	
+197	በመቶ	NUMP	0	
+197	በላይ	PREP	0	
+197	ያሉት	VREL	0	
+197	በሽታዎች	N	0	
+197	ከጽዳትና	NPC	1	<UNK|pre=ከ|suf=ና>
+197	ከቆሻሻ	NP	1	<UNK|noun|pre=ከ>
+197	አያያዝ	N	0	
+197	ጋር	PREP	0	
+197	የተያያዙ	VREL	1	<UNK|verb|pre=የ|suf=ኡ>
+197	ናቸው	AUX	0	
+197	።	PUNC	0	
+198	ጤናማና	NC	1	<UNK|noun|suf=ና>
+198	ደስታ	N	0	
+198	የተሞላበት	VREL	0	
+198	ትዳር	N	1	<UNK|noun>
+198	ለመገንባት	NP	0	
+198	የሚረዱ	VREL	0	
+198	ጽሁፎችን	N	1	<UNK|noun|suf=ን>
+198	አንብቡ	V	1	<UNK>
+198	።	PUNC	0	
+199	የማህበሩን	NP	1	<UNK|noun|pre=የ|suf=ን>
+199	የሂሳብ	NP	0	
+199	ሹም	N	0	
+199	አገኘሁ	V	1	<UNK|suf=ሁ>
+199	።	PUNC	0	
+200	የፍላጎት	NP	0	
+200	ግጭት	N	0	
+200	ጉዳይን	N	0	
+200	እና	CONJ	0	
+200	ግጭቶችን	N	0	
+200	ለማስወገድ	NP	0	
+200	ስለሚቻልበት	VP	1	<UNK|verb|pre=ስለ+ሚ|suf=በት>
+200	ሁኔታ	N	0	
+200	የቪኦኤ	NP	1	<UNK|pre=የ>
+200	ጋዜጠኞች	N	0	
+200	የጋዜጠኝነት	NP	1	<UNK|pre=የ|suf=ት>
+200	ስነምግባር	N	1	<UNK|pre=ስ>
+200	ሰነድ	N	0	
+200	ግልጽ	N	1	<UNK|adjective>
+200	በሆነ	VP	0	
+200	እና	CONJ	0	
+200	በማያሻማ	N	1	<UNK>
+200	መልኩ	N	0	
+200	እንዲህ	VP	1	<UNK|adverb>
+200	በማለት	VP	0	
+200	አስቀምጦታል	V	1	<UNK|suf=ል>
+200	፡	PUNC	0	
+200	ሰራተኞች	N	0	
+200	ከምንም	ADJP	1	<UNK|other|pre=ከ|suf=ም>
+200	አይነት	N	0	
+200	አድልኦ	N	1	<UNK>
+200	በጸዳ	NP	1	<UNK|pre=በ>
+200	መልኩ	N	0	
+200	መስራት	VN	0	
+200	ይኖርባቸዋል	V	0	
+200	።	PUNC	0	
+201	ኢትዮጵያን	N	0	
+201	ከቅኝ	N	1	<UNK>
+201	ግዛት	N	1	<UNK|noun>
+201	ነጻ	N	0	
+201	ለማውጣት	NP	0	
+201	የበርካታ	ADJP	0	
+201	ህዝቦች	N	0	
+201	መሰዋእትነት	N	1	<UNK|suf=ት>
+201	የተከፈለበትን	NP	1	<UNK|pre=የ|suf=ን>
+201	እለት	N	0	
+201	ለመዘከር	NP	1	<UNK|pre=ለ>
+201	የገበዘ	NP	1	<UNK|pre=የ>
+201	ማርያም	N	0	
+201	ከተማና	NC	0	
+201	አካባቢው	N	0	
+201	ነዋሪዎች	N	0	
+201	በተለያዩ	VP	0	
+201	ቀረርቶዎች	N	1	<UNK|suf=ዎች>
+201	፣	PUNC	0	
+201	ፉከራና	NC	1	<UNK|suf=ና>
+201	ሽለላዎች	N	1	<UNK|suf=ዎች>
+201	እንዲሁም	PRONP	0	
+201	በተለያዩ	VP	0	
+201	ስነ	N	1	<UNK|noun>
+201	ግጥሞች	N	1	<UNK|noun|suf=ኦች>
+201	ጀግኖች	ADJ	0	
+201	አስቀምጠውት	N	1	<UNK|suf=ት>
+201	ያለፉትን	VREL	0	
+201	ታሪክ	N	0	
+201	በማስታወስ	NP	1	<UNK|pre=በ+ማ>
+201	በሀገርና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+201	በሀይማኖት	NP	1	<UNK|noun|pre=በ>
+201	ጉዳይ	N	0	
+201	ጥቃት	N	0	
+201	ለማድረስ	NP	0	
+201	የመጣን	VREL	1	<UNK|verb|pre=የ|suf=ን>
+201	ጠላት	N	1	<UNK|noun>
+201	በመከላከል	VP	0	
+201	የጀግኖችን	NP	1	<UNK|noun|pre=የ|suf=ን>
+201	አደራ	N	0	
+201	መወጣት	VN	0	
+201	እንደሚገባ	VP	0	
+201	የፓናል	NP	1	<UNK|pre=የ|suf=ል>
+201	ውይይቱን	N	0	
+201	የመሩት	VREL	1	<UNK|pre=የ|suf=ት>
+201	አቶ	ADJ	0	
+201	አሰፋ	N	0	
+201	የሻምብል	NP	1	<UNK|pre=የ|suf=ል>
+201	ተናግረዋል	V	0	
+201	።	PUNC	0	
+202	ሳይመቻቸው	N	1	<UNK>
+202	ሲቀር	VP	1	<UNK|verb|pre=ሲ>
+202	ደግሞ	PREP	0	
+202	አይፈልጉትም	V	1	<UNK|verb|pre=አይ|suf=ም>
+202	።	PUNC	0	
+203	ባለፈ	PRON	1	<UNK|verb|pre=በ>
+203	ጥፋት	N	1	<UNK|noun>
+203	ማፈር	VN	1	<UNK|pre=ማ>
+203	ደግሞ	CONJ	0	
+203	የመታረም	NP	1	<UNK|pre=የ|suf=ም>
+203	በር	N	0	
+203	ስለሆነ	VP	0	
+203	የሚፈለግ	VREL	1	<UNK|pre=የ+ሚ>
+203	ነው	AUX	0	
+203	።	PUNC	0	
+204	ለብአዴኖች	N	1	<UNK>
+204	በሰጠው	VP	0	
+204	መመሪያም	N	0	
+204	በቄሮ	NP	1	<UNK|pre=በ>
+204	የተካሄደው	VREL	0	
+204	ፍጅት	N	1	<UNK|suf=ት>
+204	በሀጫሉ	NP	1	<UNK|pre=በ>
+204	ግድያ	N	0	
+204	የተበሳጨ	NP	1	<UNK|pre=የ>
+204	ኦሮሞ	N	1	<UNK|noun>
+204	ያደረገው	VREL	0	
+204	መሆኑንና	NC	0	
+204	በድርጊቱ	NP	1	<UNK|noun|pre=በ|suf=ኡ>
+204	የተገደለው	VREL	1	<UNK|pre=የ|suf=ው>
+204	አብዛኛው	ADJ	0	
+204	ኦሮሞ	N	1	<UNK|noun>
+204	ስለሆነ	VP	0	
+204	ዘር	N	0	
+204	ተኮር	N	0	
+204	የሆነ	VREL	0	
+204	ጥቃት	N	0	
+204	አድርገው	VP	0	
+204	እንዳያቀርቡት	N	1	<UNK|suf=ት>
+204	ትእዛዝ	N	1	<UNK|noun>
+204	አስተላልፏል	V	1	<UNK|suf=ል>
+204	።	PUNC	0	
+205	በሰፈራው	NP	1	<UNK|pre=በ|suf=ው>
+205	አንሳተፍም	N	1	<UNK|suf=ም>
+205	ባሉት	VP	0	
+205	ሰዎች	N	0	
+205	ላይ	PREP	0	
+205	የሀይል	NP	0	
+205	እርምጃ	N	0	
+205	እንደተወሰደባቸውም	VP	1	<UNK|pre=እንደ|suf=ም>
+205	በሪፖርቱ	NP	0	
+205	የገለጸው	VP	0	
+205	ሂውማን	N	1	<UNK|suf=ን>
+205	ራይትስ	N	1	<UNK>
+205	ዎች	V	1	<UNK>
+205	፤	PUNC	0	
+205	ሰፋሪዎች	N	0	
+205	በግዳጅ	NP	1	<UNK|pre=በ>
+205	ከቦታቸው	NP	1	<UNK|noun|pre=ከ|suf=ቸው>
+205	እንዲፈናቀሉ	VP	1	<UNK|pre=እንዲ>
+205	በመደረጉ	NP	0	
+205	ባለፈው	VP	0	
+205	አንድ	NUMCR	0	
+205	አመት	N	0	
+205	ውስጥ	PREP	0	
+205	በርካታ	ADJ	0	
+205	ህይወት	N	0	
+205	መጥፋቱን	N	1	<UNK|suf=ን>
+205	የምግብ	NP	0	
+205	አቅርቦትም	NC	1	<UNK|suf=ም>
+205	ባካባቢው	NP	1	<UNK|noun|pre=በ|suf=ው>
+205	ተሟጦ	N	1	<UNK>
+205	ማለቁንና	NC	1	<UNK|pre=ማ|suf=ና>
+205	እንዲሁም	PRONP	0	
+205	የጸጥታ	NP	0	
+205	ሀይሎች	N	0	
+205	ተደጋጋሚ	ADV	0	
+205	የሀይል	NP	0	
+205	ጥቃት	N	0	
+205	በማህበረሰቡ	NP	1	<UNK|noun|pre=በ|suf=ኡ>
+205	ላይ	PREP	0	
+205	መሰንዘራቸውንም	VN	1	<UNK|suf=ም>
+205	ጠቅሷል	V	0	
+205	።	PUNC	0	
+206	የትግራይ	NP	0	
+206	ብሄራዊ	ADJ	0	
+206	ክልላዊ	ADJ	0	
+206	መንግስት	N	0	
+206	መስተዳድር	N	0	
+206	፤	PUNC	0	
+206	የኦሮሚያ	NP	0	
+206	ብሄራዊ	ADJ	0	
+206	ክልላዊ	ADJ	0	
+206	መንግስት	N	0	
+206	መስተዳድር	N	0	
+206	፣	PUNC	0	
+206	የአማራ	NP	0	
+206	ፖሊስ	N	0	
+206	ኮሚሽን	N	0	
+206	፣	PUNC	0	
+206	የደቡብ	NP	0	
+206	ክልል	N	0	
+206	ፖሊስ	N	0	
+206	ኮሚሽን	N	0	
+206	፣	PUNC	0	
+206	የኦሮሚያ	NP	0	
+206	ፖሊስ	N	0	
+206	ኮሚሽንና	NC	0	
+206	የኦሮሚያ	NP	0	
+206	ክልል	N	0	
+206	ምስራቅ	ADJ	0	
+206	ሸዋ	N	0	
+206	ዞን	N	0	
+206	፣	PUNC	0	
+206	የዝዋይ	NP	1	<UNK|pre=የ>
+206	/	PUNC	0	
+206	ባቱ	N	1	<UNK>
+206	/	PUNC	0	
+206	ከተማ	N	0	
+206	ፖሊስ	N	0	
+206	ምላሽ	N	0	
+206	እንዲያቀርቡ	VP	0	
+206	የተጠየቀ	VREL	1	<UNK|pre=የ>
+206	ሲሆን	AUX	0	
+206	፤	PUNC	0	
+206	ቦርዱ	N	0	
+206	ትላንትና	NC	1	<UNK|adverb|suf=ና>
+206	ከትናንት	NP	0	
+206	በስቲያ	PREP	0	
+206	ምላሻቸውን	N	1	<UNK|noun|suf=ን>
+206	ሲያቀርቡ	VP	0	
+206	እንደነበር	VP	0	
+206	ለማወቅ	NP	0	
+206	ተችሏል	V	0	
+206	።	PUNC	0	
+207	አብራሪዎቹ	N	1	<UNK>
+207	ዲጂታል	N	0	
+207	ድጋፍ	N	0	
+207	ሳያገኙ	VP	0	
+207	ለአደጋ	NP	0	
+207	በሚያጋልጥ	VP	1	<UNK|pre=በ+ሚ>
+207	ሁኔታ	N	0	
+207	እንደሚያበሩ	VP	1	<UNK|pre=እንደ+ሚ>
+207	፣	PUNC	0	
+207	ተሳፋሪዎች	N	1	<UNK|suf=ዎች>
+207	እቃቸውን	N	1	<UNK|noun|suf=ን>
+207	በእቅፋቸው	VP	1	<UNK|pre=በ|suf=ቸው>
+207	ይዘው	V	0	
+207	እንደሚጓዙ	VP	1	<UNK|verb|pre=እንደ+ሚ|suf=ኡ>
+207	፣	PUNC	0	
+207	ለመዝናኛ	NP	1	<UNK|noun|pre=ለ>
+207	ተብለው	V	0	
+207	የሚከፈቱ	VREL	1	<UNK|pre=የ+ሚ>
+207	ሙዚቃዎችና	NC	1	<UNK|noun|suf=ና>
+207	ቪዲዮዎችም	NC	1	<UNK|noun|suf=ም>
+207	የአገሪቱን	NP	0	
+207	መሪ	N	0	
+207	የሚያንቆለጳጵሱ	VREL	1	<UNK|pre=የ+ሚ>
+207	ብቻ	ADV	0	
+207	እንደሆኑ	VP	0	
+207	ኩባንያው	N	0	
+207	ገምግሟል	V	1	<UNK|suf=ል>
+207	።	PUNC	0	
+208	የቱርክ	NP	1	<UNK|pre=የ|suf=ክ>
+208	ባለስልጣናት	N	0	
+208	በዚህ	PRONP	0	
+208	በአሜሪካ	NP	0	
+208	የሚገኙት	VREL	0	
+208	የንቅናቄው	NP	0	
+208	መስራችና	NC	1	<UNK|suf=ና>
+208	ሀላፊ	N	0	
+208	ፋቱላህ	N	1	<UNK|suf=ህ>
+208	ጉለን	VN	1	<UNK|suf=ን>
+208	ተላልፈው	V	1	<UNK|suf=ው>
+208	እንዲሰጧቸው	VP	1	<UNK|pre=እንዲ|suf=ቸው>
+208	ጥያቄን	N	1	<UNK|noun|suf=ን>
+208	ቢያቀርቡም	VP	1	<UNK|verb|pre=ቢ+ይ|suf=ም>
+208	ለሀላፊው	NP	1	<UNK|noun|pre=ለ|suf=ው>
+208	ጥገኝነትን	N	1	<UNK|suf=ን>
+208	ሰጥታ	VP	0	
+208	የምትገኘው	VREL	1	<UNK|verb|pre=የ+ም+ት|suf=ው>
+208	አሜሪካ	N	0	
+208	ጥያቄን	N	1	<UNK|noun|suf=ን>
+208	ሳትቀበለው	VP	1	<UNK|suf=ው>
+208	ቀርታለች	V	1	<UNK|verb|suf=ች>
+208	።	PUNC	0	
+209	ከጠበልና	NPC	1	<UNK|pre=ከ|suf=ና>
+209	ከቅጠላ	NP	1	<UNK|pre=ከ>
+209	ቅጥል	N	1	<UNK|suf=ል>
+209	ውጪ	PREP	0	
+209	ሌላ	PRON	0	
+209	የህክምና	NP	0	
+209	ዘዴ	N	0	
+209	መኖሩን	VN	0	
+209	ሰምቶ	V	1	<UNK|verb|suf=ቶ>
+209	በማያውቅ	VP	1	<UNK>
+209	ማህበረሰብ	N	0	
+209	ውስጥ	PREP	0	
+209	ሆስፒታል	N	0	
+209	ለመክፈት	NP	0	
+209	አቅሙ	N	0	
+209	የነበራቸው	VREL	0	
+209	ብርቱ	N	1	<UNK|pre=ብ>
+209	ሰው	N	0	
+209	ናቸው	V	0	
+209	።	PUNC	0	
+210	ከጅግጅጋ	NP	1	<UNK|pre=ከ>
+210	ከተማ	N	0	
+210	የሚወጣው	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ው>
+210	ቆሻሻ	ADJ	0	
+210	አብዛኛው	ADJ	0	
+210	የጫት	NP	0	
+210	ገለባና	NC	1	<UNK|suf=ና>
+210	ፊስታል	N	1	<UNK|suf=ል>
+210	መሆናቸውን	VN	0	
+210	የሚናገሩት	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ት>
+210	ስራ	N	0	
+210	አስከያጁ	N	1	<UNK>
+210	በአሁኑ	NP	0	
+210	ወቅት	N	0	
+210	የቤት	NP	0	
+210	ለቤት	NP	0	
+210	የቆሻሻ	NP	1	<UNK|noun|pre=የ>
+210	አሰባሰብና	NC	1	<UNK|suf=ና>
+210	የመንገድ	NP	0	
+210	ጽዳት	N	1	<UNK|suf=ት>
+210	የሚያከናወኑ	VREL	1	<UNK|pre=የ+ሚ>
+210	ኢጀንሲውና	NC	1	<UNK|suf=ና>
+210	የማህበራቱ	NP	1	<UNK|noun|pre=የ|suf=ኡ>
+210	ሰራተኞች	N	0	
+210	150	NUMCR	0	
+210	ሲሆኑ	VP	0	
+210	በ3	NUMP	0	
+210	ተሽከርካሪዎች	N	0	
+210	በመታገዝ	VP	0	
+210	እንደሚሰሩም	VP	1	<UNK|verb|pre=እንደ+ሚ|suf=ም>
+210	ገልጸዋል	V	0	
+210	።	PUNC	0	
+211	መረራ	N	1	<UNK>
+211	ይህንን	PRON	0	
+211	እጅግ	ADV	0	
+211	በጣም	ADJ	0	
+211	ነውረኛ	N	1	<UNK>
+211	የሆነ	VREL	0	
+211	ቅጥፈት	N	1	<UNK|suf=ት>
+211	ሲጽፍ	VP	1	<UNK|pre=ሲ>
+211	ያቀረበው	VREL	0	
+211	ማጣቀሻ	N	0	
+211	የለውም	V	1	<UNK|verb|suf=ም>
+211	።	PUNC	0	
+212	የሚመሩት	NP	1	<UNK|pre=የ+ሚ|suf=ት>
+212	ተቋም	N	0	
+212	የመልካም	ADJP	0	
+212	አስተዳደር	N	0	
+212	ችግር	N	0	
+212	ጎልቶ	V	0	
+212	ይታይባቸዋል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+212	ተብለው	VP	0	
+212	ከተለዩ	NP	1	<UNK|pre=ከ>
+212	ተቋማት	N	0	
+212	አንዱ	NUMCR	0	
+212	መሆኑን	VN	0	
+212	የገለጹት	VREL	0	
+212	ደግሞ	CONJ	0	
+212	የኢትዮጵያ	NP	0	
+212	ኤሌክትሪክ	N	0	
+212	አገልግሎት	N	0	
+212	ዋና	ADJ	0	
+212	ስራ	N	0	
+212	አስፈጻሚ	N	0	
+212	አቶ	ADJ	0	
+212	ጎሳዬ	N	1	<UNK|noun|suf=ዬ>
+212	መንግስቴ	N	1	<UNK|noun|suf=ኤ>
+212	ናቸው	V	0	
+212	።	PUNC	0	
+213	ግንባሩ	N	0	
+213	በመግለጫው	NP	0	
+213	ያጋጠመው	N	1	<UNK|suf=ው>
+213	ችግር	N	0	
+213	በአስቸኳይ	ADJP	0	
+213	ተጣርቶ	N	1	<UNK|suf=ቶ>
+213	ለህዝብ	NP	0	
+213	ይፋ	N	0	
+213	እንዲደረግ	VP	0	
+213	አክሏል	V	1	<UNK|suf=ል>
+213	።	PUNC	0	
+214	የገዛ	ADV	1	<UNK|verb|pre=የ>
+214	ቤተሰቦቹ	N	1	<UNK|noun|suf=ኡ>
+214	የእግር	NP	0	
+214	ኳስ	N	0	
+214	ቡድኑን	N	1	<UNK|noun|suf=ን>
+214	እ	PREP	0	
+214	ኤ	N	0	
+214	አ	N	0	
+214	ከ1967	NUMP	1	<UNK|num>
+214	እስከ	PREP	0	
+214	1983	NUMP	1	<UNK|num>
+214	ድረስ	PREP	0	
+214	በባለቤትነት	NP	0	
+214	ማስተዳደራቸውም	NC	1	<UNK|pre=ማ|suf=ም>
+214	ለሩቢን	NP	1	<UNK|pre=ለ|suf=ን>
+214	የቡድኑን	NP	1	<UNK|noun|pre=የ|suf=ን>
+214	ቤተሰባዊ	N	1	<UNK>
+214	ቁርኝት	N	1	<UNK|suf=ት>
+214	መሰረት	N	0	
+214	ያደረገ	VREL	0	
+214	የእድገት	NP	0	
+214	እቅድ	N	0	
+214	እንዲነድፍ	VP	1	<UNK|pre=እንዲ>
+214	አስገድዶታል	V	1	<UNK|suf=ል>
+214	።	PUNC	0	
+215	በአለም	NP	0	
+215	ታሪክ	N	0	
+215	ውስጥ	PREP	0	
+215	የተነሱ	VREL	1	<UNK|verb|pre=የ|suf=ኡ>
+215	ታላላቅ	ADJ	0	
+215	መሪዎች	N	0	
+215	ህዝባዊ	ADJ	0	
+215	አመጽ	N	1	<UNK|noun>
+215	የወለዳቸው	VREL	1	<UNK|pre=የ|suf=ቸው>
+215	ናቸው	AUX	0	
+215	።	PUNC	0	
+216	ሆረስ	N	1	<UNK>
+216	የሰማይ	NP	1	<UNK|noun|pre=የ>
+216	፣	PUNC	0	
+216	የጸሀይ	NP	1	<UNK|noun|pre=የ>
+216	እና	CONJ	0	
+216	የጨረቃ	NP	1	<UNK|pre=የ>
+216	አምላክ	N	1	<UNK|noun>
+216	ተደርጎ	V	0	
+216	የሚወሰድ	VREL	1	<UNK|pre=የ+ሚ>
+216	ሲሆን	AUX	0	
+216	፣	PUNC	0	
+216	የጭልፊት	NP	1	<UNK|pre=የ|suf=ት>
+216	ራስ	N	0	
+216	ባለው	VP	0	
+216	ሰው	N	0	
+216	ነበር	AUX	0	
+216	ተመስሎ	V	1	<UNK>
+216	የሚቀርበው	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ው>
+216	።	PUNC	0	
+217	ከዚህ	PRONP	0	
+217	ባሻገርም	N	1	<UNK|suf=ም>
+217	በአፍሪካና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+217	ሌሎች	PRON	0	
+217	ቦታዎች	N	0	
+217	ያሉ	VREL	0	
+217	ግጭቶች	N	0	
+217	ላይም	PREP	0	
+217	ትኩረታቸውን	N	1	<UNK|noun|suf=ን>
+217	ያደረጉበት	VREL	1	<UNK|verb|pre=የ|suf=በት>
+217	ወቅት	N	0	
+217	ነበር	AUX	0	
+217	።	PUNC	0	
+218	ከዚያም	PRONP	0	
+218	አምስቱን	PRON	1	<UNK|other|suf=ን>
+218	ነጥቦች	N	0	
+218	በአእምሯችን	N	1	<UNK>
+218	ይዘን	VN	1	<UNK|verb|suf=ን>
+218	አንዳንዶች	N	1	<UNK>
+218	ለመረዳት	NP	0	
+218	አስቸጋሪ	ADJ	0	
+218	ሆነው	AUX	0	
+218	የሚያገኟቸውን	VREL	1	<UNK|pre=የ+ሚ|suf=ን>
+218	ሁለት	NUMCR	0	
+218	የመጽሀፍ	NP	0	
+218	ቅዱስ	ADJ	0	
+218	ዘገባዎች	N	0	
+218	እንመረምራለን	V	1	<UNK|suf=ን>
+218	።	PUNC	0	
+219	የአቶ	NP	0	
+219	መለስና	NC	1	<UNK|verb|suf=ና>
+219	አጃቢዎቻቸው	N	1	<UNK|suf=ቸው>
+219	ጉዞ	N	0	
+219	ሁሌም	VN	1	<UNK|suf=ም>
+219	ይሄው	V	1	<UNK>
+219	ነው	AUX	0	
+219	።	PUNC	0	
+220	ገብርዬ	N	1	<UNK|suf=ዬ>
+220	፣	PUNC	0	
+220	ምክንያቷን	N	1	<UNK|noun|suf=ን>
+220	ሊገምት	VP	1	<UNK|pre=ሊ|suf=ት>
+220	ባይችልም	V	1	<UNK|suf=ም>
+220	፣	PUNC	0	
+220	ድርቅ	N	0	
+220	ብላ	VP	0	
+220	መነሳትዋ	N	1	<UNK|suf=ዋ>
+220	ደስ	PRON	1	<UNK|other>
+220	አላለውም	V	1	<UNK|verb|pre=አል|suf=ም>
+220	።	PUNC	0	
+221	የባለንብረቶቹ	NP	1	<UNK|pre=የ>
+221	የካሳ	NP	1	<UNK|pre=የ>
+221	ክፍያ	N	0	
+221	የዘገየውም	NP	1	<UNK|pre=የ|suf=ም>
+221	የዋጋ	NP	1	<UNK|noun|pre=የ>
+221	ትመናው	N	1	<UNK|suf=ው>
+221	የሚከናወነው	VREL	0	
+221	ፕሮጀክቱ	N	0	
+221	የሚያልፍባቸው	N	1	<UNK>
+221	ወረዳዎች	N	0	
+221	በሚፈጥሩት	VP	1	<UNK|verb|pre=በ+ሚ|suf=ት>
+221	የተጋነነ	NP	1	<UNK|pre=የ>
+221	የዋጋ	NP	1	<UNK|noun|pre=የ>
+221	ትመናና	NC	1	<UNK|suf=ና>
+221	በባለንብረቶቹ	NP	1	<UNK|pre=በ>
+221	የተጋነነ	NP	1	<UNK|pre=የ>
+221	ክፍያ	N	0	
+221	ይከፈለኝ	N	1	<UNK|suf=ኝ>
+221	በሚል	VP	0	
+221	የተሳሳተ	ADJ	0	
+221	አመለካከት	N	0	
+221	ምክንያት	N	0	
+221	ነው	AUX	0	
+221	ብለዋል	V	0	
+221	።	PUNC	0	
+222	በፍቅር	NP	1	<UNK|noun|pre=በ>
+222	ስሜት	N	0	
+222	እንደተሞላ	VP	1	<UNK|pre=እንደ>
+222	እመር	N	1	<UNK>
+222	ብሎ	VP	0	
+222	ጓደኞቹን	N	1	<UNK|noun|suf=ን>
+222	ጥብቅ	N	0	
+222	አድርጎ	V	0	
+222	በማቀፍ	VP	1	<UNK|pre=በ+ማ>
+222	ሳማቸው	V	1	<UNK|suf=ቸው>
+222	።	PUNC	0	
+223	የኦሮሚያ	NP	0	
+223	ብሄራዊ	ADJ	0	
+223	ክልላዊ	ADJ	0	
+223	መንግስት	N	0	
+223	684	NUMCR	1	<UNK|num>
+223	ሚሊዮን	NUMCR	0	
+223	ብር	N	0	
+223	የእርዳታ	NP	0	
+223	በጀት	N	0	
+223	መድቧል	V	0	
+223	፤	PUNC	0	
+223	ለመጠባበቂያ	NP	1	<UNK|pre=ለ>
+223	ፈንድ	N	0	
+223	ድጋፍ	N	0	
+223	ከህብረተሰቡ	NP	1	<UNK|noun|pre=ከ|suf=ኡ>
+223	34	NUMCR	0	
+223	ነጥበ	N	1	<UNK>
+223	1	NUMCR	0	
+223	ሚሊዮን	NUMCR	0	
+223	ብር	N	0	
+223	እንዲሁም	PRONP	0	
+223	ከክልሉ	NP	0	
+223	አደጋ	N	0	
+223	መከላከልና	NC	0	
+223	ዝግጁነት	N	0	
+223	ኮምሽን	N	1	<UNK|suf=ን>
+223	ሰራተኞች	N	0	
+223	ከደሞዛቸው	VP	1	<UNK|pre=ከ|suf=ቸው>
+223	በማዋጠት	NP	1	<UNK|pre=በ+ማ|suf=ት>
+223	96	NUMP	1	<UNK|num>
+223	ሺህ	PRON	1	<UNK|other>
+223	ብር	N	0	
+223	ድጋፍ	N	0	
+223	ቀርቧል	V	0	
+223	።	PUNC	0	
+224	ሁኔታውን	N	0	
+224	መርምረው	VP	1	<UNK|suf=ው>
+224	ውሳኔ	N	0	
+224	ላይ	PREP	0	
+224	ሳይደርሱ	VP	1	<UNK|verb|pre=ሳይ|suf=ኡ>
+224	እና	CONJ	0	
+224	ህዝቡ	N	0	
+224	በራሱ	PRONP	0	
+224	ግምገማ	N	0	
+224	በምርጫው	NP	0	
+224	ባይሳተፍ	N	1	<UNK>
+224	ለአንዴና	ADJC	0	
+224	ለመጨረሻ	ADJ	0	
+224	ጊዜ	N	0	
+224	ተቃዋሚ	ADJ	0	
+224	ፓርቲዎች	N	0	
+224	ከህዝብ	NP	0	
+224	ይፋቱና	NC	1	<UNK|suf=ና>
+224	አጎብዳጅነታቸው	N	1	<UNK|suf=ቸው>
+224	ይፋ	N	0	
+224	ይሆናል	V	0	
+224	ማለት	VN	0	
+224	ነው	AUX	0	
+224	።	PUNC	0	
+225	ስደታ	N	1	<UNK>
+225	ለማርያም	NP	1	<UNK|noun|pre=ለ>
+225	ወማህሌተ	N	1	<UNK>
+225	ጽጌ	V	1	<UNK>
+225	/	PUNC	0	
+225	በመላው	NP	0	
+225	አለም	N	0	
+225	ለምትገኙ	N	1	<UNK>
+225	ኦርቶክሳውያን	N	1	<UNK|suf=ን>
+225	በሙሉ	ADJP	0	
+225	እንኳን	N	0	
+225	ለቁስቋም	NP	1	<UNK|pre=ለ|suf=ም>
+225	ማርያም	N	0	
+225	አመታዊ	ADJ	0	
+225	በአል	N	0	
+225	በሰላም	NP	0	
+225	አደረሳችሁ	V	1	<UNK|suf=ችሁ>
+225	!	PUNC	0	
+226	እሱ	PRON	1	<UNK|other>
+226	ወደ	PREP	0	
+226	ሆስፒታል	N	0	
+226	፤	PUNC	0	
+226	እሷ	PRON	1	<UNK|other>
+226	ወደ	PREP	0	
+226	ወህኒ	N	1	<UNK>
+226	ቤት	N	0	
+226	!	PUNC	0	
+227	ታዲያ	UNC	1	<UNK|conjunction>
+227	በዚህ	PRONP	0	
+227	ማን	PRON	1	<UNK|other>
+227	ይጎዳል	V	1	<UNK|suf=ል>
+227	።	PUNC	0	
+228	ሰኞ	N	0	
+228	እለት	N	0	
+228	ጠ/ሚ/ር	N	1	<UNK>
+228	አቢይ	N	1	<UNK|noun>
+228	በተወካዮች	NP	0	
+228	ም/ቤት	N	1	<UNK|pre=ም|suf=ት>
+228	በኩል	PREP	0	
+228	ለመላው	ADJP	0	
+228	የኢትዮጵያ	NP	0	
+228	ህዝብ	N	0	
+228	ባስተላለፉት	N	1	<UNK|suf=ት>
+228	መልእክት	N	0	
+228	ላይ	PREP	0	
+228	የህዳሴ	NP	1	<UNK|pre=የ>
+228	ግድብ	N	0	
+228	ስምምነት	N	0	
+228	ፊርማ	N	0	
+228	እንዲዘገይ	VP	1	<UNK|pre=እንዲ>
+228	አመራር	N	0	
+228	ሰጥቻለሁ	V	1	<UNK|suf=ሁ>
+228	ብለዋል	V	0	
+228	።	PUNC	0	
+229	ስለስማቸው	NP	1	<UNK|noun|pre=ስለ|suf=ኣቸው>
+229	ለመግቢያ	NP	1	<UNK|noun|pre=ለ>
+229	ያህል	NC	0	
+229	ይህንን	PRON	0	
+229	ካልን	N	1	<UNK>
+229	መጽሀፍ	N	1	<UNK|noun>
+229	ቅዱስ	ADJ	0	
+229	ስለቅዱሳን	NP	1	<UNK|noun|pre=ስለ>
+229	ስም	N	0	
+229	ምንእንደሚል	PRON	1	<UNK|pre=ም|suf=ል>
+229	አንዳንድ	PRON	0	
+229	ነገሮችን	N	1	<UNK|noun|suf=ን>
+229	እንመልከት	V	1	<UNK|suf=ት>
+229	።	PUNC	0	
+230	ጋዜጣው	N	0	
+230	ቆሻሻ	ADJ	0	
+230	ይዘት	N	0	
+230	ያለውና	VPC	0	
+230	አመጽ	N	1	<UNK|noun>
+230	ቀስቃሽ	N	1	<UNK|suf=ሽ>
+230	ነው	AUX	0	
+230	አቶ	ADJ	0	
+230	ሽመልስ	N	0	
+230	ከማል	NP	1	<UNK|pre=ከ|suf=ል>
+230	በሚኒስትር	NP	1	<UNK|noun|pre=በ>
+230	መአረግ	N	1	<UNK>
+230	የመንግስት	NP	0	
+230	ኮሙኒኬሽን	N	1	<UNK|suf=ን>
+230	ጉዳዮች	N	0	
+230	ጽ	V	1	<UNK>
+230	/	PUNC	0	
+230	/	PUNC	0	
+230	ቤት	N	0	
+230	ም	V	1	<UNK>
+230	/	PUNC	0	
+230	/	PUNC	0	
+230	ሀላፊ	N	0	
+230	የ	N	1	<UNK>
+230	አቶ	ADJ	0	
+230	ሽመልሽ	N	1	<UNK|suf=ሽ>
+230	ንግግር	N	0	
+230	የወረደ	VREL	1	<UNK|verb|pre=የ>
+230	ቢሆንም	VP	0	
+230	የማተሚያ	NP	1	<UNK|pre=የ+ማ>
+230	ችግሩ	N	0	
+230	ጠ	V	1	<UNK>
+230	/	PUNC	0	
+230	/	PUNC	0	
+230	ሚኒስትሩ	N	0	
+230	እንዳስተባበሉት	N	1	<UNK|suf=ት>
+230	እንዳልሆነ	VP	0	
+230	በግልጽ	VP	1	<UNK|adjective|pre=በ>
+230	ያረጋግጣል	V	1	<UNK|suf=ል>
+230	።	PUNC	0	
+231	ለልማቱ	NP	0	
+231	ተነሽ	N	1	<UNK|suf=ሽ>
+231	ለሆኑት	VP	0	
+231	ምትክ	N	0	
+231	ቦታዎች	N	0	
+231	የሚሰጣቸውን	VREL	1	<UNK|pre=የ+ሚ|suf=ን>
+231	አቀናጅቶ	V	1	<UNK|suf=ቶ>
+231	የሚሰራ	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ኣ>
+231	ኮሚቴ	N	0	
+231	ተቋቁሞ	V	0	
+231	በመንቀሳቀስ	NP	0	
+231	ባለሀብቶች	N	0	
+231	ወደ	PREP	0	
+231	ልማት	N	0	
+231	የሚገቡበት	VREL	0	
+231	ሁኔታ	N	0	
+231	እየተመቻቸ	V	0	
+231	መሆኑን	VN	0	
+231	ገልጸዋል	V	0	
+231	።	PUNC	0	
+232	ጥር	N	0	
+232	፳፰	V	1	<UNK>
+232	/	PUNC	0	
+232	ሀያ	NUMCR	0	
+232	ስምንት	NUMCR	0	
+232	/	PUNC	0	
+232	ቀን	N	0	
+232	፳፻፯	N	1	<UNK>
+232	አ/ም	NC	1	<UNK|suf=ም>
+232	ኢሳት	N	1	<UNK|noun>
+232	ዜና	N	0	
+232	:	N	1	<UNK>
+232	ፎርቹን	N	1	<UNK|suf=ን>
+232	ሳምንታዊ	ADJ	0	
+232	ጋዜጣ	N	0	
+232	እንደዘገበው	VP	0	
+232	፤	PUNC	0	
+232	ሆቴሉ	N	1	<UNK|noun|suf=ኡ>
+232	የሚፈርሰው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+232	በአካባቢው	NP	0	
+232	ለሚሰራ	N	1	<UNK>
+232	የ	N	1	<UNK>
+232	ነጥብ	N	0	
+232	ኪሎ	N	0	
+232	ሜትር	N	0	
+232	መንገድ	N	0	
+232	ፕሮጀክት	N	0	
+232	ተብሎ	V	0	
+232	ነው	AUX	0	
+232	።	PUNC	0	
+233	የኢትዮጵያ	NP	0	
+233	ጉማሬ	N	1	<UNK>
+233	ትውልድ	N	0	
+233	በተጠናበረ	NP	1	<UNK|pre=በ>
+233	አመለካከት	N	0	
+233	ኢላማውን	N	1	<UNK|suf=ን>
+233	የሳተ	NP	1	<UNK|pre=የ>
+233	ብቻ	ADV	0	
+233	ሳይሆን	AUX	0	
+233	፤	PUNC	0	
+233	ቅርብ	ADJ	0	
+233	አላሚና	NC	1	<UNK|suf=ና>
+233	አስተሳሰበ	N	1	<UNK>
+233	ጥቂት	ADJ	0	
+233	፤	PUNC	0	
+233	ለራሱ	NP	1	<UNK|noun|pre=ለ|suf=ኡ>
+233	ብቻ	NP	0	
+233	እርባና	NC	1	<UNK|suf=ና>
+233	ቢስ	N	1	<UNK>
+233	አጀንዳ	N	0	
+233	የሚያወጣ	VREL	1	<UNK|pre=የ+ሚ>
+233	ጭፍን	N	1	<UNK|suf=ን>
+233	ትውልድ	N	0	
+233	ነው	AUX	0	
+233	።	PUNC	0	
+234	ቡና	N	0	
+234	ስፔሻሊቲ	N	1	<UNK|pre=ስ>
+234	አለው	V	0	
+234	።	PUNC	0	
+235	የትናንት	NP	1	<UNK|adverb|pre=የ>
+235	ፍሬም	NC	1	<UNK|noun|suf=ም>
+235	ለዛሬ	ADJP	1	<UNK|adverb|pre=ለ>
+235	ዘር	N	0	
+235	ነው	AUX	0	
+235	።	PUNC	0	
+236	ዜጎች	N	0	
+236	የግንቦት	NP	1	<UNK|noun|pre=የ>
+236	20	NUMCR	0	
+236	20	NUMCR	0	
+236	ፍሬ	N	0	
+236	በሆነውና	VPC	1	<UNK|verb|pre=በ|suf=ና>
+236	የመምረጥና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+236	የመመረጥ	NP	1	<UNK|pre=የ>
+236	ህገመንግስታዊ	N	1	<UNK>
+236	መብት	N	0	
+236	በመጠቀም	NP	0	
+236	ላለፉት	VP	0	
+236	24	NUMCR	0	
+236	24	NUMCR	0	
+236	አመታት	N	0	
+236	ከመላው	NP	1	<UNK|noun|pre=ከ|suf=ው>
+236	ህዝባችን	N	1	<UNK|noun|suf=ኣችን>
+236	ጋር	PREP	0	
+236	በመሆን	NP	0	
+236	አገራችንን	N	1	<UNK|noun|suf=ን>
+236	ወደ	PREP	0	
+236	እድገትና	NC	0	
+236	ብልጽግና	N	1	<UNK|noun>
+236	እንድትገሰግስ	VP	1	<UNK|pre=እንድ>
+236	ያደረጋትን	N	1	<UNK|suf=ን>
+236	ኢህአዴግን	N	1	<UNK|noun|suf=ን>
+236	ምርጫቸው	N	1	<UNK|noun|suf=ቸው>
+236	በማድረግ	NP	0	
+236	ባረጋገጡበት	VP	1	<UNK|suf=በት>
+236	ማግስት	N	0	
+236	ይህንን	PRON	0	
+236	የድልና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+236	የነጻነት	NP	1	<UNK|noun|pre=የ>
+236	ቀን	N	0	
+236	ማክበር	N	1	<UNK|noun>
+236	ለመላው	ADJP	0	
+236	የአገራችን	N	1	<UNK>
+236	ህዝብም	N	0	
+236	ሆነ	CONJ	0	
+236	ለልማት	NP	0	
+236	አጋሮቻችን	N	1	<UNK|noun|suf=ኣችን>
+236	ድርብ	N	1	<UNK>
+236	ድል	N	0	
+236	ነው	AUX	0	
+236	።	PUNC	0	
+237	ከ1933	NUMP	1	<UNK|num>
+237	አንስቶ	PREP	0	
+237	በጀርመን	NP	0	
+237	የያህዌ	NP	1	<UNK|pre=የ>
+237	ምስክሮች	N	1	<UNK|pre=ም|suf=ች>
+237	እንቅስቃሴ	N	0	
+237	ታገደ	V	1	<UNK>
+237	።	PUNC	0	
+238	አሁን	ADV	0	
+238	በግልጽ	ADJP	1	<UNK|adjective|pre=በ>
+238	እንደሚታየው	NP	1	<UNK|verb|pre=እንደ+ሚ|suf=ው>
+238	ግን	CONJ	0	
+238	ከዚህ	PRON	0	
+238	ቀደም	ADV	0	
+238	የተሾመውን	VREL	1	<UNK|verb|pre=የ|suf=ን>
+238	ደመቀ	N	0	
+238	መኮንንን	VN	1	<UNK|suf=ን>
+238	ጨምሮ	V	0	
+238	አገሪቱ	N	0	
+238	ሶስት	NUMCR	0	
+238	ምክትል	N	0	
+238	ጠ	V	1	<UNK>
+238	/	PUNC	0	
+238	/	PUNC	0	
+238	ሚኒስትሮች	N	0	
+238	ሊኖሯት	VP	1	<UNK|pre=ሊ|suf=ት>
+238	ነው	AUX	0	
+238	።	PUNC	0	
+239	ምንዛሬው	N	1	<UNK|pre=ም|suf=ው>
+239	በገበያ	NP	0	
+239	የሚወሰን	VN	0	
+239	ቢሆን	VP	0	
+239	ኖሮ	V	1	<UNK>
+239	፣	PUNC	0	
+239	ልዩነቱ	N	1	<UNK|noun|suf=ኡ>
+239	ከፍተኛ	ADJ	0	
+239	እንደሆነ	AUX	0	
+239	፣	PUNC	0	
+239	በቁጥር	NP	1	<UNK|noun|pre=በ>
+239	ይገልጸዋል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+239	።	PUNC	0	
+240	በ	PREP	0	
+240	እርግ	N	1	<UNK>
+240	ጥ	N	1	<UNK>
+240	በንጉሳዊው	NP	1	<UNK|pre=በ|suf=ው>
+240	ዘመን	N	0	
+240	፣	PUNC	0	
+240	ከስርአቱም	NPC	1	<UNK|noun|pre=ከ|suf=ም>
+240	መውደቅ	VN	0	
+240	በኋላ	PREP	0	
+240	ባሉት	VP	0	
+240	መንግስታትከፍተኛ	N	1	<UNK>
+240	የሆነ	VREL	0	
+240	የመሰረተ	NP	0	
+240	ልማት	N	0	
+240	ስራዎች	N	0	
+240	ተመዝግበዋል	V	0	
+240	።	PUNC	0	
+241	የፓርላማው	NP	1	<UNK|noun|pre=የ|suf=ው>
+241	የአሰራርና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+241	የአባላት	NP	1	<UNK|noun|pre=የ|suf=ኣት>
+241	ስነ	N	1	<UNK|noun>
+241	ምግባር	N	1	<UNK|pre=ም>
+241	ደንብ	N	0	
+241	እንደሚለው	VP	1	<UNK|verb|pre=እንደ+ሚ|suf=ው>
+241	የዚህ	PRONP	0	
+241	ልዩ	ADJ	0	
+241	ኮሚቴ	N	0	
+241	ሰብሳቢ	N	0	
+241	የፓርላማው	NP	1	<UNK|noun|pre=የ|suf=ው>
+241	አፈ	N	0	
+241	ጉባኤ	N	0	
+241	እንደሚሆኑ	VP	0	
+241	፣	PUNC	0	
+241	ሰብሳቢውንና	NC	1	<UNK|suf=ና>
+241	ምክትል	ADJ	0	
+241	ሰብሳቢውን	N	1	<UNK|suf=ን>
+241	ጨምሮ	V	0	
+241	ልዩ	ADJ	0	
+241	ኮሚቴው	N	0	
+241	ሰባት	NUMCR	0	
+241	አባላት	N	0	
+241	እንደሚኖሩትና	VPC	0	
+241	በምክር	NP	0	
+241	ቤቱ	N	0	
+241	እንደሚመረጡ	VP	1	<UNK|pre=እንደ+ሚ>
+241	ይገልጻል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+241	።	PUNC	0	
+242	ከሁሉም	PRONP	0	
+242	በላይ	PREP	0	
+242	አምልኮተ	N	1	<UNK>
+242	እግዚአብሄር	N	1	<UNK|noun>
+242	መፈጸሚያዎች	N	1	<UNK|suf=ዎች>
+242	አብያተ	ADJ	0	
+242	ክርስቲያናት	N	0	
+242	በተቃጠሉባቸው	VP	1	<UNK|pre=በ|suf=ባቸው>
+242	አህጉረ	N	1	<UNK>
+242	ስብከት	N	0	
+242	የሚገኙት	VREL	0	
+242	የሀይማኖት	NP	0	
+242	አባቶች	N	0	
+242	፥	N	1	<UNK>
+242	ካህናትና	NC	0	
+242	ምእመናን	N	0	
+242	ድምጻቸውን	N	1	<UNK|noun|suf=ን>
+242	ከፍ	ADV	0	
+242	አድርገው	VP	0	
+242	ለመንግስትና	NPC	1	<UNK|noun|pre=ለ|suf=ና>
+242	ለቅዱስ	ADJP	1	<UNK|adjective|pre=ለ>
+242	ሲኖዶስ	N	0	
+242	ለምን	ADV	1	<UNK|other|pre=ለ>
+242	አያሰሙም	V	1	<UNK|suf=ም>
+242	።	PUNC	0	
+243	የካህናትንም	NP	1	<UNK|pre=የ|suf=ም>
+243	ወደ	PREP	0	
+243	አዲስ	ADJ	0	
+243	አበባ	N	0	
+243	መምጣት	VN	0	
+243	ሊገታ	N	1	<UNK>
+243	ሰለሚችል	V	1	<UNK|suf=ል>
+243	ሀሳቡ	VN	1	<UNK|noun|suf=ኡ>
+243	በጉባኤው	NP	0	
+243	ተቀባይነትን	N	1	<UNK|noun|suf=ን>
+243	አግኝቷል	V	0	
+243	።	PUNC	0	
+244	ለምሳሌ	NP	1	<UNK|noun|pre=ለ>
+244	የምኒልክ	N	1	<UNK>
+244	ጦር	N	0	
+244	ወደ	PREP	0	
+244	አካባቢው	N	0	
+244	ሲደርስ	V	0	
+244	፣	PUNC	0	
+244	ንጉሶቹ	N	1	<UNK|noun|suf=ኡ>
+244	ተሰበሰቡና	NC	1	<UNK|suf=ና>
+244	እንዴት	PRON	0	
+244	ነው	AUX	0	
+244	።	PUNC	0	
+245	አንዳንዶቹ	PRON	0	
+245	እንዲህ	PRON	1	<UNK|adverb>
+245	በማድረጋቸው	NP	1	<UNK|noun|pre=በ|suf=ኣቸው>
+245	ማንንም	PRONC	1	<UNK|other|suf=ም>
+245	እንዳልጎዱ	N	1	<UNK>
+245	ይሰማቸው	V	1	<UNK|verb|pre=ይ|suf=ኣቸው>
+245	ይሆናል	V	0	
+245	።	PUNC	0	
+246	በዚህ	PRONP	0	
+246	ጽሁፍ	N	1	<UNK|noun>
+246	ያሉት	VREL	0	
+246	መረጃዎች	N	0	
+246	የተገኙት	VP	0	
+246	ከሚከተሉት	VP	1	<UNK|verb|pre=ከ+ሚ|suf=ት>
+246	መጻህፍት	N	0	
+246	/	PUNC	0	
+246	/	PUNC	0	
+246	ጸሀፊዎች	N	0	
+246	ሲሆን	VP	0	
+246	መጣጥፌ	N	1	<UNK>
+246	ውስጥ	PREP	0	
+246	የደራሲዎቹ	NP	1	<UNK|noun|pre=የ|suf=ኡ>
+246	ስምና	NC	1	<UNK|noun|suf=ና>
+246	ገጽ	N	1	<UNK|noun>
+246	ብቻ	ADV	0	
+246	እየጠቀስኩ	VP	1	<UNK|suf=ኩ>
+246	አልፋለሁ	V	1	<UNK|verb|suf=ሁ>
+246	።	PUNC	0	
+247	ሳሩ	N	1	<UNK>
+247	ከሌላው	PRON	0	
+247	የሳር	NP	1	<UNK|pre=የ>
+247	አይነት	N	0	
+247	በተለየ	VP	0	
+247	መልኩ	N	0	
+247	እርጥብ	V	1	<UNK>
+247	ነው	AUX	0	
+247	።	PUNC	0	
+248	ይህች	N	1	<UNK|suf=ች>
+248	አገር	N	0	
+248	እኮ	PRON	1	<UNK|other>
+248	ጥንታዊና	NC	1	<UNK|suf=ና>
+248	ብዙ	ADJ	0	
+248	የሚያውቅ	VREL	1	<UNK|verb|pre=የ+ሚ+ይ>
+248	ህዝብ	N	0	
+248	ያለባት	VP	0	
+248	ነች	V	1	<UNK|verb>
+248	።	PUNC	0	
+249	የጂኦ	NP	1	<UNK|pre=የ>
+249	ፖለቲካ	N	0	
+249	ተንታኙ	N	1	<UNK>
+249	አቶ	ADJ	0	
+249	ልኡልሰገድ	N	1	<UNK|pre=ል>
+249	ግርማ	N	0	
+249	በዚህ	PRONP	0	
+249	ሀሳብ	N	0	
+249	ይስማማሉ	V	1	<UNK>
+249	።	PUNC	0	
+250	ይህ	PRON	0	
+250	ምህረት	N	0	
+250	የለሽ	ADJ	0	
+250	ተግባሩም	N	1	<UNK|noun|suf=ም>
+250	ወደ	PREP	0	
+250	ተቀረው	VP	1	<UNK|suf=ው>
+250	አለም	N	0	
+250	እንደ	PREP	0	
+250	ሰደድ	N	1	<UNK>
+250	እሳት	N	0	
+250	ተዛመተ	V	1	<UNK>
+250	።	PUNC	0	
+251	11	NUMCR	0	
+251	11	NUMCR	0	
+251	በተጨማሪም	NP	0	
+251	ኢዩ	N	1	<UNK>
+251	በኢይዝራኤል	NP	1	<UNK|pre=በ|suf=ል>
+251	ከአክአብ	NP	1	<UNK|pre=ከ>
+251	ቤት	N	0	
+251	የቀሩትን	VREL	1	<UNK|verb|pre=የ|suf=ን>
+251	ሁሉ	PRON	0	
+251	እንዲሁም	PRONP	0	
+251	ታዋቂ	ADJ	0	
+251	የሆኑ	VREL	0	
+251	ሰዎቹን	N	1	<UNK|noun|suf=ን>
+251	፣	PUNC	0	
+251	ወዳጆቹንና	NC	1	<UNK|noun|suf=ና>
+251	ካህናቱን	N	1	<UNK|suf=ን>
+251	አንድም	ADJ	0	
+251	ሳያስቀር	N	1	<UNK>
+251	ገደላቸው	N	1	<UNK|noun|suf=ኣቸው>
+251	።	PUNC	0	
+252	ምናልባት	ADV	0	
+252	ሄግል	V	1	<UNK|suf=ል>
+252	፤	PUNC	0	
+252	የዘመን	NP	1	<UNK|noun|pre=የ>
+252	መንፈስ	N	0	
+252	፤	PUNC	0	
+252	የታሪክ	NP	0	
+252	ሂደትን	N	1	<UNK|noun|suf=ን>
+252	ይወስናል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+252	እያለ	V	0	
+252	የሚናገረው	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ው>
+252	፤	PUNC	0	
+252	በየዘመኑ	NP	1	<UNK|noun|pre=በየ|suf=ኡ>
+252	ገንኖ	N	1	<UNK>
+252	የሚታየውን	VREL	0	
+252	ፍልስፍናንና	NC	1	<UNK|noun|suf=ና>
+252	ባህልን	N	0	
+252	ለመግለጽ	NP	1	<UNK|noun|pre=ለ>
+252	ፈልጎ	N	1	<UNK|verb|suf=ኦ>
+252	ይሆን	V	0	
+252	።	PUNC	0	
+253	ከፓርቲው	NP	0	
+253	ደንብ	N	0	
+253	ውጪ	PREP	0	
+253	የሚያፈነግጡ	VREL	1	<UNK|pre=የ+ሚ>
+253	ሊሰረዙ	VP	1	<UNK|pre=ሊ>
+253	እንደሚችሉ	VP	0	
+253	የጠቆሙት	VREL	0	
+253	ጠቅላይ	ADJ	0	
+253	ሚኒስትሩ	N	0	
+253	፣	PUNC	0	
+253	ኢህአዴግን	N	1	<UNK|noun|suf=ን>
+253	ከግንባር	NP	1	<UNK|noun|pre=ከ>
+253	ወደ	PREP	0	
+253	አንድ	NUMCR	0	
+253	የተዋሀደ	NP	1	<UNK|pre=የ>
+253	ፓርቲ	N	0	
+253	የማሸጋገር	NP	1	<UNK|pre=የ+ማ>
+253	ስራም	N	0	
+253	ጎን	PREP	0	
+253	ለጎን	NP	0	
+253	ወደፊት	PREP	0	
+253	እንደሚካሄድ	VP	0	
+253	ጠቁመዋል	V	0	
+253	።	PUNC	0	
+254	እኛ	PRON	1	<UNK|other>
+254	የገጠር	NP	0	
+254	ነዋሪዎች	N	0	
+254	ነን	V	1	<UNK|verb>
+254	፤	PUNC	0	
+254	በገጠር	NP	0	
+254	ውስጥ	PREP	0	
+254	ልክ	N	1	<UNK|noun>
+254	እንደ	PREP	0	
+254	አያት	N	1	<UNK|noun>
+254	ቅድመ	ADJ	0	
+254	አያቶቻችን	N	1	<UNK|noun|suf=ኣችን>
+254	ቤት	N	0	
+254	እንሰራለን	V	1	<UNK|verb|pre=እን|suf=ን>
+254	፤	PUNC	0	
+254	ይህንንም	PRONC	0	
+254	ለማድረግ	NP	0	
+254	የማንም	NUMP	1	<UNK|other|pre=የ|suf=ም>
+254	ፍቃድ	N	0	
+254	አያሻንም	V	1	<UNK|suf=ም>
+254	!	PUNC	0	
+255	ኢትዮጵያውያን	N	0	
+255	የዚህ	PRONP	0	
+255	ታላቅ	ADJ	0	
+255	መድረክ	N	0	
+255	አዘጋጆች	N	0	
+255	መሆናችን	N	1	<UNK|noun|suf=ኣችን>
+255	ታላቅ	ADJ	0	
+255	ኩራት	N	1	<UNK|suf=ት>
+255	እንዲሰማን	N	1	<UNK>
+255	ያደርገናል	V	1	<UNK|suf=ል>
+255	።	PUNC	0	
+256	ከብዙ	ADJP	1	<UNK|adjective|pre=ከ>
+256	ጊዜ	N	0	
+256	ጀምሮ	V	0	
+256	ስለአንድ	PRONP	1	<UNK|other|pre=ስለ>
+256	በእብደቱ	NP	1	<UNK|pre=በ>
+256	ስለሚታወቅ	VP	1	<UNK|verb|pre=ስለ+ሚ>
+256	የኢራን	NP	1	<UNK|pre=የ|suf=ን>
+256	ሰው	N	0	
+256	የሚተረት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+256	አንድ	NUMCR	0	
+256	ወግ	N	0	
+256	አለ	V	0	
+256	።	PUNC	0	
+257	ይሁን	NP	0	
+257	እንጂ	CONJ	0	
+257	ቦርዱ	N	0	
+257	የሀብት	NP	0	
+257	ክፍፍሉ	N	1	<UNK>
+257	የፓርቲው	NP	0	
+257	ህገ	N	1	<UNK|noun|suf=ኧ>
+257	ደንብ	N	0	
+257	ሁሉም	PRON	0	
+257	ፓርቲዎች	N	0	
+257	በግንባሩ	NP	0	
+257	የጋራ	ADJ	0	
+257	ንብረት	N	0	
+257	እኩል	ADV	0	
+257	የመጠቀም	NP	1	<UNK|noun|pre=የ>
+257	መብት	N	0	
+257	አላቸው	V	0	
+257	በማለት	VP	0	
+257	ያስቀመጠውን	N	1	<UNK|suf=ን>
+257	መመሪያ	N	0	
+257	መሰረት	N	0	
+257	በማድረግ	NP	0	
+257	ውሳኔ	N	0	
+257	መስጠቱን	VN	0	
+257	ጠቁሞ	V	0	
+257	፤	PUNC	0	
+257	ሆኖም	VC	0	
+257	ብልጽግና	N	1	<UNK|noun>
+257	ከዚህ	PRONP	0	
+257	የተለየ	ADJ	0	
+257	ውጤት	N	0	
+257	ሊያስከትል	VP	1	<UNK|pre=ሊ|suf=ል>
+257	የሚችል	VREL	0	
+257	ማስረጃ	N	0	
+257	ወይም	CONJ	0	
+257	ሰነድ	N	0	
+257	ካለው	VP	0	
+257	ለአጣሪው	VP	1	<UNK|pre=ለ|suf=ው>
+257	ማቅረብ	VN	0	
+257	እንደሚችል	VP	0	
+257	አስታውቋል	V	0	
+257	።	PUNC	0	
+258	ታዲያ	UNC	1	<UNK|conjunction>
+258	አንተ	V	1	<UNK|other>
+258	ይህን	PRON	0	
+258	ማወቅህ	N	1	<UNK>
+258	ምን	PRON	0	
+258	ስሜት	N	0	
+258	ሊያሳድርብህ	N	1	<UNK>
+258	ይገባል	V	0	
+258	።	PUNC	0	
+259	ከዚህም	PRONP	0	
+259	በተጨማሪም	NPC	0	
+259	የአገሪቱ	NP	0	
+259	የቁጠባ	NP	0	
+259	ባህል	N	0	
+259	እንዲያድግ	VP	0	
+259	ቤት	N	0	
+259	ገንቢዎች	N	1	<UNK|suf=ዎች>
+259	፣	PUNC	0	
+259	ገዥዎችና	NC	1	<UNK|noun|suf=ና>
+259	ማስፋፋት	VN	0	
+259	የሚፈልጉ	VREL	0	
+259	ሰዎች	N	0	
+259	ገንዘብ	N	0	
+259	እንዲቆጥቡ	VP	1	<UNK|pre=እንዲ>
+259	የተለያዩ	VREL	0	
+259	ተስማሚ	ADJ	0	
+259	የቁጠባ	NP	0	
+259	አገልግሎቶችን	N	0	
+259	ይሰጣል	V	0	
+259	።	PUNC	0	
+260	የመጀመሪያው	NP	0	
+260	ከ	PREP	0	
+260	1966	NUMCR	1	<UNK|num>
+260	1966	NUMCR	1	<UNK|num>
+260	ቱ	N	1	<UNK>
+260	አብዮት	N	1	<UNK|suf=ት>
+260	በፊት	PREP	0	
+260	የተፈጠረው	VP	0	
+260	ሲሆን	VP	0	
+260	የዲያስፖራውን	VREL	1	<UNK|pre=የ|suf=ን>
+260	ፖለቲካዊ	ADJ	0	
+260	ማንነት	N	1	<UNK|noun>
+260	የተገነባው	VREL	0	
+260	እርሱን	PRON	1	<UNK|other|suf=ን>
+260	ተከትሎ	V	0	
+260	የተከሰተው	VREL	0	
+260	የደርግ	NP	1	<UNK|noun|pre=የ>
+260	የግድያና	NPC	1	<UNK|pre=የ|suf=ና>
+260	አፈና	N	0	
+260	ጫና	N	0	
+260	የገፋው	VREL	1	<UNK|pre=የ|suf=ው>
+260	ክፍል	N	0	
+260	ነው	AUX	0	
+260	።	PUNC	0	
+261	በጣም	ADV	0	
+261	አስቸኳይ	ADJ	0	
+261	ነበር	AUX	0	
+261	።	PUNC	0	
+262	አንድ	NUMCR	0	
+262	ቀን	N	0	
+262	ማታ	VP	1	<UNK|adverb>
+262	በከተማው	NP	0	
+262	ላይ	PREP	0	
+262	አንዲት	NUMCR	0	
+262	ትንሽ	N	1	<UNK|adjective>
+262	ገዴ	N	1	<UNK>
+262	ሲበር	VP	1	<UNK|pre=ሲ>
+262	ታየ	V	1	<UNK|verb>
+262	።	PUNC	0	
+263	የሟቹ	NP	1	<UNK|noun|pre=የ|suf=ኡ>
+263	እህት	N	1	<UNK|noun>
+263	ማርታም	NC	1	<UNK|pre=ማ|suf=ም>
+263	ጌታ	N	1	<UNK|noun>
+263	ሆይ	V	1	<UNK|other>
+263	፣	PUNC	0	
+263	አራት	NUMCR	0	
+263	ቀን	N	0	
+263	ስለሆነው	N	1	<UNK>
+263	አሁን	ADV	0	
+263	ይሸታል	V	1	<UNK|suf=ል>
+263	አለችው	V	1	<UNK|verb|suf=ው>
+263	።	PUNC	0	
+264	መጽሀፍ	N	1	<UNK|noun>
+264	ቅዱስ	N	0	
+264	ስለ	PREP	0	
+264	ዮናስ	N	0	
+264	የኋላ	NP	1	<UNK|adverb|pre=የ>
+264	ታሪክ	N	0	
+264	ብዙ	ADJ	0	
+264	የሚገልጸው	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ው>
+264	ነገር	N	0	
+264	የለም	V	0	
+264	።	PUNC	0	
+265	የቡና	NP	0	
+265	ዋጋ	N	0	
+265	እየታየ	VP	0	
+265	ያለው	VREL	0	
+265	ቅናሽ	N	1	<UNK|suf=ሽ>
+265	ከጥቂት	ADJP	1	<UNK|adjective|pre=ከ>
+265	ወራት	N	0	
+265	ወዲህ	PREP	0	
+265	እየሰፋ	V	0	
+265	የመጣ	VREL	0	
+265	ሲሆን	AUX	0	
+265	፣	PUNC	0	
+265	ይህም	PRON	0	
+265	በአለም	NP	0	
+265	አቀፍ	N	0	
+265	ደረጃ	N	0	
+265	ከቡና	NP	0	
+265	ዋጋ	N	0	
+265	መውረድ	N	1	<UNK>
+265	ጋር	PREP	0	
+265	የተያያዘ	VREL	1	<UNK|verb|pre=የ>
+265	ስለመሆኑ	NP	1	<UNK|noun|pre=ስለ|suf=ኡ>
+265	ለማወቅ	VP	0	
+265	ተችሏል	V	0	
+265	።	PUNC	0	
+266	እኔ	PRON	1	<UNK|other>
+266	ባገኘሁት	N	1	<UNK|suf=ት>
+266	ነገር	N	0	
+266	ላይ	PREP	0	
+266	ሁሉ	PRON	0	
+266	እስላለሁ	V	1	<UNK|suf=ሁ>
+266	።	PUNC	0	
+267	ቁጥራቸው	N	0	
+267	በውል	NP	0	
+267	ያልታወቀ	N	1	<UNK>
+267	ወጣቶችም	NC	0	
+267	ታፍሰው	N	1	<UNK|suf=ው>
+267	በመኪና	NP	1	<UNK|noun|pre=በ>
+267	ተጭነው	N	1	<UNK|suf=ው>
+267	መወሰዳቸውን	N	1	<UNK|suf=ን>
+267	የአይን	NP	1	<UNK|noun|pre=የ>
+267	ምስክሮች	N	1	<UNK|pre=ም|suf=ች>
+267	ለኢሳት	NP	1	<UNK|noun|pre=ለ>
+267	ተናግረዋል	V	0	
+267	።	PUNC	0	
+268	እንዲሁም	PRONP	0	
+268	የተለያዩ	VREL	0	
+268	የኮንትሮባንድ	NP	0	
+268	እቃዎች	N	0	
+268	ከፌዴራልና	NPC	0	
+268	ክልሎች	N	0	
+268	ጸጥታ	N	0	
+268	አካላት	N	0	
+268	ጋር	PREP	0	
+268	በመሆን	VP	0	
+268	በተደረገው	VP	0	
+268	ቁጥጥርና	NC	0	
+268	ፍተሻ	N	0	
+268	ከእነ	PRONP	1	<UNK|other|pre=ከ>
+268	ኮንትሮባንዲስቶቹ	N	1	<UNK>
+268	በቁጥጥር	NP	0	
+268	ስር	PREP	0	
+268	እንዲውሉ	VP	0	
+268	መደረጉን	VN	0	
+268	ከገቢዎች	NP	1	<UNK|noun|pre=ከ|suf=ዎች>
+268	ሚኒስቴር	N	0	
+268	ያገኘነው	VP	1	<UNK|suf=ው>
+268	መረጃ	N	0	
+268	ያመለክታል	V	0	
+268	።	PUNC	0	
+269	ማህበራቱ	N	1	<UNK|noun|suf=ኡ>
+269	ለኢትዮጵያ	NP	0	
+269	ዜና	N	0	
+269	አገልግሎት	N	0	
+269	እንደገለጹት	VP	0	
+269	ለህዳሴው	NP	1	<UNK|pre=ለ|suf=ው>
+269	ግድብ	N	0	
+269	ግንባታ	N	0	
+269	የሚያደርጉት	VREL	0	
+269	ድጋፍ	N	0	
+269	ወደፊትም	ADV	0	
+269	ይቀጥላል	V	0	
+269	።	PUNC	0	
+270	ክሊኒኩን	N	1	<UNK|suf=ን>
+270	ለማደራጀትና	VP	0	
+270	ውስጡን	PREP	1	<UNK|preposition|suf=ን>
+270	ለህሙማን	NP	0	
+270	ምቹ	ADJ	0	
+270	ለማድረግ	NP	0	
+270	ከ300	NUMP	0	
+270	ሺህ	PRON	1	<UNK|other>
+270	ብር	N	0	
+270	በላይ	PREP	0	
+270	መውሰዱን	N	1	<UNK|noun|suf=ን>
+270	የገለጹት	VREL	0	
+270	ዶ/ር	N	1	<UNK>
+270	አስመረት	N	1	<UNK|suf=ት>
+270	ለዚህም	PRONP	0	
+270	አቢሲኒያ	N	1	<UNK>
+270	ባንክ	N	0	
+270	ላመቻቸላቸው	VP	1	<UNK|suf=ቸው>
+270	ብድር	N	0	
+270	አመስግነዋል	V	1	<UNK|suf=ል>
+270	።	PUNC	0	
+271	ገና	ADV	0	
+271	ብዙ	ADJ	0	
+271	ሊሰራበትና	VPC	1	<UNK|verb|pre=ሊ|suf=ና>
+271	ሊዳብርም	VP	1	<UNK|pre=ሊ|suf=ም>
+271	የሚገባው	VP	0	
+271	ጽንሰ	N	1	<UNK>
+271	ሀስብ	V	1	<UNK>
+271	ነው	AUX	0	
+271	።	PUNC	0	
+272	አልቻላቸውምም	N	1	<UNK|suf=ም>
+272	ከዚያም	PRONP	0	
+272	በኋላ	PREP	0	
+272	በሰማይ	NP	1	<UNK|noun|pre=በ>
+272	ቦታ	N	0	
+272	አልተገኘላቸውምም	V	1	<UNK|suf=ም>
+272	።	PUNC	0	
+273	በአሁኑ	NP	0	
+273	ወቅት	N	0	
+273	በኢትዮጵያ	NP	0	
+273	እግር	N	0	
+273	ኳስ	N	0	
+273	ፌዴሬሽን	N	0	
+273	ስራ	N	0	
+273	አስፈጻሚ	N	0	
+273	ኮሚቴ	N	0	
+273	አባልና	NC	0	
+273	ብሄራዊ	ADJ	0	
+273	የዳኞች	NP	0	
+273	ኮሚቴ	N	0	
+273	ሰብሳቢ	N	0	
+273	በመሆን	VP	0	
+273	እያገለገሉ	V	0	
+273	የሚገኙት	VREL	0	
+273	አቶ	ADJ	0	
+273	ልኡልሰገድ	N	1	<UNK|pre=ል>
+273	በጋሻው	N	0	
+273	እ	PREP	0	
+273	ኤ	N	0	
+273	አ	N	0	
+273	በ2006	NUMCR	1	<UNK|num>
+273	ጀርመን	N	0	
+273	ላስተናገደችው	VP	1	<UNK|suf=ው>
+273	ለአለም	NP	0	
+273	ዋንጫ	N	1	<UNK|noun>
+273	ረዳት	ADJ	0	
+273	ዳኝነት	N	1	<UNK|suf=ት>
+273	ለመጨረሻው	NP	1	<UNK|noun|pre=ለ|suf=ው>
+273	የአካል	NP	0	
+273	ብቃት	N	0	
+273	ፈተና	N	0	
+273	ደርሰው	VP	0	
+273	ሳይሳካላቸው	N	1	<UNK>
+273	መቅረቱ	N	1	<UNK>
+273	ይታወሳል	V	0	
+273	።	PUNC	0	
+274	ይህ	PRON	0	
+274	ዝግጅት	N	0	
+274	እስከዛሬ	ADV	1	<UNK|adverb|pre=እስከ>
+274	በትግራይም	NP	1	<UNK|noun|pre=በ|suf=ም>
+274	፣	PUNC	0	
+274	በአማራውም	NPC	1	<UNK|noun|pre=በ|suf=ም>
+274	ክልል	N	0	
+274	ተደርጓል	V	0	
+274	ሆኖም	VC	0	
+274	በአሉ	NP	0	
+274	ላይ	PREP	0	
+274	ሁሉም	PRON	0	
+274	የየብሄሩን	NP	1	<UNK|noun|pre=የ+የ|suf=ን>
+274	ባህል	N	0	
+274	ለማሳየት	NP	0	
+274	ሲጥር	N	1	<UNK|pre=ሲ>
+274	እንጂ	CONJ	0	
+274	፤	PUNC	0	
+274	አንደኛው	NUMOR	0	
+274	ብሄር	N	0	
+274	ሌላውን	ADJ	1	<UNK|adjective|suf=ን>
+274	ሲሰድብ	N	1	<UNK|pre=ሲ>
+274	ያየንበት	VP	1	<UNK|suf=በት>
+274	አጋጣሚ	N	0	
+274	አልነበረም	V	0	
+274	።	PUNC	0	
+275	የባለስልጣናት	NP	1	<UNK|noun|pre=የ|suf=ኣት>
+275	ጣልቃ	N	1	<UNK>
+275	ገብነትና	NC	1	<UNK|suf=ና>
+275	የሰራተኞች	NP	0	
+275	የስነ	NP	1	<UNK|noun|pre=የ>
+275	ምግባር	N	1	<UNK|pre=ም>
+275	ችግር	N	0	
+275	ለከፍተኛ	ADJP	0	
+275	የተበላሸ	NP	1	<UNK|pre=የ>
+275	ብድር	N	0	
+275	ክምችት	N	0	
+275	እንደዳረገው	VP	1	<UNK|pre=እንደ|suf=ው>
+275	ፕሬዚዳንቱ	N	0	
+275	አብራርተዋል	V	0	
+275	።	PUNC	0	
+276	የአዲስ	NP	1	<UNK|adjective|pre=የ>
+276	አበባ	N	0	
+276	ቀላል	ADJ	0	
+276	ባቡር	N	1	<UNK>
+276	፣	PUNC	0	
+276	ታላቁ	N	1	<UNK|adjective|suf=ኡ>
+276	የህዳሴ	NP	1	<UNK|pre=የ>
+276	ግድብ	N	0	
+276	፣	PUNC	0	
+276	በርከት	NP	1	<UNK|pre=በ|suf=ት>
+276	ያሉ	VREL	0	
+276	ኤፍኤሞችና	NC	1	<UNK|suf=ና>
+276	የቴሌቪዥን	NP	0	
+276	ጣቢያዎችም	NC	1	<UNK|noun|suf=ም>
+276	የግንቦት	NP	1	<UNK|noun|pre=የ>
+276	20	NUMCR	0	
+276	ፍሬዎች	N	1	<UNK|noun|suf=ዎች>
+276	ናቸው	V	0	
+276	።	PUNC	0	
+277	የእስልምና	NP	0	
+277	እምነት	N	0	
+277	ተከታዮች	N	0	
+277	በሰላማዊ	ADJP	0	
+277	መንገድ	N	0	
+277	ከአመት	NP	0	
+277	በላይ	PREP	0	
+277	ያነሱትና	VPC	1	<UNK|suf=ና>
+277	አሁንም	ADV	0	
+277	ድረስ	PREP	0	
+277	እያነሱት	N	1	<UNK|suf=ት>
+277	ያለው	VREL	0	
+277	የሀይማኖት	NP	0	
+277	ነጻነት	N	0	
+277	መብታችን	N	1	<UNK|noun|suf=ኣችን>
+277	ይከበር	VP	1	<UNK|verb|pre=ይ>
+277	ጥያቄ	N	0	
+277	በየትኛው	NP	0	
+277	መዝገበ	N	0	
+277	ቃላት	N	0	
+277	ነው	AUX	0	
+277	የአክራሪ	NP	1	<UNK|pre=የ>
+277	ይሎች	N	1	<UNK>
+277	የሁከት	NP	1	<UNK|pre=የ|suf=ት>
+277	መንገድ	N	0	
+277	የሚል	VREL	0	
+277	ፍቺ	N	1	<UNK>
+277	የተሰጠው	VP	0	
+277	።	PUNC	0	
+278	የመልቀቂያ	NP	1	<UNK|pre=የ>
+278	ደብዳቤ	N	0	
+278	አስገብተህ	N	1	<UNK|suf=ህ>
+278	ነው	AUX	0	
+278	የወጣኸው	V	1	<UNK|pre=የ|suf=ው>
+278	።	PUNC	0	
+279	አላማው	N	0	
+279	የገባቸው	N	1	<UNK>
+279	ላፊም	NC	1	<UNK|suf=ም>
+279	ጀምር	N	1	<UNK>
+279	አዳራሽ	N	0	
+279	እንሰጥሀለን	VN	1	<UNK|suf=ን>
+279	አሉት	V	1	<UNK>
+279	።	PUNC	0	
+280	ከኢንተርኔት	NP	1	<UNK|noun|pre=ከ>
+280	ካፌዎች	N	1	<UNK|suf=ዎች>
+280	ወይም	CONJ	0	
+280	ከሌሎች	PRONP	0	
+280	የኢንተርኔት	NP	0	
+280	ማእከሎች	N	1	<UNK|noun|suf=ኦች>
+280	አገልግሎቱን	N	0	
+280	ለማግኘት	NP	0	
+280	ቢሞክሩም	VP	1	<UNK|verb|pre=ቢ|suf=ም>
+280	አይከፋም	V	1	<UNK|verb|pre=አይ|suf=ም>
+280	።	PUNC	0	
+281	አንዳንድ	PRON	0	
+281	ሰዎች	N	0	
+281	እንደሚሉት	VP	1	<UNK|verb|pre=እንደ+ሚ|suf=ት>
+281	የህግ	NP	0	
+281	ትርጓሜ	N	1	<UNK>
+281	የሚጠየቀው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+281	አሻሚ	N	1	<UNK>
+281	የሆነና	VPC	0	
+281	በቀጥታ	NP	0	
+281	ሲተረጎም	N	1	<UNK|pre=ሲ|suf=ም>
+281	የተለያዩ	VREL	0	
+281	መልሶችን	N	1	<UNK|noun|suf=ን>
+281	ሊሰጥ	VP	0	
+281	የሚችል	VREL	0	
+281	አንቀጽ	N	1	<UNK|noun>
+281	ሲኖር	VP	1	<UNK|verb|pre=ሲ>
+281	ብቻ	ADV	0	
+281	ነው	AUX	0	
+281	ይላሉ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+281	።	PUNC	0	
+282	ይህ	PRON	0	
+282	ሁሉ	PRON	0	
+282	የናንተ	PRON	1	<UNK|other|pre=የ>
+282	የሊቃውንቱ	NP	1	<UNK|pre=የ+ሊ>
+282	ውትብትብ	N	1	<UNK>
+282	በኛ	PRONP	1	<UNK|other|pre=በ>
+282	በመሀይማኑ	NP	1	<UNK|pre=በ>
+282	አማርኛ	N	1	<UNK|noun>
+282	ሲተረጎም	VP	1	<UNK|pre=ሲ|suf=ም>
+282	የዛሬው	NP	0	
+282	ትውልድ	N	0	
+282	ለዛሬ	ADJP	1	<UNK|adverb|pre=ለ>
+282	ብቻ	NP	0	
+282	እንጂ	CONJ	0	
+282	ለነገ	ADJP	1	<UNK|adverb|pre=ለ>
+282	ማሰብ	N	1	<UNK|noun>
+282	የለበትም	V	1	<UNK|verb|suf=ም>
+282	።	PUNC	0	
+283	የርቀት	NP	0	
+283	ፖለቲካዊ	ADJ	0	
+283	ትግሉን	N	0	
+283	ካንስል	V	1	<UNK|suf=ል>
+283	በማድረግ	NP	0	
+283	ጋደድ	N	1	<UNK>
+283	ብለው	VP	0	
+283	ፎቶ	N	1	<UNK|noun>
+283	እየተነሱ	N	1	<UNK>
+283	ሼር	N	1	<UNK>
+283	አደረጉ	V	0	
+283	።	PUNC	0	
+284	የኢትዮጵያ	NP	0	
+284	የእናቶች	NP	1	<UNK|noun|pre=የ|suf=ኦች>
+284	ሞት	N	0	
+284	መጠን	N	0	
+284	ከፍ	V	0	
+284	ያለ	VREL	0	
+284	ነው	AUX	0	
+284	።	PUNC	0	
+285	የእርግዝና	NP	1	<UNK|noun|pre=የ>
+285	አለመከሰት	N	1	<UNK|suf=ት>
+285	ሊኖር	VP	0	
+285	ይችላል	V	0	
+285	።	PUNC	0	
+286	አዲስ	ADJ	0	
+286	ዘመን	N	0	
+286	አሁን	ADV	0	
+286	ደግሞ	NP	0	
+286	ወደ	PREP	0	
+286	አሰልጣኝነቱ	N	1	<UNK>
+286	የተሸጋገሩበትን	NP	1	<UNK|pre=የ|suf=ን>
+286	አጋጣሚ	N	0	
+286	ያጫውቱን	VN	1	<UNK|suf=ን>
+286	እስኪ	V	1	<UNK>
+286	።	PUNC	0	
+287	የሰብአዊና	ADJPC	1	<UNK|adjective|pre=የ|suf=ና>
+287	የዴሞክራሲያዊ	ADJP	0	
+287	መብት	N	0	
+287	ጥያቄዎችን	N	1	<UNK|noun|suf=ን>
+287	የሚመልስ	VREL	1	<UNK|pre=የ+ሚ>
+287	የፌዴራል	NP	0	
+287	ስርአት	N	1	<UNK|noun>
+287	የሚገነባው	VREL	0	
+287	ልዩነቶችን	N	1	<UNK|noun|suf=ን>
+287	በማቻቻል	VP	1	<UNK|pre=በ+ማ|suf=ል>
+287	ነው	AUX	0	
+287	።	PUNC	0	
+288	በጥልቅ	NP	1	<UNK|pre=በ>
+288	ጥናት	N	0	
+288	ላይ	PREP	0	
+288	ያልተመሰረተ	N	1	<UNK>
+288	በመሆኑ	NP	0	
+288	አንዳንድ	ADJ	0	
+288	ሁኔታዎችን	N	0	
+288	በሚገባ	VP	0	
+288	ያልገለጽኩት	N	1	<UNK|suf=ት>
+288	ካለ	VP	0	
+288	ወይም	CONJ	0	
+288	በጣም	ADJ	0	
+288	ካጋነንኩት	N	1	<UNK|suf=ት>
+288	አንባቢያንን	N	1	<UNK|suf=ን>
+288	ከወዲሁ	NP	0	
+288	ይቅርታ	N	1	<UNK|noun>
+288	እጠይቃለሁ	V	1	<UNK|verb|pre=እ|suf=ሁ>
+288	።	PUNC	0	
+289	ይህና	PRONC	1	<UNK|other|suf=ና>
+289	ይህን	PRON	0	
+289	መሰል	UNC	0	
+289	ሁኔታዎች	N	0	
+289	ለኢትዮጵያ	NP	0	
+289	በአሜሪካ	NP	0	
+289	አሸማጋይነት	N	1	<UNK|suf=ት>
+289	ከሚካሄደው	VP	0	
+289	የድርድር	NP	1	<UNK|noun|pre=የ>
+289	መድረክ	N	0	
+289	ራሷን	PRON	0	
+289	እንድታገል	VP	1	<UNK|pre=እንድ|suf=ል>
+289	ምክንያት	N	0	
+289	እንደሆናት	VP	1	<UNK|verb|pre=እንደ|suf=ኣት>
+289	ይታመናል	V	1	<UNK|suf=ል>
+289	።	PUNC	0	
+290	ይሄ	PRON	1	<UNK|other>
+290	በምንም	PRON	0	
+290	አይነት	N	0	
+290	ሁኔታ	N	0	
+290	ተቀባይነት	N	0	
+290	የለውም	V	1	<UNK|verb|suf=ም>
+290	።	PUNC	0	
+291	በሺህ	PRONP	1	<UNK|other|pre=በ>
+291	አመቱ	N	0	
+291	ማብቂያ	N	0	
+291	ላይ	PREP	0	
+291	ኢየሱስ	N	1	<UNK|noun>
+291	አምላክ	N	1	<UNK|noun>
+291	ለምድር	NP	1	<UNK|noun|pre=ለ>
+291	ያለውን	VREL	0	
+291	አላማ	N	0	
+291	ሙሉ	ADJ	0	
+291	በሙሉ	ADJ	0	
+291	ከፈጸመ	VP	1	<UNK|verb|pre=ከ>
+291	በኋላ	NP	0	
+291	መንግስቱን	N	1	<UNK|noun|suf=ን>
+291	ለአባቱ	NP	1	<UNK|noun|pre=ለ|suf=ኡ>
+291	ያስረክባል	V	1	<UNK|suf=ል>
+291	።	PUNC	0	
+292	አይነት	N	0	
+292	ኮሚክ	N	1	<UNK|suf=ክ>
+292	ነገር	N	0	
+292	ነው	AUX	0	
+292	።	PUNC	0	
+293	ነገሩም	N	1	<UNK|noun|suf=ም>
+293	ወዲህ	PREP	0	
+293	ነው	AUX	0	
+293	።	PUNC	0	
+294	ይሄ	PRON	1	<UNK|other>
+294	የእገሌ	NP	1	<UNK|pre=የ>
+294	ወይም	CONJ	0	
+294	የእገሊት	NP	1	<UNK|pre=የ|suf=ት>
+294	ድክመት	N	1	<UNK|suf=ት>
+294	አይደለም	V	0	
+294	።	PUNC	0	
+295	በአገሪቱ	NP	0	
+295	የስፖርት	NP	1	<UNK|noun|pre=የ>
+295	እንቅስቃሴ	N	0	
+295	የአካል	NP	0	
+295	ብቃት	N	0	
+295	እና	CONJ	0	
+295	የዝግጅት	NP	1	<UNK|noun|pre=የ>
+295	ሁኔታ	N	0	
+295	በቴክኖሎጂ	NP	1	<UNK|noun|pre=በ>
+295	መሳርያዎች	N	1	<UNK|suf=ዎች>
+295	አለመለመድ	V	1	<UNK>
+295	፤	PUNC	0	
+295	አለመኖር	NP	0	
+295	እና	CONJ	0	
+295	ባለሙያዎችን	N	0	
+295	አቅርቦ	V	0	
+295	ባለማሰራት	VP	1	<UNK|suf=ት>
+295	ገሚሱ	N	1	<UNK>
+295	አስፈላጊውን	ADJ	0	
+295	ግምገማ	N	0	
+295	አያድረጉም	VN	1	<UNK|suf=ም>
+295	ብለውም	V	1	<UNK|verb|suf=ም>
+295	፤	PUNC	0	
+295	በብሄራዊ	ADJP	0	
+295	ቡድን	N	0	
+295	ደረጃ	N	0	
+295	፤	PUNC	0	
+295	ከአንዳንድ	ADJP	0	
+295	ክለቦች	N	1	<UNK|suf=ች>
+295	ጋር	PREP	0	
+295	እንዲሁም	PRONP	0	
+295	አሁን	ADV	0	
+295	ከቦክስ	NP	1	<UNK|pre=ከ>
+295	ፌደሬሽኑ	N	1	<UNK>
+295	ጋር	PREP	0	
+295	በጀመሩት	VP	0	
+295	ትስስር	N	0	
+295	ሁኔታውን	N	0	
+295	ለማስፋፋት	NP	0	
+295	ፍላጎት	N	0	
+295	አላቸው	V	0	
+295	።	PUNC	0	
+296	የዴ	N	1	<UNK>
+296	ፖለቲካ	N	0	
+296	ከመከፋፈል	NP	1	<UNK|pre=ከ|suf=ል>
+296	አንጻር	N	0	
+296	በኢትዮጵያ	NP	0	
+296	ፖለቲካ	N	0	
+296	ውስጥ	PREP	0	
+296	የቆየ	VP	0	
+296	ቢሆንም	VP	0	
+296	በዚህ	PRONP	0	
+296	አይነት	N	0	
+296	መልኩ	N	0	
+296	ግን	CONJ	0	
+296	አዲስ	ADJ	0	
+296	የተፈጠረ	VREL	0	
+296	ነው	AUX	0	
+296	።	PUNC	0	
+297	የለንደን	NP	1	<UNK|pre=የ|suf=ን>
+297	ቦታኒክ	N	1	<UNK|suf=ክ>
+297	ጋርደን	N	1	<UNK|suf=ን>
+297	ዳይሬክተር	N	0	
+297	ሚስተር	N	0	
+297	ሪቻርጅ	N	1	<UNK>
+297	ዴቪርሊ	V	1	<UNK>
+297	፣	PUNC	0	
+297	የጉለሌ	NP	1	<UNK|pre=የ>
+297	እጸዋት	N	1	<UNK|suf=ት>
+297	ማእከል	N	0	
+297	የውስጥ	NP	0	
+297	ለውስጥ	NP	1	<UNK|preposition|pre=ለ>
+297	መንገዶች	N	0	
+297	፣	PUNC	0	
+297	የጥበቃ	NP	1	<UNK|noun|pre=የ>
+297	ማማዎችና	NC	1	<UNK|pre=ማ|suf=ና>
+297	ሌሎችም	PRONC	0	
+297	መሰረተ	N	0	
+297	ልማቶች	N	0	
+297	ደረጃቸውን	N	0	
+297	በጠበቀ	VP	1	<UNK|verb|pre=በ>
+297	መልኩ	N	0	
+297	መሰራታቸው	VP	1	<UNK|suf=ቸው>
+297	ለአገር	NP	0	
+297	ውስጥና	NC	0	
+297	ለውጭ	NP	0	
+297	ጎብኚዎች	N	0	
+297	ምቹ	ADJ	0	
+297	ሁኔታ	N	0	
+297	እንደሚፈጥርላቸው	VP	1	<UNK|pre=እንደ+ሚ|suf=ቸው>
+297	አስረድተዋል	V	0	
+297	።	PUNC	0	
+298	እናጠጣዋለን	N	1	<UNK|suf=ን>
+298	በገዛ	VP	1	<UNK|verb|pre=በ>
+298	ጥይቱ	N	1	<UNK|noun|suf=ኡ>
+298	።	PUNC	0	
+299	ለምሳሌ	NP	1	<UNK|noun|pre=ለ>
+299	ነቢዩ	N	1	<UNK>
+299	ዳዊት	N	0	
+299	እግዚአብሄር	N	1	<UNK|noun>
+299	ጽዮንን	N	1	<UNK|suf=ን>
+299	መርጧታልና	NC	1	<UNK|suf=ና>
+299	ማደሪያውም	VN	1	<UNK|pre=ማ|suf=ም>
+299	ትሆነው	V	1	<UNK|verb|pre=ት|suf=ው>
+299	ዘንድ	PREP	0	
+299	ወድዶአታና	VPC	1	<UNK|suf=ና>
+299	እንዲህ	PRON	1	<UNK|adverb>
+299	ብሎ	VP	0	
+299	ይህች	N	1	<UNK|suf=ች>
+299	ማረፊያዬ	N	1	<UNK|noun|suf=ዬ>
+299	ናት	V	1	<UNK|verb>
+299	መርጫታለሁና	NC	1	<UNK|suf=ና>
+299	በዚህች	NP	1	<UNK|pre=በ|suf=ች>
+299	አድራለሁ	V	1	<UNK|suf=ሁ>
+299	/	PUNC	0	
+299	መዝ	N	1	<UNK>
+299	131	NUMCR	1	<UNK|num>
+299	፡	PUNC	0	
+299	13	NUMCR	0	
+299	/	PUNC	0	
+299	የዳዊት	NP	1	<UNK|pre=የ|suf=ት>
+299	ከተማ	N	0	
+299	ጽዮን	N	1	<UNK|suf=ን>
+299	አለም	N	0	
+299	ሲያልፍ	VP	1	<UNK|verb|pre=ሲ+ይ>
+299	አብራ	N	1	<UNK>
+299	ታልፋለች	V	1	<UNK|verb|pre=ት|suf=ች>
+299	/	PUNC	0	
+299	ማቴ	N	1	<UNK>
+299	25	NUMCR	0	
+299	፡	PUNC	0	
+299	36	NUMCR	0	
+299	/	PUNC	0	
+299	።	PUNC	0	
+300	ይህም	PRON	0	
+300	ሰው	N	0	
+300	ከአጼ	NP	1	<UNK|pre=ከ>
+300	ሱስንዮስ	N	1	<UNK>
+300	ጋር	PREP	0	
+300	አጣላው	V	1	<UNK|suf=ው>
+300	።	PUNC	0	
+301	በእናንተ	PRONP	1	<UNK|other|pre=በ>
+301	መካከል	PREP	0	
+301	እንዲህ	VP	1	<UNK|adverb>
+301	አይደለም	V	0	
+301	፤	PUNC	0	
+301	ከመካከላችሁ	N	1	<UNK>
+301	ታላቅ	ADJ	0	
+301	መሆን	VN	0	
+301	የሚፈልግ	VREL	0	
+301	ሁሉ	PRON	0	
+301	ግን	CONJ	0	
+301	አገልጋያችሁ	N	1	<UNK>
+301	ሊሆን	VP	0	
+301	ይገባዋል	V	0	
+301	፤	PUNC	0	
+301	እንዲሁም	PRONP	0	
+301	ከመካከላችሁ	N	1	<UNK>
+301	ፊተኛ	N	1	<UNK>
+301	መሆን	VN	0	
+301	የሚፈልግ	VREL	0	
+301	ሁሉ	PRON	0	
+301	ባሪያችሁ	N	1	<UNK>
+301	ሊሆን	VP	0	
+301	ይገባዋል	V	0	
+301	።	PUNC	0	
+302	አኒሳ	N	1	<UNK>
+302	ፈርካሽ	N	1	<UNK|suf=ሽ>
+302	ወላድ	N	1	<UNK>
+302	አስለቃሽ	N	1	<UNK|suf=ሽ>
+302	።	PUNC	0	
+303	እዚህ	PRON	1	<UNK|adverb>
+303	ላይ	PREP	0	
+303	ምናልባት	ADV	0	
+303	መንግስት	N	0	
+303	ከወትሮውም	NPC	1	<UNK|pre=ከ|suf=ም>
+303	አስቦ	N	1	<UNK|verb|suf=ኦ>
+303	የተነሳው	VREL	0	
+303	ነገር	N	0	
+303	የለም	V	0	
+303	።	PUNC	0	
+304	በዚህም	PRONP	0	
+304	ው	N	1	<UNK>
+304	፣	PUNC	0	
+304	ትምህርት	N	0	
+304	፣	PUNC	0	
+304	ጤናና	NC	0	
+304	የመንገድ	NP	0	
+304	መሰረተ	N	0	
+304	ልማት	N	0	
+304	ማሟላት	VN	0	
+304	ይጠበቅበታል	V	0	
+304	።	PUNC	0	
+305	ዳሩ	N	1	<UNK|noun|suf=ኡ>
+305	ግን	CONJ	0	
+305	እዚህ	PRON	1	<UNK|adverb>
+305	ቤትም	NC	1	<UNK|noun|suf=ም>
+305	ገብተህ	N	1	<UNK>
+305	የሆድ	NP	1	<UNK|noun|pre=የ>
+305	የሆድህን	NP	1	<UNK|noun|pre=የ|suf=ን>
+305	መጫዋወት	N	1	<UNK|suf=ት>
+305	አትችልም	V	1	<UNK|suf=ም>
+305	።	PUNC	0	
+306	ከቅርብ	NP	0	
+306	ጊዜ	N	0	
+306	ወዲህ	PREP	0	
+306	ኢትዮጵያ	N	0	
+306	ጉልበትን	N	1	<UNK|suf=ን>
+306	መሰረት	N	0	
+306	ያደረገ	VREL	0	
+306	የኢንዱስትሪ	NP	0	
+306	ልማት	N	0	
+306	ላይ	PREP	0	
+306	በተመረኮዘ	NP	1	<UNK|pre=በ>
+306	የኢኮኖሚ	NP	0	
+306	እድገት	N	0	
+306	ለማምጣት	NP	0	
+306	በምታደርገው	VP	0	
+306	እንቅስቃሴ	N	0	
+306	ሞዴል	N	1	<UNK|noun>
+306	ሆናለች	V	1	<UNK|verb|suf=ች>
+306	።	PUNC	0	
+307	እንቁላል	N	1	<UNK|suf=ል>
+307	የሚጥሉ	VREL	1	<UNK|pre=የ+ሚ>
+307	ወይም	CONJ	0	
+307	40	NUMCR	0	
+307	የእንቁላል	NP	1	<UNK|pre=የ|suf=ል>
+307	ደሮ	N	1	<UNK>
+307	በብር	NP	0	
+307	ደረጃ	N	0	
+307	በወር	NP	0	
+307	6000	NUMCR	1	<UNK|num>
+307	ብር	N	0	
+307	ገቢ	N	0	
+307	ታገኝለች	V	1	<UNK|suf=ች>
+307	።	PUNC	0	
+308	ይህ	PRON	0	
+308	የሰሜን	NP	0	
+308	ምእራብ	N	0	
+308	አውሮፓ	N	0	
+308	ሀገረ	N	0	
+308	ስብከት	N	0	
+308	በሚል	VP	0	
+308	በወያኔ	NP	1	<UNK|noun|pre=በ>
+308	ኢህአዲግ	N	1	<UNK>
+308	ሹመኞች	N	1	<UNK|suf=ች>
+308	አማካኝነት	PREP	0	
+308	ከ2011	NUMCR	1	<UNK|num>
+308	ጀምሮ	V	0	
+308	ተመዝግቦ	N	1	<UNK>
+308	የተመሰረተው	VP	0	
+308	ተቋም	N	0	
+308	ሲሆን	VP	0	
+308	ወያኔ	N	0	
+308	ኢህአዲግ	N	1	<UNK>
+308	በአውሮፓ	NP	0	
+308	ውስጥ	PREP	0	
+308	ያለው	VREL	0	
+308	ስደተኛ	N	1	<UNK|pre=ስ>
+308	ኢትዮጵያዊ	N	1	<UNK|noun>
+308	በጥረቱና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+308	በድካሙ	NP	1	<UNK|pre=በ>
+308	ያቋቋማቸውን	N	1	<UNK|suf=ን>
+308	የኦርቶዶክስ	NP	1	<UNK|noun|pre=የ>
+308	ቤተ	N	1	<UNK|noun|suf=ኧ>
+308	ክርስቲያናት	N	0	
+308	በቀጥታ	NP	0	
+308	ትእዛዝ	N	1	<UNK|noun>
+308	ስር	PREP	0	
+308	ለማዋልና	VPC	1	<UNK|pre=ለ+ማ|suf=ና>
+308	ሀብትና	NC	0	
+308	ንብረታቸውን	N	1	<UNK|noun|suf=ን>
+308	ለመቆጣጠር	NP	0	
+308	እንዲያስችለው	VP	0	
+308	ታስቦ	V	0	
+308	የተቋቋመና	NPC	1	<UNK|pre=የ|suf=ና>
+308	የተደራጀ	NP	1	<UNK|pre=የ>
+308	የስርአቱ	NP	1	<UNK|noun|pre=የ|suf=ኡ>
+308	ቅርንጫፍ	N	0	
+308	ነው	AUX	0	
+308	።	PUNC	0	
+309	ይኸው	PRON	0	
+309	የመድረክ	NP	1	<UNK|noun|pre=የ>
+309	መግለጫ	N	0	
+309	በማጠቃለያው	NP	1	<UNK|pre=በ+ማ|suf=ው>
+309	መንግስት	N	0	
+309	ካለበት	VP	0	
+309	የዜጎችን	NP	0	
+309	መብት	N	0	
+309	የማስጠበቅ	NP	1	<UNK|pre=የ+ማ>
+309	ሀገራዊ	N	1	<UNK>
+309	ላፊነት	N	1	<UNK|suf=ት>
+309	አኳያ	N	0	
+309	፣	PUNC	0	
+309	ውሳኔውን	N	0	
+309	እንደገና	ADV	0	
+309	መርምሮ	V	0	
+309	እና	CONJ	0	
+309	አጢኖ	N	1	<UNK>
+309	የተሰረዘው	VP	1	<UNK|pre=የ|suf=ው>
+309	የወ	V	1	<UNK>
+309	/	PUNC	0	
+309	/	PUNC	0	
+309	ት	N	1	<UNK>
+309	ብርቱካን	N	1	<UNK|pre=ብ|suf=ን>
+309	ሚደቅሳ	N	1	<UNK|pre=ሚ>
+309	ይቅርታ	N	1	<UNK|noun>
+309	ውድቅ	ADJ	0	
+309	ሆኖ	AUX	0	
+309	ቀደም	V	0	
+309	ሲል	VP	0	
+309	የተሰጣቸው	VREL	0	
+309	ይቅርታ	N	1	<UNK|noun>
+309	ጸንቶ	V	1	<UNK|suf=ቶ>
+309	ከወህኒ	NP	1	<UNK|pre=ከ>
+309	እንዲለቀቁ	VP	1	<UNK|pre=እንዲ>
+309	እንዲያደርግ	VP	0	
+309	አበክረን	N	1	<UNK|suf=ን>
+309	እንጠይቃለን	V	1	<UNK|verb|pre=እን|suf=ን>
+309	ሲል	VP	0	
+309	የአራቱን	NUMP	1	<UNK|other|pre=የ|suf=ን>
+309	ፓርቲዎች	N	0	
+309	ማህተም	VN	1	<UNK|pre=ማ|suf=ም>
+309	አያይዞ	V	0	
+309	መግለጫውን	N	0	
+309	በትኗል	NP	1	<UNK|pre=በ|suf=ል>
+309	።	PUNC	0	
+310	የትኛውም	NP	1	<UNK|pre=የ|suf=ም>
+310	ኢትዮጵያዊ	N	1	<UNK|noun>
+310	የተራበ	NP	1	<UNK|pre=የ>
+310	ሳያበላ	V	1	<UNK>
+310	፣	PUNC	0	
+310	የተጠማ	NP	1	<UNK|pre=የ|suf=ማ>
+310	ሳያጠጣ	V	1	<UNK>
+310	፣	PUNC	0	
+310	የወደቀ	VREL	1	<UNK|verb|pre=የ>
+310	ሳያነሳ	V	1	<UNK>
+310	፣	PUNC	0	
+310	የሞተ	ADV	1	<UNK|verb|pre=የ>
+310	ሳይቀብር	VP	1	<UNK|pre=ሳይ>
+310	አይውልም	V	1	<UNK|verb|pre=አይ|suf=ም>
+310	፤	PUNC	0	
+310	ኢትዮጵያዊነትም	NC	1	<UNK|suf=ም>
+310	ይህ	PRON	0	
+310	ነው	AUX	0	
+310	ብለዋል	V	0	
+310	።	PUNC	0	
+311	እርቃንን	N	1	<UNK|suf=ን>
+311	የሚያሳዩ	VREL	1	<UNK|pre=የ+ሚ>
+311	ፎቶዎች	N	1	<UNK|noun|suf=ዎች>
+311	የወጣቶችን	NP	0	
+311	ወሲባዊ	N	1	<UNK>
+311	ስሜት	N	0	
+311	የሚጭሩ	VREL	1	<UNK|pre=የ+ሚ>
+311	ከመሆናቸው	NP	1	<UNK|noun|pre=ከ|suf=ኣቸው>
+311	አንጻር	N	0	
+311	በአብዛኛው	ADJP	0	
+311	የአገርን	NP	0	
+311	ገጽታ	N	1	<UNK|noun>
+311	ከማጥፋቱም	NPC	1	<UNK|noun|pre=ከ|suf=ም>
+311	በላይ	NP	0	
+311	አደጋው	N	0	
+311	የከፋ	NP	0	
+311	መሆኑን	VN	0	
+311	አስረጂ	N	1	<UNK>
+311	አያስፈልገውም	V	1	<UNK|verb|pre=አይ|suf=ም>
+311	።	PUNC	0	
+312	ዘመናዊ	ADJ	0	
+312	የበቆሎ	NP	0	
+312	መፈልፈያና	NC	1	<UNK|suf=ና>
+312	የአፋ	NP	1	<UNK|pre=የ>
+312	አሊ	N	0	
+312	/	PUNC	0	
+312	የአፋር	NP	0	
+312	ቤት	N	0	
+312	/	PUNC	0	
+312	መስሪያ	N	0	
+312	በመካከለኛ	NP	1	<UNK|pre=በ>
+312	ጊዜ	N	0	
+312	ወደ	PREP	0	
+312	ስራ	N	0	
+312	ለማስገባት	NP	0	
+312	የታቀደ	NP	1	<UNK|pre=የ>
+312	ሲሆን	VP	0	
+312	በመስመር	NP	0	
+312	መዝሪያ	N	1	<UNK>
+312	እና	CONJ	0	
+312	ከጉድጓድ	NP	1	<UNK|pre=ከ>
+312	ውሀ	N	0	
+312	ማውጫ	VN	1	<UNK|pre=ማ>
+312	መሳሪያ	N	0	
+312	ደግሞ	CONJ	0	
+312	በረጅም	NP	1	<UNK|pre=በ|suf=ም>
+312	ጊዜ	N	0	
+312	ወደ	PREP	0	
+312	ስራ	N	0	
+312	ለማስገባት	NP	0	
+312	በእቅድ	N	0	
+312	ተይዟል	V	1	<UNK|suf=ል>
+312	።	PUNC	0	
+313	የፕሮጀክቱን	NP	0	
+313	ሁለት	NUMCR	0	
+313	ተርባይኖች	N	1	<UNK|suf=ች>
+313	ወደ	PREP	0	
+313	ይል	V	1	<UNK|verb|pre=ይ>
+313	ማመንጨት	VN	0	
+313	ስራ	N	0	
+313	ለማስገባት	NP	0	
+313	አስፈላጊው	N	0	
+313	የማፋጠን	NP	1	<UNK|pre=የ+ማ|suf=ን>
+313	ስራዎች	N	0	
+313	ታቅደው	VP	1	<UNK|suf=ው>
+313	እንዲተገበሩ	VP	1	<UNK|pre=እንዲ>
+313	እየተሰራ	N	1	<UNK>
+313	እንደሆነ	VP	0	
+313	፣	PUNC	0	
+313	ከሁለት	NUMP	0	
+313	አመት	N	0	
+313	በኋላ	PREP	0	
+313	በታህሳስ	NP	1	<UNK|pre=በ>
+313	ወር	N	0	
+313	2013	NUMCR	1	<UNK|num>
+313	አ	N	0	
+313	ም	N	1	<UNK>
+313	ለማመንጨት	NP	1	<UNK|pre=ለ+ማ|suf=ት>
+313	ታቅዶ	VP	0	
+313	አስፈላጊው	ADJ	0	
+313	ርብርብ	N	0	
+313	እየተደረገ	V	0	
+313	መሆኑን	VN	0	
+313	ተናግረዋል	V	0	
+313	።	PUNC	0	
+314	አመራሮቹ	N	1	<UNK|noun|suf=ኡ>
+314	ወደ	PREP	0	
+314	ሀገር	N	0	
+314	ቤት	N	0	
+314	በሚመጡበት	VP	1	<UNK|verb|pre=በ+ሚ|suf=በት>
+314	ወቅትም	NC	0	
+314	ደጋፊዎቻቸው	N	1	<UNK|noun|suf=ኣቸው>
+314	ከቦሌ	NP	1	<UNK|pre=ከ>
+314	አውሮፕላን	N	0	
+314	ማረፊያ	VN	0	
+314	ጀምሮ	V	0	
+314	ደማቅ	ADJ	0	
+314	አቀባበል	N	0	
+314	እንደሚያደርጉላቸው	VP	1	<UNK|pre=እንደ+ሚ|suf=ቸው>
+314	የጠቆመው	VREL	0	
+314	ኮሚቴው	N	0	
+314	፤	PUNC	0	
+314	ወደፊት	NP	0	
+314	አመራሮቹ	N	1	<UNK|noun|suf=ኡ>
+314	ከህዝቡ	NP	0	
+314	ጋር	PREP	0	
+314	በሰፊው	NP	0	
+314	የሚገናኙባቸው	VREL	1	<UNK|pre=የ+ሚ|suf=ባቸው>
+314	መድረኮች	N	0	
+314	ይፋ	N	0	
+314	ይደረጋሉ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+314	ብሏል	V	0	
+314	።	PUNC	0	
+315	ባህሪው	N	1	<UNK|suf=ው>
+315	በጣም	ADJ	0	
+315	አስቸጋሪና	N	1	<UNK|suf=ና>
+315	ሲበዛ	VP	1	<UNK|verb|pre=ሲ|suf=ኣ>
+315	ተናዳጅ	V	1	<UNK>
+315	ነው	AUX	0	
+315	።	PUNC	0	
+316	ጆሮም	NC	1	<UNK|noun|suf=ም>
+316	ቃላትን	N	1	<UNK|noun|suf=ን>
+316	ያመዛዝናል	V	1	<UNK|suf=ል>
+316	።	PUNC	0	
+317	ዛሬ	ADV	0	
+317	በኢትዮጵያ	NP	0	
+317	ያለው	VREL	0	
+317	ገዢ	N	0	
+317	ፓርቲ	N	0	
+317	ፖለቲካውን	N	1	<UNK|noun|suf=ን>
+317	ከመምራት	VP	1	<UNK|pre=ከ|suf=ት>
+317	ባሻገር	NP	0	
+317	፣	PUNC	0	
+317	በቴክኒካዊ	NP	1	<UNK|pre=በ>
+317	እና	CONJ	0	
+317	በኢኮኖሚያዊ	NP	1	<UNK|pre=በ>
+317	የማምረት	NP	0	
+317	ስራ	N	0	
+317	አመራር	N	0	
+317	ላይም	PREP	0	
+317	በቀጥታ	NP	0	
+317	ተጠምዶ	N	1	<UNK>
+317	ይገኛል	V	0	
+317	።	PUNC	0	
+318	አገራችን	N	1	<UNK|noun|suf=ኣችን>
+318	ሰላም	N	0	
+318	የሰፈነባት	V	1	<UNK>
+318	ሆና	AUX	0	
+318	ለዘመናት	NP	0	
+318	በማህበራዊ	ADJP	1	<UNK|adjective|pre=በ>
+318	ኑሯችን	N	1	<UNK|suf=ችን>
+318	፣	PUNC	0	
+318	በኤኮኖሚና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+318	በፖለቲካውም	NP	1	<UNK|noun|pre=በ|suf=ም>
+318	ምህዳር	N	1	<UNK|pre=ም>
+318	የተረጋጋች	NP	1	<UNK|pre=የ|suf=ች>
+318	እንድትሆን	VREL	0	
+318	ይህንን	PRON	0	
+318	እድል	N	0	
+318	በአግባቡና	NPC	0	
+318	በሰከነ	NP	1	<UNK|pre=በ>
+318	ሁኔታ	N	0	
+318	ልንንከባከበው	V	1	<UNK|pre=ል|suf=ው>
+318	ይገባል	V	0	
+318	።	PUNC	0	
+319	፡	PUNC	0	
+319	አምስተኛው	N	1	<UNK|suf=ው>
+319	በሀጫሉ	NP	1	<UNK|pre=በ>
+319	ሞት	N	0	
+319	ምክንያት	N	0	
+319	ተደናግጦ	N	1	<UNK>
+319	ሀዘኑን	N	1	<UNK|suf=ን>
+319	ሊገልጽ	VP	1	<UNK|verb|pre=ሊ>
+319	በወጣው	VP	0	
+319	ሰው	N	0	
+319	ላይ	PREP	0	
+319	፤	PUNC	0	
+319	በዚህ	PRONP	0	
+319	ህዝብ	N	0	
+319	ላይ	PREP	0	
+319	በተለየ	VP	0	
+319	ሁኔታ	N	0	
+319	ተደራጅተው	V	0	
+319	፣	PUNC	0	
+319	ጥቃት	N	0	
+319	ለማድረስ	NP	0	
+319	፣	PUNC	0	
+319	ግጭት	N	0	
+319	ለማስነሳት	NP	1	<UNK|pre=ለ+ማ|suf=ት>
+319	ተዘጋጅተው	V	0	
+319	፣	PUNC	0	
+319	ተደራጅተው	NP	0	
+319	የነበሩ	VREL	0	
+319	ሰዎች	N	0	
+319	፣	PUNC	0	
+319	በንጹሀን	NP	1	<UNK|pre=በ|suf=ን>
+319	ላይ	PREP	0	
+319	ያደሱት	N	1	<UNK|suf=ት>
+319	ጥቃት	N	0	
+319	፣	PUNC	0	
+319	ህልፈት	N	1	<UNK|suf=ት>
+319	ህይወት	N	0	
+319	በተወሰኑ	VP	0	
+319	ከተሞች	N	0	
+319	ላይ	PREP	0	
+319	ታይቷል	V	1	<UNK|verb|suf=ኣል>
+319	፤	PUNC	0	
+319	እንደሌላው	N	1	<UNK>
+319	ጊዜ	N	0	
+319	ሳይሆን	VP	0	
+319	ምንም	PRON	0	
+319	ማምለጥ	VN	1	<UNK|pre=ማ>
+319	አልቻሉም	V	1	<UNK|verb|pre=አል|suf=ም>
+319	በሚባልበት	VP	1	<UNK|verb|pre=በ+ሚ|suf=በት>
+319	በቁጥጥር	NP	0	
+319	ስር	PREP	0	
+319	እንዲውሉ	VP	0	
+319	ተደርጓል	V	0	
+319	።	PUNC	0	
+320	ሁኔታው	N	0	
+320	በዚህ	PRONP	0	
+320	ከቀጠለ	VP	1	<UNK|verb|pre=ከ>
+320	አገሪቱ	N	0	
+320	በጠመንጃ	NP	1	<UNK|pre=በ>
+320	መመራቷን	N	1	<UNK|suf=ን>
+320	ትቀጥላለች	V	1	<UNK|verb|pre=ት|suf=ች>
+320	።	PUNC	0	
+321	ከሁሉም	PRONP	0	
+321	በላይ	PREP	0	
+321	ደግሞ	CONJ	0	
+321	የትህነግና	NPC	1	<UNK|pre=የ|suf=ና>
+321	የጫፍ	NP	1	<UNK|pre=የ>
+321	አጋሮቿ	N	1	<UNK|noun|suf=ዋ>
+321	ከዘመን	NP	1	<UNK|noun|pre=ከ>
+321	የተፋታ	NP	1	<UNK|pre=የ|suf=ታ>
+321	አረመኔያዊ	N	1	<UNK>
+321	የፖለቲካ	NP	0	
+321	አቋም	N	0	
+321	በህዝባችን	NP	0	
+321	ላይ	PREP	0	
+321	ሊጠገን	VP	1	<UNK|pre=ሊ|suf=ን>
+321	የማይችል	VREL	1	<UNK|verb|pre=የ+ማ+ይ>
+321	ጠባሳ	N	1	<UNK>
+321	ሲያሳርፍ	VP	1	<UNK|pre=ሲ>
+321	የቆየ	VP	0	
+321	ሲሆን	VP	0	
+321	አሁንም	ADV	0	
+321	ድረስ	PREP	0	
+321	ይሄው	N	1	<UNK>
+321	ሴራቸው	VP	1	<UNK|suf=ቸው>
+321	እንደ	PREP	0	
+321	ተቀጣጣይ	ADJ	0	
+321	የፈንጅ	NP	1	<UNK|pre=የ>
+321	ወጥመድ	N	1	<UNK>
+321	በሁሉም	PRONP	0	
+321	አቅጣጫ	N	0	
+321	እየፈነዳ	N	1	<UNK>
+321	ዋጋ	N	0	
+321	እያስከፈለን	VN	1	<UNK|suf=ን>
+321	ቀጥሏል	V	0	
+321	።	PUNC	0	
+322	ለምርጫው	NP	0	
+322	የሚያስፈልጉ	VREL	0	
+322	የመጀመሪያ	NP	0	
+322	ዙር	N	0	
+322	የምርጫ	NP	0	
+322	ቁሳቁሶች	N	0	
+322	በመላ	ADJP	0	
+322	ሀገሪቱ	N	0	
+322	አሰራጭቶ	V	1	<UNK|suf=ቶ>
+322	መጠናቀቁን	VN	0	
+322	የገለጹት	VREL	0	
+322	ፕሮፌሰር	ADJ	0	
+322	መረጋ	N	1	<UNK>
+322	በቦርዱ	NP	0	
+322	የጊዜ	NP	0	
+322	ሰሌዳ	N	0	
+322	መሰረትም	NC	0	
+322	የምርጫ	NP	0	
+322	ካርዶችን	N	1	<UNK|noun|suf=ን>
+322	ጨምሮ	V	0	
+322	ሌሎች	PRON	0	
+322	ቁሳቁሶችም	N	1	<UNK|suf=ም>
+322	ጊዜው	N	0	
+322	ሲደርስ	VP	0	
+322	ይሰራጫል	V	0	
+322	ብለዋል	V	0	
+322	።	PUNC	0	
+323	/	PUNC	0	
+323	ከዚህ	PRONP	0	
+323	በፊት	PREP	0	
+323	የማይታወቅ	VREL	1	<UNK|verb|pre=የ+ማ+ይ>
+323	ምስጢር	N	1	<UNK|pre=ም>
+323	ወይም	CONJ	0	
+323	ፍንጭ	N	1	<UNK>
+323	አልሰጠኝም	V	1	<UNK|verb|pre=አል|suf=ም>
+323	ማለቴ	N	1	<UNK|noun|suf=ኤ>
+323	ነው	AUX	0	
+323	።	PUNC	0	
+324	የጎመንም	NP	1	<UNK|pre=የ|suf=ም>
+324	፣	PUNC	0	
+324	የገንፎሽም	NP	1	<UNK|pre=የ|suf=ም>
+324	፤	PUNC	0	
+324	ምንቸቱ	N	1	<UNK|pre=ም>
+324	አንቺው	N	1	<UNK>
+324	ቤት	N	0	
+324	ይግባ	V	1	<UNK|verb|pre=ይ|suf=ኣ>
+324	!	PUNC	0	
+325	ምክንያታቸው	N	1	<UNK|noun|suf=ኣቸው>
+325	በኢኮሎጂው	NP	1	<UNK|pre=በ|suf=ው>
+325	ላይ	PREP	0	
+325	ለውጥ	N	0	
+325	በማምጣት	NP	0	
+325	ያልተጠበቁ	N	1	<UNK>
+325	ሌሎች	ADJ	0	
+325	መዘዞችን	N	1	<UNK|suf=ችን>
+325	ሊያስከትሉ	VP	1	<UNK|pre=ሊ>
+325	ይችላሉ	V	0	
+325	የሚል	VREL	0	
+325	ነው	AUX	0	
+325	።	PUNC	0	
+326	የተጨማሪ	NP	1	<UNK|adjective|pre=የ>
+326	እሴት	N	0	
+326	ታክስ	N	0	
+326	አዋጅ	N	0	
+326	ለአገራችን	N	1	<UNK>
+326	አዲስ	ADJ	0	
+326	እንደመሆኑ	VREL	0	
+326	ከፍተኛ	ADJ	0	
+326	የሆነ	VREL	0	
+326	መደናገርና	NC	1	<UNK|suf=ና>
+326	ብዥታ	N	1	<UNK>
+326	በአስፈጻሚውና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+326	በፈጻሚው	NP	1	<UNK|pre=በ|suf=ው>
+326	ወገን	N	0	
+326	ላይ	PREP	0	
+326	ይታያል	V	0	
+326	ያሉት	VREL	0	
+326	ደራሲው	N	1	<UNK|noun|suf=ው>
+326	፤	PUNC	0	
+326	የታክስ	NP	0	
+326	ስርአቱ	N	1	<UNK|noun|suf=ኡ>
+326	አሁንም	ADV	0	
+326	ብዙ	ADJ	0	
+326	ስራ	N	0	
+326	የሚጠይቅ	VREL	0	
+326	መሆኑን	VN	0	
+326	የሚያመለክቱ	VREL	0	
+326	ምሳሌና	NC	1	<UNK|noun|suf=ና>
+326	ትንታኔዎችን	N	1	<UNK|suf=ችን>
+326	አቅርበዋል	V	0	
+326	በመጽሀፉ	NP	1	<UNK|noun|pre=በ|suf=ኡ>
+326	ማጠቃለያ	N	1	<UNK|pre=ማ>
+326	።	PUNC	0	
+327	ሀዋርያው	N	1	<UNK|suf=ው>
+327	ጳውሎስ	N	0	
+327	አንዳንድ	ADJ	0	
+327	ክርስቲያን	N	1	<UNK|noun>
+327	ወንድሞቹ	N	1	<UNK|noun|suf=ኡ>
+327	ንቀትን	N	1	<UNK|suf=ን>
+327	በሚያሳይና	VPC	1	<UNK|pre=በ+ሚ|suf=ና>
+327	ስሜቱን	N	1	<UNK|noun|suf=ን>
+327	ሊጎዳ	VP	1	<UNK|pre=ሊ>
+327	በሚችል	VP	1	<UNK|verb|pre=በ+ሚ>
+327	መንገድ	N	0	
+327	ስለ	PREP	0	
+327	እርሱ	PRON	1	<UNK|other>
+327	በተናገሩ	VP	1	<UNK|verb|pre=በ|suf=ኡ>
+327	ጊዜ	N	0	
+327	ያደረገው	VREL	0	
+327	ነገር	N	0	
+327	ምን	PRON	0	
+327	ነበር	AUX	0	
+327	።	PUNC	0	
+328	ጉምሩክ	N	0	
+328	ላይ	PREP	0	
+328	ያለው	VREL	0	
+328	ጣጣ	N	1	<UNK>
+328	ኤስ	N	1	<UNK>
+328	ጂ	N	1	<UNK>
+328	ኤስ	N	1	<UNK>
+328	የሚባል	VREL	1	<UNK|verb|pre=የ+ሚ>
+328	መስሪያ	N	0	
+328	ቤት	N	0	
+328	ነበር	AUX	0	
+328	።	PUNC	0	
+329	ምኒልክ	N	1	<UNK|pre=ም|suf=ክ>
+329	ኦሮሞን	N	1	<UNK|noun|suf=ን>
+329	እንደ	PREP	0	
+329	ሰው	N	0	
+329	እክብረውታል	V	1	<UNK|suf=ል>
+329	።	PUNC	0	
+330	የስምሪት	NP	1	<UNK|pre=የ+ስ|suf=ት>
+330	ቁጥጥር	N	0	
+330	ግን	CONJ	0	
+330	፣	PUNC	0	
+330	ከዚህ	PRON	0	
+330	ይለያል	V	1	<UNK|suf=ል>
+330	።	PUNC	0	
+331	ጠቅላይ	ADJ	0	
+331	ሚኒስትሩ	N	0	
+331	በአስመራ	NP	0	
+331	አንድ	NUMCR	0	
+331	ቀን	N	0	
+331	ብቻ	ADV	0	
+331	አድረው	VP	1	<UNK|suf=ው>
+331	ባሳለፉት	N	1	<UNK|suf=ት>
+331	በጣም	ADV	0	
+331	አጭር	ADJ	0	
+331	የሁለት	NUMP	0	
+331	ቀናት	N	0	
+331	ይፋዊ	N	1	<UNK>
+331	የስራ	NP	0	
+331	ቆይታቸው	N	0	
+331	የሁለቱን	NUMP	0	
+331	ሀገራት	N	1	<UNK|noun|suf=ኣት>
+331	በተለይም	ADV	0	
+331	ዜጎቻቸውን	N	1	<UNK|noun|suf=ን>
+331	ተጠቃሚነት	N	0	
+331	የሚያረጋግጡ	VREL	1	<UNK|pre=የ+ሚ>
+331	በርካታ	ADJ	0	
+331	ውጤቶችን	N	0	
+331	ከማስገኘት	NP	1	<UNK|pre=ከ+ማ|suf=ት>
+331	ባለፈ	VP	1	<UNK|verb|pre=በ>
+331	ታሪካዊ	ADJ	0	
+331	ድልን	N	1	<UNK|noun|suf=ን>
+331	የተጎናጸፉበት	VREL	1	<UNK|pre=የ|suf=በት>
+331	ነበር	AUX	0	
+331	።	PUNC	0	
+332	ለዚህ	PRONP	0	
+332	ለዚህማ	NP	1	<UNK|pre=ለ|suf=ማ>
+332	ከወያኔ	NP	1	<UNK|noun|pre=ከ>
+332	በምን	PRONP	0	
+332	እንሻላለን	N	1	<UNK|suf=ን>
+332	።	PUNC	0	
+333	እንዲህ	PRON	1	<UNK|adverb>
+333	ማለቱ	N	1	<UNK|noun|suf=ኡ>
+333	ሚዛን	N	0	
+333	ለመጠበቅ	NP	0	
+333	ይሆናል	V	0	
+333	።	PUNC	0	
+334	የሚሰራውና	VC	1	<UNK|verb|pre=የ+ሚ|suf=ና>
+334	የማይሰራውን	VREL	1	<UNK|verb|pre=የ+ማ+ይ|suf=ን>
+334	የሚሆነውን	VREL	0	
+334	እና	CONJ	0	
+334	የማይሆነውን	VREL	1	<UNK|verb|pre=የ+ማ+ይ|suf=ን>
+334	ቅዱስ	ADJ	0	
+334	ሲኖዶስ	N	0	
+334	ውሳኔውን	N	0	
+334	የሚያስተላልፈው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+334	ከላይ	NP	0	
+334	ለተገለጡት	NP	1	<UNK|pre=ለ|suf=ት>
+334	ሶስት	NUMCR	0	
+334	አካላት	N	0	
+334	ነው	AUX	0	
+334	።	PUNC	0	
+335	በሰአቱ	NP	1	<UNK|noun|pre=በ|suf=ኡ>
+335	ግራና	NC	1	<UNK|noun|suf=ና>
+335	ቀኝ	N	1	<UNK|noun>
+335	የመለከት	NP	1	<UNK|pre=የ|suf=ት>
+335	ድምጽ	N	0	
+335	የሚያሰማ	VREL	1	<UNK|pre=የ+ሚ|suf=ማ>
+335	መልአክና	NC	1	<UNK|suf=ና>
+335	መጽሀፍ	N	1	<UNK|noun>
+335	ቅዱስን	ADJ	1	<UNK|adjective|suf=ን>
+335	እያነበበ	N	1	<UNK>
+335	የሚሰብክ	N	1	<UNK>
+335	ሀዋርያ	N	1	<UNK>
+335	ይታያሉ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+335	።	PUNC	0	
+336	የመጸዳጃ	NP	1	<UNK|pre=የ>
+336	ሲስተም	VPC	1	<UNK|pre=ሲ|suf=ም>
+336	የሌላቸውን	ADJP	1	<UNK|adjective|pre=የ|suf=ን>
+336	ህንጻዎች	N	0	
+336	ገንብተዋል	V	1	<UNK|suf=ል>
+336	።	PUNC	0	
+337	የገናሌ	NP	1	<UNK|pre=የ>
+337	ዳዋ	N	1	<UNK>
+337	አምስት	NUMCR	0	
+337	፣	PUNC	0	
+337	የገናሌ	NP	1	<UNK|pre=የ>
+337	ዳዋ	N	1	<UNK>
+337	ስድስት	NUMCR	0	
+337	፣	PUNC	0	
+337	የጨሞጋ	NP	1	<UNK|pre=የ>
+337	የዳ	N	1	<UNK>
+337	አንድና	NUMC	1	<UNK|other|suf=ና>
+337	ሁለት	NUMCR	0	
+337	፣	PUNC	0	
+337	የዳቡስ	NP	1	<UNK|pre=የ>
+337	፣	PUNC	0	
+337	እንዲሁም	PRONP	0	
+337	የሀሌሌ	NP	1	<UNK|pre=የ>
+337	ወራቤሳ	N	1	<UNK>
+337	የ	N	1	<UNK>
+337	ይድሮ	N	1	<UNK>
+337	ኤሌክትሪክ	N	0	
+337	ይል	VP	1	<UNK|verb|pre=ይ>
+337	ማመንጫዎች	N	1	<UNK|pre=ማ|suf=ዎች>
+337	ሲገነቡ	VP	1	<UNK|pre=ሲ>
+337	2000	NUMCR	1	<UNK|num>
+337	ሜጋ	N	1	<UNK>
+337	ዋት	N	1	<UNK>
+337	ይል	V	1	<UNK|verb|pre=ይ>
+337	እንደሚያስገኙ	VP	0	
+337	ይጠበቃል	V	0	
+337	።	PUNC	0	
+338	የሚሉ	VREL	0	
+338	ሁለት	NUMCR	0	
+338	ሙግቶች	N	1	<UNK|suf=ች>
+338	ዋነኛዎቹ	N	1	<UNK>
+338	የዚህ	PRONP	0	
+338	ውዝግብ	N	1	<UNK>
+338	ማሳያ	VP	0	
+338	ናቸው	AUX	0	
+338	።	PUNC	0	
+339	ለድርቁ	NP	1	<UNK|pre=ለ>
+339	የውጭ	NP	0	
+339	አገር	N	0	
+339	ድጋፍ	N	0	
+339	ባይኖርም	NC	1	<UNK|suf=ም>
+339	በመንግስት	NP	0	
+339	፣	PUNC	0	
+339	በህብረተሰቡና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+339	በግል	NP	0	
+339	ባለሀብቱ	N	0	
+339	ትብብር	N	0	
+339	አደጋውን	N	0	
+339	መቋቋም	VN	0	
+339	የሚያስችል	VREL	0	
+339	አቅም	N	0	
+339	በአገር	NP	0	
+339	ውስጥ	PREP	0	
+339	መፈጠሩ	VN	0	
+339	መልካም	ADJ	0	
+339	ተሞክሮ	N	0	
+339	መሆኑን	VN	0	
+339	ገልጸዋል	V	0	
+339	።	PUNC	0	
+340	አዲስ	ADJ	0	
+340	አበባ	N	0	
+340	ዛሬ	ADV	0	
+340	ስብሰባውን	N	0	
+340	ያጠናቀቀው	VP	1	<UNK|suf=ው>
+340	የብአዴን	N	1	<UNK>
+340	ማእከላዊ	ADJ	0	
+340	ኮሚቴ	N	0	
+340	አቶ	ADJ	0	
+340	ደመቀ	N	0	
+340	መኮንንን	N	1	<UNK|suf=ን>
+340	ሊቀመንበር	N	0	
+340	፣	PUNC	0	
+340	አቶ	ADJ	0	
+340	ገዱ	N	1	<UNK|noun|suf=ኡ>
+340	አንዳርጋቸውን	N	1	<UNK|suf=ን>
+340	ደግሞ	CONJ	0	
+340	ምክትል	ADJ	0	
+340	ሊቀመንበር	N	0	
+340	በማድረግ	NP	0	
+340	በድጋሚ	ADV	0	
+340	መርጧል	V	0	
+340	።	PUNC	0	
+341	ጋዜጠኞች	N	0	
+341	መደበኛ	ADJ	0	
+341	ስራቸውን	N	0	
+341	በማከናወናቸው	VP	1	<UNK|pre=በ+ማ|suf=ቸው>
+341	ብቻ	ADV	0	
+341	ወደ	PREP	0	
+341	እስር	N	0	
+341	ቤት	N	0	
+341	መወርወር	N	1	<UNK>
+341	የለባቸውም	V	1	<UNK|verb|suf=ም>
+341	፤	PUNC	0	
+341	ብለው	VP	0	
+341	ሲያበቁ	V	1	<UNK|pre=ሲ>
+341	፣	PUNC	0	
+341	ህግ	N	0	
+341	በመተላለፋቸው	NP	1	<UNK|pre=በ|suf=ቸው>
+341	የታሰሩ	VREL	0	
+341	ጋዜጠኞች	N	0	
+341	እንዳሉ	VP	0	
+341	ሁሉ	PRON	0	
+341	ከህግ	NP	0	
+341	ውጪ	N	0	
+341	ያለበቂ	N	1	<UNK>
+341	ምክንያት	N	0	
+341	የሚታሰሩ	VREL	1	<UNK|pre=የ+ሚ>
+341	ዜጎች	N	0	
+341	ሊኖሩ	VP	0	
+341	እንደሚችሉ	VP	0	
+341	ለማመላከት	NP	1	<UNK|pre=ለ+ማ|suf=ት>
+341	ፈልገው	N	1	<UNK|verb|suf=ው>
+341	ይመስላል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+341	፣	PUNC	0	
+341	ኢትዮጵያ	N	0	
+341	ሁሉንም	ADJ	0	
+341	ጋዜጠኞቿን	N	1	<UNK|noun|suf=ን>
+341	ከእስር	NP	0	
+341	ነጻ	ADJ	0	
+341	ልታደርጋቸው	N	1	<UNK>
+341	አትችልም	V	1	<UNK|suf=ም>
+341	።	PUNC	0	
+342	የአለም	NP	0	
+342	ጤና	N	0	
+342	ድርጅት	N	0	
+342	አካል	N	0	
+342	የሆነው	VREL	0	
+342	አለም	N	0	
+342	አቀፉ	N	1	<UNK|adjective|suf=ኡ>
+342	የካንሰር	NP	1	<UNK|noun|pre=የ>
+342	ምርምር	N	0	
+342	ማእከል	N	0	
+342	ቡና	N	0	
+342	ለካንሰር	NP	1	<UNK|noun|pre=ለ>
+342	ሊያጋልጥ	VP	1	<UNK|pre=ሊ>
+342	ይችላል	V	0	
+342	በሚል	VP	0	
+342	ሲያቀርብ	VP	0	
+342	የነበረውን	VREL	0	
+342	ስጋት	N	0	
+342	፣	PUNC	0	
+342	አለም	N	0	
+342	አቀፉ	N	1	<UNK|adjective|suf=ኡ>
+342	የጤና	NP	0	
+342	ድርጅት	N	0	
+342	አጣጣለው	V	1	<UNK|suf=ው>
+342	።	PUNC	0	
+343	የኢትዮጵያ	NP	0	
+343	ዜጎች	N	0	
+343	ለማህበራዊ	ADJP	1	<UNK|adjective|pre=ለ>
+343	ፍትህ	N	0	
+343	/	PUNC	0	
+343	ኢዜማ	N	1	<UNK|suf=ማ>
+343	/	PUNC	0	
+343	ሰኔ	N	0	
+343	05	NUMCR	0	
+343	ቀን	N	0	
+343	2012	NUMCR	1	<UNK|num>
+343	አ	N	0	
+343	ም	N	1	<UNK>
+343	ይፋ	N	0	
+343	ባደረገው	VP	0	
+343	ምጥን	N	1	<UNK|noun|suf=ን>
+343	ፖሊሲ	N	0	
+343	ላይ	PREP	0	
+343	እንቦጭ	N	1	<UNK>
+343	አረም	N	0	
+343	የጣና	NPC	1	<UNK|pre=የ|suf=ና>
+343	ሀይቅ	N	0	
+343	ላይም	PREP	0	
+343	ሆነ	AUX	0	
+343	የአባይ	NP	0	
+343	ወንዝ	N	0	
+343	ላይ	PREP	0	
+343	መከሰቱ	VP	1	<UNK>
+343	ከፍተኛ	ADJ	0	
+343	ስጋት	N	0	
+343	እንደደቀነበት	VP	1	<UNK|pre=እንደ|suf=በት>
+343	አስረድቶ	V	1	<UNK|suf=ቶ>
+343	ተገቢው	ADJ	0	
+343	ግንዛቤ	N	0	
+343	እንዲወሰድ	VP	1	<UNK|pre=እንዲ>
+343	እና	CONJ	0	
+343	ለግድቡ	NP	1	<UNK|pre=ለ>
+343	ግንባታ	N	0	
+343	ከተሰጠው	VP	0	
+343	ትኩረት	N	0	
+343	ያልተናነሰ	N	1	<UNK>
+343	አረሙን	N	0	
+343	ለማስወገድ	NP	0	
+343	ትኩረት	N	0	
+343	በመስጠት	NP	0	
+343	አረሙን	N	0	
+343	የማስወገድ	VREL	0	
+343	ስራው	N	0	
+343	መጠናከር	VN	0	
+343	እንዳለበት	VP	0	
+343	ማሳሰቡ	VN	1	<UNK|pre=ማ>
+343	የሚታወስ	VREL	0	
+343	ነው	AUX	0	
+343	።	PUNC	0	
+344	በጓደኛዬ	N	1	<UNK>
+344	ንግግር	N	0	
+344	ውስጥ	PREP	0	
+344	እልክና	NC	1	<UNK|suf=ና>
+344	ብርቱ	N	1	<UNK|pre=ብ>
+344	የሆነ	VREL	0	
+344	አንዳንች	N	1	<UNK|suf=ች>
+344	የቁጭት	NP	1	<UNK|noun|pre=የ>
+344	መንፈስ	N	0	
+344	ነበር	AUX	0	
+344	የሚነበብበት	VP	1	<UNK|pre=የ+ሚ|suf=በት>
+344	።	PUNC	0	
+345	ኢ	N	1	<UNK>
+345	ም	V	1	<UNK>
+345	፡	PUNC	0	
+345	በደብዳቤው	NP	0	
+345	እንደተገለጸው	VP	0	
+345	፣	PUNC	0	
+345	ኮሌጁና	NC	1	<UNK|suf=ና>
+345	ዲፓርትመንቱ	N	1	<UNK>
+345	አጥብቆ	N	1	<UNK>
+345	በሚፈልግዎት	VP	1	<UNK|pre=በ+ሚ|suf=ት>
+345	በእርስዎ	N	1	<UNK>
+345	ላይ	PREP	0	
+345	ፕሬዝዳንቱ	N	0	
+345	እንዲኽ	N	1	<UNK>
+345	አይነት	N	0	
+345	ርምጃ	N	0	
+345	ለመውሰድ	NP	0	
+345	ያበቃቸው	VP	1	<UNK|suf=ቸው>
+345	ምን	PRON	0	
+345	ሊሆን	VP	0	
+345	ይችላል	V	0	
+345	ብለው	VP	0	
+345	ያስባሉ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+345	።	PUNC	0	
+346	/	PUNC	0	
+346	/	PUNC	0	
+346	ዘፍጥረት	N	1	<UNK|suf=ት>
+346	ምእራፍ	N	0	
+346	3	NUMCR	0	
+346	3	NUMCR	0	
+346	/	PUNC	0	
+346	/	PUNC	0	
+346	የእሱን	NUMP	1	<UNK|other|pre=የ|suf=ን>
+346	አገዛዝ	N	0	
+346	ስለ	PREP	0	
+346	ናቁ	VP	1	<UNK>
+346	እነሱን	PRON	1	<UNK|other|suf=ን>
+346	በፍጽምና	NPC	1	<UNK|pre=በ|suf=ና>
+346	የማኖር	NP	1	<UNK|pre=የ+ማ>
+346	ግዴታ	N	0	
+346	አልነበረበትም	V	1	<UNK|verb|pre=አል|suf=ም>
+346	።	PUNC	0	
+347	ከ2000	NUMP	1	<UNK|num>
+347	፣	PUNC	0	
+347	ከ2004	NUMCR	1	<UNK|num>
+347	እና	CONJ	0	
+347	ከ2005	NUMCR	1	<UNK|num>
+347	አ	N	0	
+347	ም	N	1	<UNK>
+347	ጀምሮ	V	0	
+347	በስፍራው	NP	0	
+347	ባለይዞታ	N	1	<UNK|suf=ታ>
+347	ከሆኑ	VP	1	<UNK|verb|pre=ከ|suf=ኡ>
+347	አርሶ	ADJ	0	
+347	አደሮች	N	1	<UNK|suf=ች>
+347	እንደየአቅማቸው	NP	1	<UNK|noun|pre=እንደ+የ|suf=ኣቸው>
+347	የተሰራ	NP	1	<UNK|pre=የ>
+347	ቤት	N	0	
+347	በመግዛት	NP	0	
+347	ኑሯቸውን	N	1	<UNK|suf=ን>
+347	ይገፉ	N	1	<UNK>
+347	እንደነበር	VP	0	
+347	የገለጹት	VREL	0	
+347	ነዋሪዎቹ	N	0	
+347	፤	PUNC	0	
+347	መንግስት	N	0	
+347	በሚንቀሳቀስበት	VP	0	
+347	የልማት	NP	0	
+347	ስራ	N	0	
+347	በመሳተፍ	NP	0	
+347	፣	PUNC	0	
+347	በጸጥታ	NP	1	<UNK|pre=በ|suf=ታ>
+347	ዙሪያ	N	0	
+347	አብረው	V	0	
+347	በመስራት	VP	0	
+347	በተረጋጋ	VP	0	
+347	ሁኔታ	N	0	
+347	ይኖሩ	V	0	
+347	እንደነበር	VP	0	
+347	ተናግረዋል	V	0	
+347	።	PUNC	0	
+348	አዲሱ	ADJ	0	
+348	የአገራችን	N	1	<UNK>
+348	ጠቅላይ	ADJ	0	
+348	ሚኒስትር	N	0	
+348	በቁርጠኝነት	NP	0	
+348	የጀመሩትን	VREL	0	
+348	መሰረታዊ	ADJ	0	
+348	የሰላምና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+348	የፍቅር	NP	1	<UNK|noun|pre=የ>
+348	፤	PUNC	0	
+348	የአንድነትና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+348	የአብሮነት	NP	1	<UNK|pre=የ|suf=ት>
+348	፤	PUNC	0	
+348	የይቅርታና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+348	የእርቅ	NP	1	<UNK|noun|pre=የ>
+348	እንዲሁም	PRONP	0	
+348	የብሄራዊ	ADJP	0	
+348	መግባባት	N	0	
+348	አጀንዳዎች	N	0	
+348	አጠናክረው	ADV	0	
+348	እንዲቀጥሉ	VP	0	
+348	ጥሪያችንን	N	1	<UNK|noun|suf=ን>
+348	እያቀረብን	VN	1	<UNK|suf=ብን>
+348	፤	PUNC	0	
+348	የጀመሩት	VREL	0	
+348	መልካም	ADJ	0	
+348	ውጥን	N	1	<UNK|suf=ን>
+348	ከፍጻሜ	NP	1	<UNK|noun|pre=ከ>
+348	እንዲደርስና	VPC	1	<UNK|verb|pre=እንዲ|suf=ና>
+348	መልካም	ADJ	0	
+348	ፍሬያቸውን	N	1	<UNK|suf=ን>
+348	በጋራ	ADV	0	
+348	ለማየት	NP	0	
+348	እንዲያበቃን	VP	1	<UNK|pre=እንዲ|suf=ን>
+348	መልካም	ADJ	0	
+348	ምኞታችንና	NC	1	<UNK|pre=ም|suf=ና>
+348	የዘወትር	NP	1	<UNK|pre=የ>
+348	ጸሎታችንም	N	1	<UNK|noun|suf=ም>
+348	ነው	AUX	0	
+348	።	PUNC	0	
+349	መነኮሳቱ	N	1	<UNK>
+349	እና	CONJ	0	
+349	መናንያኑ	N	1	<UNK>
+349	ከገዳማቸው	NP	1	<UNK|noun|pre=ከ|suf=ኣቸው>
+349	አይወጡም	V	1	<UNK|verb|pre=አይ|suf=ም>
+349	።	PUNC	0	
+350	ለመሆኑ	NP	1	<UNK|noun|pre=ለ|suf=ኡ>
+350	እነዚህ	PRON	0	
+350	ድሎች	N	0	
+350	ምን	PRON	0	
+350	ምን	PRON	0	
+350	ናቸው	AUX	0	
+350	።	PUNC	0	
+351	ታላቁና	ADJ	1	<UNK|adjective|suf=ና>
+351	ሁለተኛው	NUMOR	0	
+351	ፓትርያርክ	N	1	<UNK|suf=ክ>
+351	የጣሉትን	VREL	1	<UNK|pre=የ|suf=ን>
+351	የሰበካ	NP	1	<UNK|pre=የ>
+351	ጉባኤ	N	0	
+351	መሰረት	N	0	
+351	ብጹእ	ADJ	0	
+351	ወቅዱስ	ADJC	0	
+351	አቡነ	ADJ	0	
+351	ተክለሀይማኖት	N	0	
+351	ሰበካ	N	1	<UNK>
+351	ጉባኤ	N	0	
+351	በመላው	NP	0	
+351	የኢትዮጵያ	NP	0	
+351	ኦርቶዶክስ	N	0	
+351	ተዋህዶ	N	0	
+351	ቤተ	N	1	<UNK|noun|suf=ኧ>
+351	ክርስቲያን	N	1	<UNK|noun>
+351	እምነት	N	0	
+351	ተከታዮች	N	0	
+351	ዘንድ	PREP	0	
+351	ሰርጾ	N	1	<UNK>
+351	እንዲገባና	VPC	1	<UNK|verb|pre=እንዲ|suf=ና>
+351	ምእመናኑም	NC	1	<UNK|noun|suf=ም>
+351	ግዴታቸውን	N	0	
+351	አውቀው	N	0	
+351	ቤተ	N	1	<UNK|noun|suf=ኧ>
+351	ክርስቲያናቸውን	N	1	<UNK|noun|suf=ን>
+351	እንዲጠብቁና	VPC	1	<UNK|verb|pre=እንዲ|suf=ና>
+351	እንዲያስጠብቁ	VP	1	<UNK|pre=እንዲ>
+351	ለማድረግ	NP	0	
+351	ደመወዛቸውን	N	1	<UNK|suf=ን>
+351	ለሀዋርያዊው	VP	1	<UNK|pre=ለ|suf=ው>
+351	ስራው	N	0	
+351	መድበው	VP	1	<UNK|suf=ው>
+351	በአደረጉት	VP	1	<UNK|verb|pre=በ|suf=ት>
+351	ያልተቆጠበ	N	1	<UNK>
+351	ጥረት	N	0	
+351	ቤተ	N	1	<UNK|noun|suf=ኧ>
+351	ክርስቲያኒቱ	N	1	<UNK>
+351	ስታወሳቸው	VP	1	<UNK|pre=ስ|suf=ቸው>
+351	ከሚኖሩት	VP	1	<UNK|verb|pre=ከ+ሚ|suf=ት>
+351	አባቶች	N	0	
+351	ይመደባሉ	V	1	<UNK>
+351	።	PUNC	0	
+352	በአጠቃላይ	NP	0	
+352	ህልውናቸው	N	1	<UNK|noun|suf=ቸው>
+352	ሳይቀር	VP	1	<UNK|verb|pre=ሳይ>
+352	በኪነ	NP	1	<UNK|pre=በ>
+352	ጥበቡ	N	1	<UNK|noun|suf=ኡ>
+352	ያለ	VP	0	
+352	ይመስላል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+352	።	PUNC	0	
+353	እንደፈለገው	VP	1	<UNK|verb|pre=እንደ|suf=ው>
+353	ከእነ	PRONP	1	<UNK|other|pre=ከ>
+353	ክብሩ	N	1	<UNK|noun|suf=ኡ>
+353	እንዳይሞት	N	1	<UNK|suf=ት>
+353	እንቅፋት	N	0	
+353	የሆነበትን	NP	1	<UNK|pre=የ|suf=ን>
+353	ነገር	N	0	
+353	ለማወቅ	VP	0	
+353	አልሞከርክም	V	1	<UNK|verb|pre=አል|suf=ም>
+353	።	PUNC	0	
+354	ቤተሰቦቹ	N	1	<UNK|noun|suf=ኡ>
+354	ብዙም	ADJ	1	<UNK|adjective|suf=ም>
+354	ሀብት	N	0	
+354	አልነበራቸውም	V	1	<UNK|verb|pre=አል|suf=ም>
+354	።	PUNC	0	
+355	በአለም	NP	0	
+355	አቀፍ	N	0	
+355	ማህበረሰብ	N	0	
+355	ናይል	V	1	<UNK|suf=ል>
+355	ሲታሰብ	VP	1	<UNK|pre=ሲ>
+355	ግብጽ	N	1	<UNK|noun>
+355	ብቻ	ADV	0	
+355	ነች	V	1	<UNK|verb>
+355	የምትታወቀው	VREL	1	<UNK|verb|pre=የ+ም+ት|suf=ው>
+355	።	PUNC	0	
+356	በአገኙት	VP	1	<UNK|verb|pre=በ|suf=ት>
+356	አጋጣሚ	N	0	
+356	ሁሉ	PRON	0	
+356	ቤተክርስቲያኒቷን	N	1	<UNK|suf=ን>
+356	ለማዳከም	NP	1	<UNK|pre=ለ+ማ|suf=ም>
+356	፣	PUNC	0	
+356	ከምእመኑ	NP	1	<UNK|noun|pre=ከ|suf=ኡ>
+356	ጋር	PREP	0	
+356	ያላትን	VREL	0	
+356	ትስስር	N	0	
+356	ለማቋረጥ	NP	1	<UNK|noun|pre=ለ>
+356	፣	PUNC	0	
+356	በቤተመንግስትም	NP	1	<UNK|noun|pre=በ|suf=ም>
+356	ሆነ	CONJ	0	
+356	በቤተ	N	1	<UNK>
+356	ምእመን	N	1	<UNK|noun>
+356	ያላትን	VREL	0	
+356	ተሰሚነት	N	1	<UNK|suf=ት>
+356	ለማዋረድ	NP	1	<UNK|pre=ለ+ማ>
+356	የማይፈነቅሉት	NP	1	<UNK|pre=የ+ማ|suf=ት>
+356	ድንጋይ	N	1	<UNK>
+356	የለም	V	0	
+356	።	PUNC	0	
+357	ይህ	PRON	0	
+357	ደግሞ	ADV	0	
+357	በጀርባ	NP	1	<UNK|noun|pre=በ>
+357	አካባቢ	N	0	
+357	የሚገኙ	VREL	0	
+357	ጡንቻዎችና	NC	1	<UNK|suf=ና>
+357	ነርቮች	N	1	<UNK|suf=ች>
+357	እንዲኮማተሩ	VP	1	<UNK|pre=እንዲ>
+357	ያደርጋል	V	0	
+357	።	PUNC	0	
+358	በ	PREP	0	
+358	አምላክ	N	1	<UNK|noun>
+358	የሚያምን	VREL	1	<UNK|verb|pre=የ+ሚ+ይ>
+358	ህብረተሰብ	N	0	
+358	ያልነበረበት	VP	1	<UNK|suf=በት>
+358	ዘመን	N	0	
+358	የለም	V	0	
+358	ለማለት	NP	0	
+358	ይቻላል	V	0	
+358	፤	PUNC	0	
+358	እንዲያውም	CONJ	0	
+358	አብዛኛውን	ADJ	0	
+358	ጊዜ	N	0	
+358	የገዢነት	NP	1	<UNK|pre=የ|suf=ት>
+358	ወይም	CONJ	0	
+358	የፈጣሪነት	NP	1	<UNK|pre=የ|suf=ት>
+358	ቦታ	N	0	
+358	ይሰጠዋል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+358	።	PUNC	0	
+359	በትንሹ	ADJP	1	<UNK|adjective|pre=በ|suf=ኡ>
+359	ተመጥኖ	N	1	<UNK>
+359	፣	PUNC	0	
+359	በትንሽ	ADJP	1	<UNK|adjective|pre=በ>
+359	አካባቢ	N	0	
+359	ብቻ	ADV	0	
+359	ታጥሮ	V	1	<UNK>
+359	፣	PUNC	0	
+359	ለአፍታ	NP	1	<UNK|pre=ለ|suf=ታ>
+359	ብቅ	N	1	<UNK>
+359	ጥልቅ	ADJ	0	
+359	እንዲል	VP	0	
+359	በጊዜ	NP	0	
+359	ተገድቦ	N	1	<UNK>
+359	ሊቆይ	VP	1	<UNK|verb|pre=ሊ>
+359	አይችልም	V	1	<UNK|verb|pre=አይ|suf=ም>
+359	።	PUNC	0	
+360	ወደ	PREP	0	
+360	በረታቸው	NP	1	<UNK|pre=በ|suf=ቸው>
+360	የገባው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+360	መንጋ	N	0	
+360	ተመልሶ	N	1	<UNK>
+360	እንዳይወጣና	NC	1	<UNK|suf=ና>
+360	እንዳይጠፋባቸው	NP	1	<UNK|suf=ባቸው>
+360	ማስተላለፍ	N	1	<UNK|pre=ማ>
+360	በሚገባቸው	VP	1	<UNK|verb|pre=በ+ሚ|suf=ኣቸው>
+360	ላይ	PREP	0	
+360	ብቻ	ADV	0	
+360	ይተጋሉ	V	1	<UNK>
+360	፤	PUNC	0	
+360	እኛ	PRON	1	<UNK|other>
+360	ግን	CONJ	0	
+360	ከአስተዳደግ	NP	1	<UNK|pre=ከ>
+360	ጉድለት	N	0	
+360	ይሁን	V	0	
+360	ከሌላ	ADJP	0	
+360	አይታወቅም	V	1	<UNK|verb|pre=አይ|suf=ም>
+360	፣	PUNC	0	
+360	በንጽህና	NP	1	<UNK|noun|pre=በ>
+360	የምናምንበትን	VREL	1	<UNK|pre=የ+ም|suf=ን>
+360	የራሳችንን	NP	1	<UNK|noun|pre=የ|suf=ን>
+360	ትምህርት	N	0	
+360	ከማስተማር	NP	1	<UNK|noun|pre=ከ>
+360	ይልቅ	ADJ	0	
+360	ስለሌላው	N	1	<UNK>
+360	ስህተትና	NC	1	<UNK|noun|suf=ና>
+360	ጎደሎነት	N	1	<UNK|suf=ት>
+360	በመጨነቅ	NP	1	<UNK|pre=በ>
+360	መተንተኑ	N	1	<UNK>
+360	ይቀለናል	V	1	<UNK|suf=ል>
+360	።	PUNC	0	
+361	350	NUMCR	0	
+361	000	NUMCR	1	<UNK|num>
+361	ዶላር	N	0	
+361	ሰርቆ	N	1	<UNK>
+361	የጠፋው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+361	ሙሂዲን	N	1	<UNK|suf=ን>
+361	ሞሀመድ	N	0	
+361	ሀሰን	N	0	
+361	የተባለ	VREL	0	
+361	የባንኩ	NP	0	
+361	ከፍተኛ	ADJ	0	
+361	ገንዘብ	N	0	
+361	ከፋይ	NP	1	<UNK|pre=ከ>
+361	/	PUNC	0	
+361	ሲኒየር	VP	1	<UNK|pre=ሲ>
+361	ካሼር	V	1	<UNK>
+361	/	PUNC	0	
+361	የሀሰት	NP	1	<UNK|pre=የ|suf=ት>
+361	የአሜሪካ	NP	0	
+361	ዶላር	N	0	
+361	እውነተኛ	N	1	<UNK|adjective>
+361	በማስመሰል	VP	1	<UNK|pre=በ+ማ|suf=ል>
+361	በሚካሄድ	VP	0	
+361	የማጭበርበር	NP	1	<UNK|pre=የ+ማ>
+361	ተግባር	N	0	
+361	መጠርጠሩ	N	1	<UNK>
+361	ተገልጿል	V	0	
+361	።	PUNC	0	
+362	በሀረማያ	NP	1	<UNK|pre=በ>
+362	ዩኒቨርሲቲ	N	0	
+362	የሆልቲካልቸር	NP	1	<UNK|pre=የ>
+362	የሁለተኛ	NUMP	0	
+362	ዲግሪ	N	0	
+362	ተማሪ	ADJ	0	
+362	አመለወርቅ	N	1	<UNK>
+362	ደመወዝ	N	1	<UNK>
+362	እንደገለጸችው	VP	1	<UNK|verb|pre=እንደ|suf=ው>
+362	፤	PUNC	0	
+362	የአካባቢውን	NP	0	
+362	የአርሶ	NP	0	
+362	አደሮች	N	1	<UNK|suf=ች>
+362	የምርጥ	ADJP	1	<UNK|adjective|pre=የ>
+362	ዘር	N	0	
+362	ፍላጎት	N	0	
+362	ለማሟላት	VP	0	
+362	በተማሪዎች	NP	1	<UNK|noun|pre=በ|suf=ዎች>
+362	ሰፊ	ADJ	0	
+362	የምርምር	NP	0	
+362	ስራዎች	N	0	
+362	እየተሰሩ	V	1	<UNK>
+362	ነው	AUX	0	
+362	።	PUNC	0	
+363	የተለያዩ	VREL	0	
+363	የመንግስት	NP	0	
+363	ባለስልጣናት	N	0	
+363	ጠቅላይ	ADJ	0	
+363	ሚኒስትሩ	N	0	
+363	የጀመሩትን	VREL	0	
+363	እናስቀጥላለን	N	1	<UNK|suf=ን>
+363	ሲሉ	VP	0	
+363	ደጋግመው	VP	1	<UNK|suf=ው>
+363	ይናገራሉ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+363	።	PUNC	0	
+364	ለምሳሌ	NP	1	<UNK|noun|pre=ለ>
+364	እዚህ	VP	1	<UNK|adverb>
+364	ያለውን	VREL	0	
+364	ራዲሰን	N	1	<UNK|suf=ን>
+364	በተመሳሳይ	ADJP	0	
+364	ጥራትና	NC	0	
+364	የአገልግሎት	NP	0	
+364	ደረጃ	N	0	
+364	ናይሮቢ	N	1	<UNK>
+364	ላይ	PREP	0	
+364	ታገኚዋለሽ	V	1	<UNK>
+364	።	PUNC	0	
+365	የደቡብ	NP	0	
+365	አፍሪካው	N	1	<UNK|noun|suf=ው>
+365	ማሜሎዲ	VN	1	<UNK|pre=ማ>
+365	ሰንዳውንስ	N	1	<UNK>
+365	በ4	NUMP	0	
+365	ነጥብ	N	0	
+365	3ኛ	NUMOR	0	
+365	ደረጃን	N	0	
+365	ሲይዝ	VP	1	<UNK|pre=ሲ>
+365	፥	N	1	<UNK>
+365	የዲሞክራቲክ	NP	1	<UNK|pre=የ|suf=ክ>
+365	ሪፐብሊክ	N	0	
+365	ኮንጎው	VP	1	<UNK|suf=ው>
+365	ኤ	N	0	
+365	ኤስ	N	1	<UNK>
+365	ቪታ	N	1	<UNK>
+365	ክለብ	N	1	<UNK>
+365	ያለ	PREP	0	
+365	ምንም	PRON	0	
+365	ነጥብ	N	0	
+365	የምድቡ	NP	1	<UNK|pre=የ+ም>
+365	ግርጌ	N	1	<UNK>
+365	ላይ	PREP	0	
+365	ተቀምጧል	V	1	<UNK|suf=ል>
+365	/	PUNC	0	
+365	ኤፍ	N	1	<UNK>
+365	ቢ	N	1	<UNK>
+365	ሲ	V	1	<UNK>
+365	/	PUNC	0	
+365	።	PUNC	0	
+366	ውድ	ADJ	0	
+366	አንባቢያን	N	1	<UNK|suf=ን>
+366	ፊልም	N	0	
+366	ማየትና	NC	1	<UNK|noun|suf=ና>
+366	መጽሀፍት	N	0	
+366	ማንበብ	VN	1	<UNK|pre=ማ>
+366	ጢ	N	1	<UNK>
+366	ት	N	1	<UNK>
+366	ባይሆንም	VP	0	
+366	የምናየውን	N	1	<UNK>
+366	ፊልምና	NC	1	<UNK|noun|suf=ና>
+366	የምናነበውን	NP	1	<UNK|pre=የ+ም|suf=ን>
+366	መጽሀፍ	N	1	<UNK|noun>
+366	መምረጥ	VN	0	
+366	ይገባል	V	0	
+366	።	PUNC	0	
+367	የጉራጌ	NP	0	
+367	ዞን	N	0	
+367	ህዝብ	N	0	
+367	በክልል	NP	0	
+367	የመደራጀትና	VPC	1	<UNK|pre=የ|suf=ና>
+367	ራሱን	PRON	0	
+367	በራሱ	PRONP	0	
+367	የማስተዳደር	NP	0	
+367	ህገመንግስታዊ	N	1	<UNK>
+367	መብቱ	N	0	
+367	በመነፈጉ	NP	1	<UNK|pre=በ>
+367	አቤቱታውን	N	1	<UNK|suf=ን>
+367	ለፌዴሬሽን	NP	0	
+367	ምክር	N	0	
+367	ቤት	N	0	
+367	አቀረበ	V	0	
+367	።	PUNC	0	
+368	ህዝቡ	N	0	
+368	ወደ	PREP	0	
+368	ፍርድ	N	0	
+368	ቤቶች	N	0	
+368	የሚያቀርበውን	VP	1	<UNK|verb|pre=የ+ሚ+ይ|suf=ን>
+368	ከፍተኛ	ADJ	0	
+368	የአገልግሎት	NP	0	
+368	ጥያቄ	N	0	
+368	ለመመለስ	NP	0	
+368	የሚያስችል	VREL	0	
+368	፣	PUNC	0	
+368	በአመት	NP	0	
+368	እስከ	PREP	0	
+368	250	NUMCR	0	
+368	000	NUMCR	1	<UNK|num>
+368	መዛግብት	N	0	
+368	ለማስተናገድ	NP	0	
+368	የሚያስችል	VREL	0	
+368	አወቃቀር	N	0	
+368	እንደሚፈጠር	VP	1	<UNK|verb|pre=እንደ+ሚ>
+368	፣	PUNC	0	
+368	የጉዳዮች	NP	1	<UNK|noun|pre=የ|suf=ኦች>
+368	ፍሰት	N	0	
+368	አስተዳደር	N	0	
+368	መምሪያ	N	0	
+368	፣	PUNC	0	
+368	የቁጥጥርና	NPC	0	
+368	ክትትል	N	0	
+368	ክፍሎችን	N	0	
+368	በየደረጃው	NP	0	
+368	ባሉ	VP	0	
+368	ፍርድ	N	0	
+368	ቤቶች	N	0	
+368	ማቋቋምና	NC	0	
+368	የማደራጀት	NP	0	
+368	ስራ	N	0	
+368	እንደሚተገበርም	VP	1	<UNK|pre=እንደ+ሚ|suf=ም>
+368	ጠቁመዋል	V	0	
+368	።	PUNC	0	
+369	ይህ	PRON	0	
+369	በእንዲህ	PRONP	0	
+369	እንዳለ	VP	0	
+369	፣	PUNC	0	
+369	በተመድ	NP	0	
+369	የኤርትራ	NP	0	
+369	ቋሚ	ADJ	0	
+369	አምባሳደር	N	0	
+369	አርአያ	N	1	<UNK>
+369	ደስታ	N	0	
+369	፣	PUNC	0	
+369	በሶማሊያና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+369	በኤርትራ	NP	0	
+369	ጉዳይ	N	0	
+369	ከጸጥታው	VP	1	<UNK|pre=ከ|suf=ው>
+369	ምክር	N	0	
+369	ቤት	N	0	
+369	ማእቀብ	VN	1	<UNK|pre=ማ>
+369	ኮሚቴ	N	0	
+369	ጋር	PREP	0	
+369	ባደረጉት	VP	0	
+369	መደበኛ	ADJ	0	
+369	ያልሆነ	VREL	0	
+369	ውይይት	N	0	
+369	ሪፖርቱን	N	0	
+369	በማጣጣል	VP	1	<UNK|pre=በ+ማ|suf=ል>
+369	የተቃውሞ	NP	1	<UNK|noun|pre=የ>
+369	ንግግር	N	0	
+369	አድርገዋል	V	0	
+369	።	PUNC	0	
+370	ሌላኛው	PRON	0	
+370	ከጠቅላይ	ADJP	1	<UNK|adjective|pre=ከ>
+370	ሚኒስትሩ	N	0	
+370	አንደበትና	NC	1	<UNK|suf=ና>
+370	ከሚዲያዎቻችን	N	1	<UNK>
+370	ላይ	PREP	0	
+370	ሁሌም	N	1	<UNK|suf=ም>
+370	እየሰማናቸው	VP	1	<UNK|suf=ቸው>
+370	ካሉት	VP	0	
+370	ቃላቶች	N	1	<UNK|suf=ች>
+370	መካከል	PREP	0	
+370	አንዱ	NUMCR	0	
+370	ለውጥ	N	0	
+370	የሚላው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+370	ቃል	N	0	
+370	ነው	AUX	0	
+370	።	PUNC	0	
+371	ከሄደ	VP	1	<UNK|verb|pre=ከ>
+371	በኋላ	NP	0	
+371	ግን	CONJ	0	
+371	እሱም	PRON	1	<UNK|other|suf=ም>
+371	ሆነ	AUX	0	
+371	አብራው	V	1	<UNK|suf=ው>
+371	የምትኖረው	VREL	1	<UNK|verb|pre=የ+ም+ት|suf=ው>
+371	ሴት	N	0	
+371	አስጠሉኝ	V	1	<UNK|suf=ኝ>
+371	።	PUNC	0	
+372	የመስዋእት	NP	1	<UNK|pre=የ|suf=ት>
+372	ሰበቦችና	NC	1	<UNK|suf=ና>
+372	መማገጃ	N	1	<UNK>
+372	ስፍራዎች	N	0	
+372	ነባር	ADJ	0	
+372	ባህልና	NC	0	
+372	ማህበራዊነት	N	1	<UNK|pre=ማ|suf=ት>
+372	፣	PUNC	0	
+372	እምነትና	NC	0	
+372	ሀይማኖት	N	0	
+372	እየተሸረሸሩ	V	1	<UNK>
+372	ነው	AUX	0	
+372	በሚል	VP	0	
+372	ስሜት	N	0	
+372	ቅሬታቸውን	N	1	<UNK|suf=ን>
+372	የገለጹ	VREL	1	<UNK|verb|pre=የ|suf=ኡ>
+372	የውይይት	NP	0	
+372	ተሳታፊ	N	0	
+372	፤	PUNC	0	
+372	ከዚህም	PRONP	0	
+372	ጋር	PREP	0	
+372	የመስዋእትነት	NP	1	<UNK|noun|pre=የ>
+372	መንፈስ	N	0	
+372	መቀነሱ	VP	0	
+372	እንደሚያሳስባቸው	VP	1	<UNK|pre=እንደ+ሚ|suf=ባቸው>
+372	ተናግረዋል	V	0	
+372	።	PUNC	0	
+373	ሰሚት	N	1	<UNK|suf=ት>
+373	ፔፕሲ	N	1	<UNK>
+373	አደባባይ	N	0	
+373	ሲደርስ	VP	0	
+373	ወደ	PREP	0	
+373	ሰሚት	N	1	<UNK|suf=ት>
+373	ኮንዶሚኒየም	V	1	<UNK|suf=ም>
+373	፣	PUNC	0	
+373	ወደ	PREP	0	
+373	አያት	N	1	<UNK|noun>
+373	፣	PUNC	0	
+373	ወደ	PREP	0	
+373	ተባበሩትና	NC	1	<UNK|suf=ና>
+373	ወደ	PREP	0	
+373	የረር	NP	1	<UNK|pre=የ>
+373	ጎሮ	N	1	<UNK>
+373	የሚታጠፉ	VREL	1	<UNK|pre=የ+ሚ>
+373	መንገዶች	N	0	
+373	መኖራቸውን	VN	0	
+373	የጠቆሙት	VREL	0	
+373	እማኞቹ	V	1	<UNK>
+373	፣	PUNC	0	
+373	የጭነት	NP	0	
+373	ተሽከርካሪው	N	1	<UNK|noun|suf=ው>
+373	ከላይ	NP	0	
+373	እየበረረ	N	1	<UNK>
+373	መጥቶ	V	1	<UNK|verb|suf=ቶ>
+373	አራት	NUMCR	0	
+373	አቅጣጫ	N	0	
+373	ያለው	VREL	0	
+373	መንገድ	N	0	
+373	ላይ	PREP	0	
+373	ሲደርስ	VP	0	
+373	ወደሚፈልገው	N	1	<UNK>
+373	መታጠፍ	N	1	<UNK>
+373	ባለመቻሉ	NP	0	
+373	፣	PUNC	0	
+373	ከፊት	NP	1	<UNK|noun|pre=ከ>
+373	ለፊቱ	NP	1	<UNK|noun|pre=ለ|suf=ኡ>
+373	ያገኘውን	VREL	0	
+373	የመንገድ	NP	0	
+373	መከለያ	N	1	<UNK>
+373	ግንብ	N	1	<UNK>
+373	ደርምሶ	N	1	<UNK>
+373	መገልበጡን	VN	1	<UNK|suf=ን>
+373	አስረድተዋል	V	0	
+373	።	PUNC	0	
+374	ከሀያ	NP	1	<UNK|pre=ከ>
+374	አመታት	N	0	
+374	በኋላም	PREP	0	
+374	ይህ	PRON	0	
+374	እውነት	N	1	<UNK|noun>
+374	ተቀይሯል	V	1	<UNK|suf=ል>
+374	ብሎ	AUX	0	
+374	ደፍሮ	V	0	
+374	የሚናገር	VREL	1	<UNK|verb|pre=የ+ሚ>
+374	ማግኝት	VN	1	<UNK|pre=ማ|suf=ት>
+374	ከባድ	ADJ	0	
+374	ነው	AUX	0	
+374	።	PUNC	0	
+375	መድረኩ	N	1	<UNK|noun|suf=ኡ>
+375	አዳዲስ	ADJ	0	
+375	ፊቶችንና	NC	1	<UNK|noun|suf=ና>
+375	የፈጠራ	NP	0	
+375	ስራዎችን	N	0	
+375	እየናፈቀ	N	1	<UNK>
+375	ስለመሆኑ	NP	1	<UNK|noun|pre=ስለ|suf=ኡ>
+375	ህዝብም	N	0	
+375	ባለሙያም	N	1	<UNK|noun|suf=ም>
+375	መስክሮላችኋል	V	1	<UNK|suf=ል>
+375	።	PUNC	0	
+376	ከምርመራው	NP	1	<UNK|noun|pre=ከ|suf=ው>
+376	ጋር	PREP	0	
+376	ተያይዞ	VP	0	
+376	የዴሞክራቲክ	NP	1	<UNK|pre=የ|suf=ክ>
+376	አክሽን	N	0	
+376	ፓርቲ	N	0	
+376	አባልና	NC	0	
+376	የፓርላማው	NP	1	<UNK|noun|pre=የ|suf=ው>
+376	መሪ	N	0	
+376	ሚስተር	N	0	
+376	ሊም	N	1	<UNK>
+376	ኪት	N	1	<UNK>
+376	ሲያንግ	V	1	<UNK|pre=ሲ>
+376	፣	PUNC	0	
+376	የዚህን	NP	1	<UNK|adverb|pre=የ|suf=ን>
+376	ድርጊት	N	0	
+376	ውጤት	N	0	
+376	ማሌዥያውያንና	NC	1	<UNK|pre=ማ|suf=ና>
+376	የአለም	NP	0	
+376	ህዝቦች	N	0	
+376	በትኩረት	NP	1	<UNK|noun|pre=በ>
+376	እየተከታተሉት	N	1	<UNK|suf=ት>
+376	ነው	AUX	0	
+376	ብለዋል	V	0	
+376	።	PUNC	0	
+377	ይበቃል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+377	በል	VP	1	<UNK>
+377	ወገን	N	0	
+377	!	PUNC	0	
+378	ቅንንት	N	1	<UNK|suf=ት>
+378	የሚለካው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+378	ደግሞ	CONJ	0	
+378	በጊዜ	NP	0	
+378	ርዝማኔ	N	1	<UNK>
+378	አይደለምና	NC	1	<UNK|verb|suf=ና>
+378	በቶሎ	NP	1	<UNK|pre=በ>
+378	የተጻፈ	NP	1	<UNK|pre=የ>
+378	ቅን	N	1	<UNK|adjective>
+378	፣	PUNC	0	
+378	ዘግይቶ	V	0	
+378	የተጻፈ	NP	1	<UNK|pre=የ>
+378	ደግሞ	CONJ	0	
+378	ቅንነት	N	1	<UNK|suf=ት>
+378	የጎደለው	VP	0	
+378	ተብሎ	V	0	
+378	ሊፈረጅ	VP	1	<UNK|pre=ሊ>
+378	አይገባውም	V	1	<UNK|verb|pre=አይ|suf=ም>
+378	።	PUNC	0	
+379	ከዚያም	PRONP	0	
+379	የቤተ	NP	1	<UNK|noun|pre=የ|suf=ኧ>
+379	መቅደሱ	N	1	<UNK|noun|suf=ኡ>
+379	ጠባቂዎች	N	1	<UNK|suf=ዎች>
+379	ወደ	PREP	0	
+379	ካህናት	N	0	
+379	አለቆቹና	NC	1	<UNK|noun|suf=ና>
+379	ወደ	PREP	0	
+379	ፈሪሳውያኑ	N	1	<UNK>
+379	ተመልሰው	V	0	
+379	ሄዱ	V	1	<UNK|verb|suf=ኡ>
+379	፤	PUNC	0	
+379	እነሱም	PRONC	1	<UNK|other|suf=ም>
+379	ጠባቂዎቹን	N	1	<UNK|suf=ን>
+379	ለምን	PRONP	1	<UNK|other|pre=ለ>
+379	ይዛችሁት	N	1	<UNK|suf=ት>
+379	አልመጣችሁም	V	1	<UNK|verb|pre=አል|suf=ም>
+379	።	PUNC	0	
+380	ኢትዮጵያ	N	0	
+380	ነገ	ADV	0	
+380	ዜና	N	0	
+380	፡	PUNC	0	
+380	ወረርሽኙ	N	1	<UNK>
+380	ሊያደርስ	VP	0	
+380	የሚችለው	VREL	0	
+380	ተጽእኖ	N	1	<UNK|noun>
+380	ምን	PRON	0	
+380	ይመስላል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+380	።	PUNC	0	
+381	በ2009	NUMP	1	<UNK|num>
+381	አብዛኞቹ	ADJ	0	
+381	ዩኒቨርሲቲዎች	N	0	
+381	ያለ	VREL	0	
+381	ብጥብጥ	N	1	<UNK|noun>
+381	ማሳለፋቸውን	VN	1	<UNK|pre=ማ|suf=ን>
+381	ለአብነት	NP	0	
+381	ጠቅሰዋል	V	0	
+381	።	PUNC	0	
+382	ለሲሚንቶ	N	1	<UNK>
+382	ዋጋ	N	0	
+382	መናር	N	1	<UNK>
+382	የሰዎች	NP	1	<UNK|noun|pre=የ|suf=ኦች>
+382	እጅ	N	0	
+382	አለበት	V	0	
+382	የሚሉት	VREL	0	
+382	አቶ	ADJ	0	
+382	ሺሰማ	N	1	<UNK|suf=ማ>
+382	፤	PUNC	0	
+382	አንዳንድ	PRON	0	
+382	ፋብሪካዎች	N	0	
+382	በሙሉ	ADJP	0	
+382	አቅማቸው	N	0	
+382	አላመረቱም	V	1	<UNK|suf=ም>
+382	።	PUNC	0	
+383	አገር	N	0	
+383	ማለት	VN	0	
+383	እኛ	V	1	<UNK|other>
+383	አይደለን	V	1	<UNK|suf=ን>
+383	!	PUNC	0	
+384	በዚህ	PRONP	0	
+384	ጉዳይ	N	0	
+384	ላይ	PREP	0	
+384	ግልጽ	ADJ	1	<UNK|adjective>
+384	እይታ	N	1	<UNK|noun>
+384	ይኖረን	N	1	<UNK|suf=ን>
+384	ዝንድ	N	1	<UNK>
+384	የኢፌዴሪ	NP	0	
+384	ህገ	N	1	<UNK|noun|suf=ኧ>
+384	መንግስት	N	0	
+384	አንቀጽ	N	1	<UNK|noun>
+384	27	NUMCR	0	
+384	27	NUMCR	0	
+384	ምን	PRON	0	
+384	እንደሚል	VP	0	
+384	እንመልከት	V	1	<UNK|suf=ት>
+384	።	PUNC	0	
+385	በደቡብ	NP	0	
+385	ምእራብ	N	0	
+385	የአገሪቱ	NP	0	
+385	ክልል	N	0	
+385	የሰፈነው	VREL	1	<UNK|pre=የ|suf=ው>
+385	ሰላምና	NC	0	
+385	መረጋጋት	VN	0	
+385	ለሶማሊያም	NP	1	<UNK|noun|pre=ለ|suf=ም>
+385	ሆነ	CONJ	0	
+385	ለኢትዮጵያ	NP	0	
+385	ትልቅ	ADJ	0	
+385	እፎይታን	N	1	<UNK|suf=ን>
+385	የሚሰጥ	VREL	0	
+385	ሲሆን	VP	0	
+385	አካባቢው	N	0	
+385	ለምና	NPC	1	<UNK|pre=ለ|suf=ና>
+385	የውሀ	NP	0	
+385	ሀብት	N	0	
+385	ያለው	VREL	0	
+385	እንደመሆኑም	N	1	<UNK>
+385	ለመላው	ADJP	0	
+385	ሶማሊያ	N	0	
+385	እድገት	N	0	
+385	ትልቅ	ADJ	0	
+385	አስተዋጽኦ	N	1	<UNK|noun>
+385	ይኖረዋል	V	0	
+385	።	PUNC	0	
+386	አርቲስት	N	0	
+386	አለማየሁ	N	0	
+386	ፈንታ	N	1	<UNK|suf=ታ>
+386	መዲናና	NC	1	<UNK|noun|suf=ና>
+386	ዘለሰኛ	N	1	<UNK>
+386	ሲያስደምጡ	VP	1	<UNK|pre=ሲ>
+386	እንዲሁም	PRONP	0	
+386	ከሌሎች	NP	0	
+386	የቴአትር	NP	1	<UNK|pre=የ>
+386	ቤቱ	N	0	
+386	አንጋፋ	N	1	<UNK>
+386	አርቲስቶች	N	1	<UNK|noun|suf=ኦች>
+386	ጋር	PREP	0	
+386	ተጣምረው	VP	1	<UNK|suf=ው>
+386	ያሬዳዊ	N	1	<UNK>
+386	ዜማ	N	1	<UNK|noun>
+386	ሲያቀርቡ	VP	0	
+386	ታዳሚው	VP	1	<UNK|suf=ው>
+386	ከመቀመጫው	NP	1	<UNK|noun|pre=ከ|suf=ው>
+386	ተነስቶ	N	0	
+386	አክብሮቱን	VN	1	<UNK|suf=ን>
+386	አሳይቷል	V	1	<UNK|suf=ል>
+386	።	PUNC	0	
+387	በአውሮፓና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+387	በአሜሪካ	NP	0	
+387	ለሚሰራ	N	1	<UNK>
+387	የሀበሻ	NP	1	<UNK|pre=የ>
+387	ድርጅትና	NC	0	
+387	ኩባንያ	N	0	
+387	አስተዋጽኦ	N	1	<UNK|noun>
+387	እያደረገ	V	0	
+387	ያለ	VREL	0	
+387	አንጡራ	N	1	<UNK>
+387	ሀብትስ	N	1	<UNK>
+387	የለን	VN	1	<UNK|verb|suf=ን>
+387	ይሆን	V	0	
+387	!	PUNC	0	
+388	በቤተ	N	1	<UNK>
+388	ክርስቲያናችን	N	1	<UNK|noun|suf=ኣችን>
+388	በየአመቱ	NP	0	
+388	አዲስ	ADJ	0	
+388	አመት	N	0	
+388	በመጣ	VP	1	<UNK|verb|pre=በ>
+388	ቍጥር	N	1	<UNK>
+388	የቅዱስ	ADJ	0	
+388	ዮሀንስ	N	0	
+388	ክብረ	N	0	
+388	በአልም	N	1	<UNK|noun|suf=ም>
+388	አብሮ	V	0	
+388	ይዘከራል	V	1	<UNK|suf=ል>
+388	።	PUNC	0	
+389	በመሆኑም	CONJ	0	
+389	የልማት	NP	0	
+389	አውታሮቹ	N	1	<UNK>
+389	ክልላዊ	ADJ	0	
+389	ስርጭት	N	0	
+389	የሚደለደልበት	VREL	1	<UNK|pre=የ+ሚ|suf=በት>
+389	ግልጽና	ADJC	1	<UNK|adjective|suf=ና>
+389	ተጨባጭ	ADJ	0	
+389	መስፈርት	N	0	
+389	በማዘጋጀት	NP	0	
+389	፣	PUNC	0	
+389	የፌዴራል	NP	0	
+389	መንግስት	N	0	
+389	ተቋማት	N	0	
+389	እንዲተገብሩ	VP	1	<UNK|pre=እንዲ>
+389	ማድረግ	VN	0	
+389	እንደሚያስፈልግ	VP	0	
+389	በማሳሰብ	NP	1	<UNK|pre=በ+ማ>
+389	፣	PUNC	0	
+389	የፌዴሬሽን	NP	0	
+389	ምክር	N	0	
+389	ቤትም	NC	1	<UNK|noun|suf=ም>
+389	የራሱን	PRONP	0	
+389	የክትትል	NP	1	<UNK|pre=የ|suf=ል>
+389	ስርአት	N	1	<UNK|noun>
+389	ቀርጾ	V	0	
+389	ፍትሀዊነቱን	VN	1	<UNK|suf=ን>
+389	ማረጋገጥ	VN	0	
+389	እንደሚገባ	VP	0	
+389	ገልጿል	V	0	
+389	።	PUNC	0	
+390	የመሬት	NP	0	
+390	አሰጣጡ	N	0	
+390	ብቻ	ADV	0	
+390	ሳይሆን	VP	0	
+390	የሪል	NP	1	<UNK|pre=የ|suf=ል>
+390	ስቴት	N	1	<UNK|pre=ስ|suf=ት>
+390	ልማት	N	0	
+390	በከተማው	NP	0	
+390	እምብዛም	N	1	<UNK|suf=ም>
+390	የማይታወቅ	VREL	1	<UNK|verb|pre=የ+ማ+ይ>
+390	ስለነበረ	VP	1	<UNK|verb|pre=ስለ>
+390	፣	PUNC	0	
+390	በወቅቱ	NP	0	
+390	ብዙ	ADJ	0	
+390	ተስፋ	N	0	
+390	ተጥሎበት	VP	1	<UNK|suf=በት>
+390	ነበር	AUX	0	
+390	።	PUNC	0	
+391	ግንቦት	N	0	
+391	፳፬	N	1	<UNK>
+391	ሀያ	NUMCR	0	
+391	አራት	NUMCR	0	
+391	ቀን	N	0	
+391	፳፻፱	N	1	<UNK>
+391	አ/ም	NC	1	<UNK|suf=ም>
+391	ኢሳት	N	1	<UNK|noun>
+391	ዜና	N	0	
+391	ባለፈው	VP	0	
+391	መጋቢት	N	0	
+391	ወር	N	0	
+391	ላይ	PREP	0	
+391	በአዲስ	ADJP	0	
+391	አበባ	N	0	
+391	በተለምዶ	VP	0	
+391	ቆሸ	N	1	<UNK>
+391	እየተባለ	V	1	<UNK|suf=ለ>
+391	በሚጠራው	VP	0	
+391	የቆሻሻ	NP	1	<UNK|noun|pre=የ>
+391	መድፊያ	N	1	<UNK>
+391	ቦታ	N	0	
+391	ላይ	PREP	0	
+391	ቆሻሻ	ADJ	0	
+391	ተንዶ	N	1	<UNK>
+391	በመቶዎች	NUMP	0	
+391	የሚቆጠሩ	VREL	0	
+391	ሰዎችን	N	0	
+391	ህይወት	N	0	
+391	ካጠፋ	N	1	<UNK>
+391	በኋላ	NP	0	
+391	፣	PUNC	0	
+391	በመላው	NP	0	
+391	አለም	N	0	
+391	የሚገኙ	VREL	0	
+391	ኢትዮጵያውያን	N	0	
+391	ከፍተኛ	ADJ	0	
+391	ቁጥር	N	0	
+391	ያለው	VREL	0	
+391	የገንዘብ	NP	0	
+391	እርዳታ	N	0	
+391	ለግሰዋል	V	1	<UNK|pre=ለ|suf=ል>
+391	።	PUNC	0	
+392	ለዚህም	PRON	0	
+392	አንዴ	ADV	1	<UNK|other|suf=ኤ>
+392	ራሳቸው	PRON	0	
+392	አደባልቀው	VP	1	<UNK|suf=ው>
+392	ፕሮጀክቶችን	N	0	
+392	እንዲሰሩ	VP	0	
+392	እንዳደረጓቸውና	NC	1	<UNK|suf=ና>
+392	በአመቱ	NP	0	
+392	መጨረሻ	N	0	
+392	ላይ	PREP	0	
+392	ልጆቹ	N	1	<UNK|noun|suf=ኡ>
+392	በጣም	ADJ	0	
+392	ደስተኛ	N	1	<UNK>
+392	እንደሆኑና	VPC	1	<UNK|verb|pre=እንደ|suf=ና>
+392	የቡድን	NP	0	
+392	ስሜቱ	N	1	<UNK|noun|suf=ኡ>
+392	መጥፋቱን	N	1	<UNK|suf=ን>
+392	መረዳታቸውን	VN	0	
+392	አውስተዋል	V	0	
+392	።	PUNC	0	
+393	ስለዚህ	PRONP	0	
+393	አንድ	NUMCR	0	
+393	አሽከርካሪ	N	0	
+393	መኪና	N	0	
+393	ለመንዳት	NP	1	<UNK|pre=ለ|suf=ት>
+393	ከመነሳቱ	NP	1	<UNK|pre=ከ>
+393	በፊት	PREP	0	
+393	ለማሽከርከር	NP	1	<UNK|pre=ለ+ማ>
+393	በሚያስችለኝ	N	1	<UNK>
+393	ተገቢ	ADJ	0	
+393	ሁኔታና	NC	0	
+393	ስሜት	N	0	
+393	ላይ	PREP	0	
+393	እገኛለሁ	V	1	<UNK|verb|pre=እ|suf=ሁ>
+393	።	PUNC	0	
+394	እንዲህ	PRON	1	<UNK|adverb>
+394	፣	PUNC	0	
+394	ከሀሙስ	NP	1	<UNK|pre=ከ>
+394	ወደ	PREP	0	
+394	ቅዳሜ	N	0	
+394	፣	PUNC	0	
+394	ከዚያም	PRONP	0	
+394	ወደ	PREP	0	
+394	ሀሙስ	N	0	
+394	እየተሸጋገረ	V	1	<UNK>
+394	፣	PUNC	0	
+394	የትኬት	NP	1	<UNK|pre=የ|suf=ት>
+394	ሽያጩ	N	0	
+394	እየተስፋፋ	V	0	
+394	፣	PUNC	0	
+394	ሽልማቱም	N	1	<UNK|suf=ም>
+394	እያደገ	V	0	
+394	ቀጠለ	V	1	<UNK|verb>
+394	።	PUNC	0	
+395	አሁን	ADV	0	
+395	ላይ	PREP	0	
+395	ለውጥ	N	0	
+395	እየታየ	V	0	
+395	መሆኑን	VN	0	
+395	የሚጠቅሱት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+395	ወይዘሮ	N	0	
+395	ደጅይጥኑ	V	1	<UNK>
+395	፣	PUNC	0	
+395	በአዲስ	ADJP	0	
+395	አበባም	N	1	<UNK|noun|suf=ም>
+395	ሆነ	CONJ	0	
+395	በክልሎች	NP	0	
+395	ከሚመለከታቸው	VP	0	
+395	ባለድርሻ	N	1	<UNK>
+395	አካላት	N	0	
+395	ጋር	PREP	0	
+395	በመሆን	VP	0	
+395	በቀጣይ	NP	0	
+395	የተሻለ	VREL	0	
+395	ለመስራት	NP	0	
+395	እቅድ	N	0	
+395	መያዙንም	N	1	<UNK|noun|suf=ም>
+395	ይጠቁማሉ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+395	።	PUNC	0	
+396	በእነዚህ	PRONP	0	
+396	ምክንያቶች	N	0	
+396	ከዚህ	PRONP	0	
+396	ቀደም	N	0	
+396	የነበረውን	VREL	0	
+396	ውጤት	N	0	
+396	ማግኘት	VN	0	
+396	አልተቻለም	V	0	
+396	።	PUNC	0	
+397	ደግሞ	CONJ	0	
+397	ብቸኝነት	N	1	<UNK|pre=ብ|suf=ት>
+397	አሰቃየኝ	N	1	<UNK|suf=ኝ>
+397	ይለኛል	V	1	<UNK|suf=ል>
+397	።	PUNC	0	
+398	ፓስተሩ	N	1	<UNK>
+398	የናይጄሪያ	NP	1	<UNK|pre=የ>
+398	ዳያስፖራ	N	1	<UNK>
+398	ነው	AUX	0	
+398	።	PUNC	0	
+399	የስግብግብነትን	N	1	<UNK>
+399	አመለካከትን	N	1	<UNK|noun|suf=ን>
+399	አርቀን	N	1	<UNK|suf=ን>
+399	የጋራ	ADJ	0	
+399	እድገትን	N	1	<UNK|noun|suf=ን>
+399	እናስብ	V	1	<UNK>
+399	።	PUNC	0	
+400	በህወሀት	NP	1	<UNK|noun|pre=በ>
+400	ውስጥ	PREP	0	
+400	በከፍተኛ	ADJP	0	
+400	ደረጃ	N	0	
+400	ባለስልጣን	N	0	
+400	የሆኑ	VREL	0	
+400	ሰዎች	N	0	
+400	በገዛ	VP	1	<UNK|verb|pre=በ>
+400	ፈቃዳቸው	N	0	
+400	ድርጅቱን	N	0	
+400	ሲለቁ	VP	1	<UNK|pre=ሲ>
+400	የታዩት	VREL	0	
+400	ከ	PREP	0	
+400	አቶ	ADJ	0	
+400	መለስ	N	0	
+400	ሞት	N	0	
+400	በኋላ	PREP	0	
+400	መሆኑ	VN	0	
+400	ብዙዎችን	ADJ	1	<UNK|adjective|suf=ን>
+400	እያነጋገረ	N	1	<UNK>
+400	ነው	AUX	0	
+400	።	PUNC	0	
+401	እንደ	PREP	0	
+401	ቋጥኝ	N	1	<UNK|suf=ኝ>
+401	የሚከብድ	VREL	1	<UNK|pre=የ+ሚ>
+401	፣	PUNC	0	
+401	ቀዝቃዛ	N	1	<UNK>
+401	፣	PUNC	0	
+401	ቋጥኝ	ADJ	1	<UNK|suf=ኝ>
+401	ጫንቃ	N	1	<UNK>
+401	ላይ	PREP	0	
+401	የሚጭን	VREL	1	<UNK|pre=የ+ሚ|suf=ን>
+401	ግጥም	N	1	<UNK|noun>
+401	ነው	AUX	0	
+401	።	PUNC	0	
+402	በከተማዋ	NP	0	
+402	እጅግ	ADV	0	
+402	ጎልቶ	V	0	
+402	የሚታይ	VREL	1	<UNK|verb|pre=የ+ሚ>
+402	አዲስ	ADJ	0	
+402	ቤተ	N	1	<UNK|noun|suf=ኧ>
+402	መንግስት	N	0	
+402	አለ	V	0	
+402	።	PUNC	0	
+403	ነገር	N	0	
+403	ግን	CONJ	0	
+403	፤	PUNC	0	
+403	ሀሳባቸው	N	1	<UNK|noun|suf=ኣቸው>
+403	የተሳሳተ	V	0	
+403	ነው	AUX	0	
+403	፤	PUNC	0	
+403	ወደፊት	NP	0	
+403	ጉዳት	N	0	
+403	ያደርሳል	VREL	0	
+403	የምንል	N	1	<UNK>
+403	ከሆነ	VP	0	
+403	፣	PUNC	0	
+403	ከእነሱ	PRONP	1	<UNK|other|pre=ከ>
+403	ተሽለን	N	1	<UNK|suf=ን>
+403	ትክክለኛና	ADJC	1	<UNK|adjective|suf=ና>
+403	ጠቃሚ	ADJ	0	
+403	ሀሳብ	N	0	
+403	እስከያዝን	N	1	<UNK>
+403	ድረስ	PREP	0	
+403	መፍትሄው	N	1	<UNK|noun|suf=ው>
+403	ቀላል	ADJ	0	
+403	ነው	AUX	0	
+403	።	PUNC	0	
+404	ራስህን	N	1	<UNK|noun|suf=ን>
+404	እያስከበርክ	N	1	<UNK|suf=ክ>
+404	መሞት	VP	1	<UNK|suf=ት>
+404	ነው	AUX	0	
+404	።	PUNC	0	
+405	መንግስትም	N	0	
+405	የጀመራቸውን	NP	1	<UNK|pre=የ|suf=ን>
+405	መለስተኛና	NC	1	<UNK|suf=ና>
+405	ትልልቅ	N	1	<UNK>
+405	የመስኖ	NP	0	
+405	ፕሮጀክቶች	N	0	
+405	ከማስፋፋትና	NPC	1	<UNK|pre=ከ+ማ|suf=ና>
+405	ከማጠናከር	NP	1	<UNK|pre=ከ+ማ>
+405	ባሻገር	PREP	0	
+405	አዳዲሶችንም	ADJ	1	<UNK|adjective|suf=ም>
+405	በመገንባት	NP	0	
+405	፣	PUNC	0	
+405	የአርሶ	NP	0	
+405	አደሩን	N	0	
+405	ግንዛቤ	N	0	
+405	በማሳደግና	VPC	0	
+405	ግብአትና	NC	1	<UNK|noun|suf=ና>
+405	ቴክኖሎጂዎችን	N	0	
+405	በብዛትና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+405	በጥራት	NP	0	
+405	በማቅረብ	NP	0	
+405	የህብረተሰቡን	NP	1	<UNK|noun|pre=የ|suf=ን>
+405	ተጠቃሚነት	N	0	
+405	ሊያዳብር	VP	1	<UNK|pre=ሊ>
+405	ይገባል	V	0	
+405	።	PUNC	0	
+406	የጤና	NP	0	
+406	ጥበቃ	N	0	
+406	ሚኒስቴር	N	0	
+406	ለመገናኛ	NP	0	
+406	ብዙ	ADJ	0	
+406	ንና	N	1	<UNK>
+406	የኮሙዩኒኬሽን	NP	1	<UNK|pre=የ|suf=ን>
+406	ባለሙያዎች	N	0	
+406	በመደበኛ	ADJP	0	
+406	ክትባት	N	0	
+406	ፕሮግራም	N	0	
+406	ዙርያ	N	1	<UNK>
+406	በቢሾፍቱ	NP	1	<UNK|pre=በ+ቢ>
+406	ስልጠና	N	0	
+406	እየሰጠ	V	0	
+406	ይገኛል	V	0	
+406	።	PUNC	0	
+407	መንግስት	N	0	
+407	ለሚያወጣቸው	VP	1	<UNK|pre=ለ+ሚ|suf=ቸው>
+407	ከፍተኛ	ADJ	0	
+407	የስራ	NP	0	
+407	መስኮች	N	0	
+407	አጋዥ	N	0	
+407	የሚሆኑ	VREL	0	
+407	ተማሪዎች	N	0	
+407	የሚፈለገውን	VREL	0	
+407	እውቀትና	NC	0	
+407	ችሎታ	N	1	<UNK|noun>
+407	ይዘው	VREL	0	
+407	መውጣታቸውን	N	1	<UNK|noun|suf=ን>
+407	የሚያረጋግጥ	VREL	1	<UNK|pre=የ+ሚ>
+407	የጥራት	NP	0	
+407	ኦዲት	N	0	
+407	በዚህ	PRONP	0	
+407	አመት	N	0	
+407	ይጀምራል	V	0	
+407	።	PUNC	0	
+408	ይህ	PRON	0	
+408	በተለይ	ADV	0	
+408	በ1997	NUMP	0	
+408	ምርጫ	N	0	
+408	ወቅት	N	0	
+408	እንዲሁም	PRONP	0	
+408	በምርጫው	NP	0	
+408	ውጤት	N	0	
+408	ማግስት	N	0	
+408	የተፈጸመ	VREL	1	<UNK|verb|pre=የ>
+408	በደል	N	0	
+408	ነው	AUX	0	
+408	።	PUNC	0	
+409	በቃ	N	1	<UNK|verb>
+409	ለምደነው	VP	1	<UNK|pre=ለ+ም|suf=ው>
+409	ጭራሽ	N	1	<UNK|suf=ሽ>
+409	ስንኮተኩተው	VP	1	<UNK|pre=ስ|suf=ው>
+409	እንውላለን	V	1	<UNK|verb|pre=እን|suf=ን>
+409	።	PUNC	0	
+410	ተከሳሹ	N	1	<UNK|noun|suf=ኡ>
+410	ጉዳዩ	N	0	
+410	በፍ/ቤት	NP	1	<UNK|pre=በ|suf=ት>
+410	ተይዞ	VP	0	
+410	ሳለም	N	1	<UNK|suf=ም>
+410	ሁለተኛ	NUMOR	0	
+410	ህትመት	N	0	
+410	ማሳተማቸውንም	NC	1	<UNK|pre=ማ|suf=ም>
+410	ምስክሩ	N	1	<UNK|pre=ም>
+410	ተናግረዋል	V	0	
+410	።	PUNC	0	
+411	ከአስር	NUMP	0	
+411	አመት	N	0	
+411	በፊት	PREP	0	
+411	ከነበረው	VP	0	
+411	አ	N	0	
+411	ዝ	N	1	<UNK>
+411	መቶ	NUMCR	0	
+411	በመቶ	NUMP	0	
+411	ጨምሯል	V	1	<UNK|verb|suf=ኣል>
+411	።	PUNC	0	
+412	ከሀገር	NP	0	
+412	ቤትና	NC	0	
+412	ከተቀረው	NP	1	<UNK|pre=ከ|suf=ው>
+412	አለም	N	0	
+412	የተውጣጡ	VREL	0	
+412	የተለያዩ	VREL	0	
+412	ዘገባዎችን	N	1	<UNK|noun|suf=ን>
+412	ወደናንተ	PRONP	1	<UNK|other|pre=ወደ>
+412	ማድረስ	N	1	<UNK|pre=ማ>
+412	ጀምረናል	V	1	<UNK|verb|suf=ኣል>
+412	።	PUNC	0	
+413	ዞር	N	1	<UNK>
+413	ብሎ	VP	0	
+413	ወደ	PREP	0	
+413	ኋላው	N	1	<UNK|adverb|suf=ው>
+413	ሲመለከት	VP	1	<UNK|verb|pre=ሲ>
+413	ምንም	PRON	0	
+413	አልነበረም	V	0	
+413	።	PUNC	0	
+414	አንዲት	NUMCR	0	
+414	የጋራ	ADJ	0	
+414	ሀገር	N	0	
+414	አለችንና	NC	1	<UNK|verb|suf=ና>
+414	።	PUNC	0	
+415	ለይቶልናል	NP	1	<UNK|pre=ለ|suf=ል>
+415	ማለት	VN	0	
+415	ነው	AUX	0	
+415	!	PUNC	0	
+416	እርሷም	PRON	1	<UNK|other|suf=ም>
+416	፤	PUNC	0	
+416	ምንም	PRON	0	
+416	ችግር	N	0	
+416	የለም	V	0	
+416	።	PUNC	0	
+417	ፈጽሞ	N	1	<UNK|verb|suf=ኦ>
+417	አልሜውም	N	1	<UNK|suf=ም>
+417	አስቤውም	VC	1	<UNK|verb|suf=ም>
+417	አላውቅም	V	1	<UNK|suf=ም>
+417	።	PUNC	0	
+418	ሆኖም	VC	0	
+418	የወልቃይት	NP	1	<UNK|pre=የ|suf=ት>
+418	ጥያቄ	N	0	
+418	በዚህ	PRONP	0	
+418	መልስ	N	0	
+418	የሚያገኝ	VREL	1	<UNK|verb|pre=የ+ሚ+ይ>
+418	አይደለም	AUX	0	
+418	።	PUNC	0	
+419	እና	CONJ	0	
+419	ዝም	PRON	1	<UNK|other>
+419	ብሎ	V	0	
+419	የቆመበትና	VPC	1	<UNK|verb|pre=የ|suf=ና>
+419	የተቀመጠበት	VREL	1	<UNK|pre=የ|suf=በት>
+419	ተደርጎ	V	0	
+419	ሊወሰድ	VP	1	<UNK|pre=ሊ>
+419	የሚችል	VREL	0	
+419	አይመስለኝም	V	1	<UNK|suf=ም>
+419	።	PUNC	0	
+420	እንዲሁም	PRONP	0	
+420	በኦሮሚያ	NP	0	
+420	ክልል	N	0	
+420	በ	PREP	0	
+420	23	NUMCR	0	
+420	23	NUMCR	0	
+420	ወረዳዎች	N	0	
+420	የጃትሮፋ	NP	1	<UNK|pre=የ>
+420	ተክል	N	0	
+420	እንዳለ	VP	0	
+420	የገለጹት	VREL	0	
+420	አቶ	ADJ	0	
+420	ብዙነህ	ADJ	1	<UNK|pre=ብ|suf=ህ>
+420	፤	PUNC	0	
+420	ሚኒስቴር	N	0	
+420	መስሪያ	N	0	
+420	ቤቱም	NC	1	<UNK|noun|suf=ም>
+420	ምርቱን	N	0	
+420	ጥቅም	N	0	
+420	ላይ	PREP	0	
+420	ለማዋል	NP	0	
+420	የተለያዩ	VREL	0	
+420	ጥረቶችን	N	1	<UNK|noun|suf=ን>
+420	እያደረገ	V	0	
+420	መሆኑን	VN	0	
+420	ገልጸዋል	V	0	
+420	።	PUNC	0	
+421	በመሆኑም	NP	0	
+421	ስለ	PREP	0	
+421	ዋልድባ	N	1	<UNK>
+421	ገዳም	N	0	
+421	በመጋቢት	NP	1	<UNK|pre=በ|suf=ት>
+421	፲፭	N	1	<UNK>
+421	ላይ	PREP	0	
+421	የተላለፈው	VREL	1	<UNK|pre=የ|suf=ው>
+421	የአንድነት	NP	0	
+421	ጩኸት	N	1	<UNK|suf=ት>
+421	፤	PUNC	0	
+421	እንዲሁም	PRONP	0	
+421	ከጥቂት	ADJP	1	<UNK|adjective|pre=ከ>
+421	ሳምንታት	N	0	
+421	በፊት	PREP	0	
+421	የተደረገው	VREL	0	
+421	የአንድነት	NP	0	
+421	ጥሪ	N	0	
+421	፤	PUNC	0	
+421	የዛሬ	NP	1	<UNK|adverb|pre=የ>
+421	ሁለት	NUMCR	0	
+421	ሳምንት	N	0	
+421	የተደረገው	VREL	0	
+421	ታላቅ	ADJ	0	
+421	ሰልፍ	N	0	
+421	በዚሁ	PRONP	0	
+421	ቤተ	N	1	<UNK|noun|suf=ኧ>
+421	ክርስቲያን	N	1	<UNK|noun>
+421	አባቶች	N	0	
+421	ካህናት	N	0	
+421	፣	PUNC	0	
+421	አስተዳደር	N	0	
+421	ቦርድ	N	0	
+421	እና	CONJ	0	
+421	ምእመናን	N	0	
+421	የተደገፈ	VREL	0	
+421	መሆኑ	VN	0	
+421	ሳይነገር	VP	1	<UNK|verb|pre=ሳይ>
+421	የታወቀ	VREL	1	<UNK|verb|pre=የ>
+421	ሳይታለም	N	1	<UNK>
+421	የተፈታ	NP	1	<UNK|pre=የ|suf=ታ>
+421	ነው	AUX	0	
+421	።	PUNC	0	
+422	በመሆኑም	CONJ	0	
+422	እኔም	PRON	1	<UNK|other|suf=ም>
+422	እንደ	PREP	0	
+422	ዜጋ	N	0	
+422	በእነዚህ	PRONP	0	
+422	ተግባሮቻቸው	N	1	<UNK|noun|suf=ኣቸው>
+422	ህዝባችንንና	NC	1	<UNK|noun|suf=ና>
+422	ሀገሬን	N	1	<UNK|noun|suf=ን>
+422	ላኮሩ	N	1	<UNK>
+422	መሪያችን	N	1	<UNK>
+422	ረጅም	ADJ	0	
+422	እድሜን	N	1	<UNK|noun|suf=ን>
+422	እየተመኘሁ	V	1	<UNK|suf=ሁ>
+422	፤	PUNC	0	
+422	ሁሉም	PRON	0	
+422	ዜጋ	N	0	
+422	ከእርሳቸው	NP	1	<UNK|pre=ከ|suf=ቸው>
+422	ጎን	PREP	0	
+422	በመቆምና	NPC	1	<UNK|pre=በ|suf=ና>
+422	በተለሙት	NP	1	<UNK|pre=በ|suf=ት>
+422	ጎዳና	N	0	
+422	አብሮ	V	0	
+422	በመጓዝ	NP	1	<UNK|noun|pre=በ>
+422	፤	PUNC	0	
+422	የፍቅርን	NP	1	<UNK|noun|pre=የ|suf=ን>
+422	፣	PUNC	0	
+422	የእርቅን	NP	1	<UNK|noun|pre=የ|suf=ን>
+422	፣	PUNC	0	
+422	የሰላምንና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+422	የአንድነት	NP	0	
+422	ኢትዮጵያዊ	N	1	<UNK|noun>
+422	ብሎም	CONJ	0	
+422	አፍሪካዊ	N	1	<UNK>
+422	ጽዋን	VN	1	<UNK|suf=ን>
+422	ከፍ	V	0	
+422	አድርጎ	V	0	
+422	ሊጎነጭ	VP	1	<UNK|pre=ሊ>
+422	ይገባል	V	0	
+422	እላለሁ	V	1	<UNK|verb|pre=እ|suf=ሁ>
+422	።	PUNC	0	
+423	ማን	PRON	1	<UNK|other>
+423	የማንን	NUMP	1	<UNK|other|pre=የ|suf=ን>
+423	አጀንዳ	N	0	
+423	እንደሚያስተጋባ	VP	1	<UNK|pre=እንደ+ሚ>
+423	ይታወቃል	V	0	
+423	።	PUNC	0	
+424	በኦጋዴን	NP	1	<UNK|pre=በ|suf=ን>
+424	እና	CONJ	0	
+424	ሲዳም	VP	1	<UNK|pre=ሲ|suf=ም>
+424	ለትንሽ	ADJP	1	<UNK|adjective|pre=ለ>
+424	ኮሽታ	N	1	<UNK|suf=ታ>
+424	እናት	N	0	
+424	፣	PUNC	0	
+424	አባት	N	0	
+424	፣	PUNC	0	
+424	ሴቶች	N	0	
+424	፣	PUNC	0	
+424	ህጻናት	N	0	
+424	ተገደሉ	V	1	<UNK>
+424	።	PUNC	0	
+425	ህዝቡን	N	0	
+425	ከታች	PREP	1	<UNK|preposition|pre=ከ>
+425	እስከ	PREP	0	
+425	ላይ	PREP	0	
+425	እያማረሩ	VP	1	<UNK>
+425	ነው	AUX	0	
+425	።	PUNC	0	
+426	ባለቤቴ	N	1	<UNK|noun|suf=ኤ>
+426	ራሱን	PRON	0	
+426	የሚቆጣጠር	VREL	0	
+426	በመሆኑ	NP	0	
+426	አደንቀዋለሁ	V	1	<UNK|suf=ሁ>
+426	።	PUNC	0	
+427	እነዚህና	PRONC	1	<UNK|other|suf=ና>
+427	ሌሎችም	PRON	0	
+427	ምክንያቶች	N	0	
+427	ተዳምረው	VP	1	<UNK|suf=ው>
+427	ሰማያዊ	N	1	<UNK|adjective>
+427	የጠራው	VREL	1	<UNK|verb|pre=የ|suf=ው>
+427	ሰልፍ	N	0	
+427	ሰላማዊ	ADJ	0	
+427	ሰልፍ	N	0	
+427	እንደ	PREP	0	
+427	መብት	N	0	
+427	እንደገና	ADV	0	
+427	ለህዝብ	NP	0	
+427	የተመለሰበት	VREL	1	<UNK|pre=የ|suf=በት>
+427	ወቅት	N	0	
+427	ነው	AUX	0	
+427	ለማለት	NP	0	
+427	ይቻላል	V	0	
+427	።	PUNC	0	
+428	ይህንን	PRON	0	
+428	የታላቁን	ADJP	1	<UNK|adjective|pre=የ|suf=ን>
+428	መሪ	N	0	
+428	ንግግር	N	0	
+428	ዛሬ	ADV	0	
+428	ላይ	PREP	0	
+428	ሆነን	VN	1	<UNK|verb|suf=ን>
+428	ስንመለከተው	N	1	<UNK>
+428	አገራችን	N	1	<UNK|noun|suf=ኣችን>
+428	በዚህ	PRONP	0	
+428	ግድብ	N	0	
+428	ዙሪያ	PREP	0	
+428	ምን	PRON	0	
+428	ያህል	UNC	0	
+428	አርቃ	N	1	<UNK>
+428	ማሰቧን	N	1	<UNK|noun|suf=ን>
+428	እና	CONJ	0	
+428	ለጎረቤቶቿ	NP	1	<UNK|noun|pre=ለ|suf=ዋ>
+428	የምትጨነቅ	NP	1	<UNK|pre=የ+ም>
+428	መሆኗን	VN	0	
+428	መረዳት	VN	0	
+428	ይቻላል	V	0	
+428	።	PUNC	0	
+429	ቃል	N	0	
+429	በቃል	NP	1	<UNK|noun|pre=በ>
+429	ንቁ	ADJ	0	
+429	የሆነው	VREL	0	
+429	/	PUNC	0	
+429	ዛፍ	N	0	
+429	/	PUNC	0	
+429	።	PUNC	0	
+430	ለዛሬ	ADJP	1	<UNK|adverb|pre=ለ>
+430	ግን	CONJ	0	
+430	የቆምሻ	NP	1	<UNK|pre=የ>
+430	ያህል	N	0	
+430	ስለ	PREP	0	
+430	ሶስት	NUMCR	0	
+430	ጀነራሎች	N	1	<UNK|suf=ች>
+430	እጣ	N	1	<UNK|noun>
+430	ፈንታ	N	1	<UNK|suf=ታ>
+430	እንመለከታለን	V	1	<UNK|verb|pre=እን|suf=ን>
+430	።	PUNC	0	
+431	ይህን	PRON	0	
+431	አስፈላጊ	ADJ	0	
+431	ባህርይ	N	1	<UNK|noun>
+431	ማዳበር	VN	0	
+431	የምንችለውስ	VREL	1	<UNK|pre=የ+ም>
+431	እንዴት	PRON	0	
+431	ነው	AUX	0	
+431	።	PUNC	0	
+432	ባይሆን	N	1	<UNK|suf=ን>
+432	እንዳትሰለቹብኝ	N	1	<UNK|suf=ብኝ>
+432	ሀሳቤን	N	1	<UNK|noun|suf=ን>
+432	ቀለል	N	1	<UNK|suf=ል>
+432	አድርጌ	N	1	<UNK>
+432	በወዘና	NPC	1	<UNK|pre=በ|suf=ና>
+432	ለማቅረብ	NP	0	
+432	ልሞክር	V	1	<UNK>
+432	።	PUNC	0	
+433	ሌሎች	PRON	0	
+433	ጉዳቶችም	N	1	<UNK|noun|suf=ም>
+433	ደርሷል	V	0	
+433	።	PUNC	0	
+434	ከዚያም	PRONP	0	
+434	አንድ	NUMCR	0	
+434	ጊዜ	N	0	
+434	ተደፍተህ	N	1	<UNK|suf=ህ>
+434	ብታመልከኝ	N	1	<UNK|pre=ብ|suf=ኝ>
+434	እነዚህን	PRON	0	
+434	ሁሉ	PRON	0	
+434	እሰጥሀለሁ	V	1	<UNK|suf=ሁ>
+434	አለው	AUX	0	
+434	።	PUNC	0	
+435	የተቀላጠፈ	ADJP	0	
+435	፣	PUNC	0	
+435	ተደራሽና	NC	1	<UNK|suf=ና>
+435	ውጤታማ	ADJ	0	
+435	ፍትህ	N	0	
+435	በመስጠት	NP	0	
+435	ህብረተሰቡን	N	0	
+435	ለማርካት	NP	1	<UNK|pre=ለ+ማ|suf=ት>
+435	እንዲቻል	VP	0	
+435	እቅድ	N	0	
+435	በማውጣት	NP	0	
+435	እየተ	N	1	<UNK>
+435	ተገበረ	N	1	<UNK>
+435	ቢሆንም	VP	0	
+435	የተፈለገው	VREL	0	
+435	ግብ	N	0	
+435	ላይ	PREP	0	
+435	መድረስ	N	1	<UNK>
+435	እንዳልተቻለ	VP	0	
+435	ከህዝቡ	NP	0	
+435	ምላሽ	N	0	
+435	ግንዛቤ	N	0	
+435	የሚያዝ	VREL	1	<UNK|verb|pre=የ+ሚ>
+435	ነው	AUX	0	
+435	።	PUNC	0	
+436	ቀለማቸው	N	1	<UNK|noun|suf=ኣቸው>
+436	ጥቁር	N	1	<UNK|adjective>
+436	፣	PUNC	0	
+436	ደማቅና	NC	1	<UNK|suf=ና>
+436	ፈዛዛ	N	1	<UNK>
+436	ቡና	N	0	
+436	አይነት	N	0	
+436	ነው	AUX	0	
+436	።	PUNC	0	
+437	ከፖሊስ	NP	1	<UNK|noun|pre=ከ>
+437	የተውጣጣው	VREL	0	
+437	የወንጀል	NP	1	<UNK|noun|pre=የ>
+437	ምርመራ	N	0	
+437	ቡድን	N	0	
+437	አደጋው	N	0	
+437	የተፈጸመበት	VREL	1	<UNK|verb|pre=የ|suf=በት>
+437	ቦታ	N	0	
+437	ሲደርስ	VP	0	
+437	ወጣቷን	N	1	<UNK|noun|suf=ን>
+437	ሞታ	V	1	<UNK|verb|suf=ኣ>
+437	እንደተገኘች	VP	1	<UNK|verb|pre=እንደ|suf=ች>
+437	ዳይሬክተሩ	N	0	
+437	ተናግረዋል	V	0	
+437	።	PUNC	0	
+438	የጸረ	ADJP	0	
+438	ወያኔው	N	1	<UNK|noun|suf=ው>
+438	ትግል	N	0	
+438	ተፋፍሞ	N	1	<UNK>
+438	ይቀጥላል	V	0	
+438	!	PUNC	0	
+439	ወኩሉ	N	1	<UNK>
+439	ዘተጽህፈ	N	1	<UNK>
+439	ለተግሳጸ	NP	1	<UNK|pre=ለ>
+439	ዚአነ	N	1	<UNK>
+439	ተጽህፈ	N	1	<UNK>
+439	ከመ	N	1	<UNK>
+439	በትእግስትነ	NP	1	<UNK|pre=በ>
+439	ወበተወክሎ	N	1	<UNK>
+439	መጻህፍት	N	0	
+439	ንርከብ	N	1	<UNK>
+439	ተስፋነ	N	1	<UNK>
+439	ሮሜ	N	1	<UNK>
+439	15	NUMCR	0	
+439	፡	PUNC	0	
+439	3	NUMCR	0	
+439	።	PUNC	0	
+440	ትመጪ	N	1	<UNK>
+440	እንደሁ	ADJ	1	<UNK|suf=ሁ>
+440	ትመጪ	N	1	<UNK>
+440	እንደሁ	V	1	<UNK|suf=ሁ>
+440	የጨዋታው	NP	1	<UNK|noun|pre=የ|suf=ው>
+440	የመሀል	NP	1	<UNK|noun|pre=የ>
+440	ዳኛም	NC	1	<UNK|noun|suf=ም>
+440	በጨዋታው	NP	1	<UNK|noun|pre=በ|suf=ው>
+440	መሀል	N	1	<UNK|noun>
+440	የሚፈጠሩ	VREL	0	
+440	ክስተቶችን	N	0	
+440	ተመርኩዘው	VP	1	<UNK|suf=ው>
+440	ውሳኔ	N	0	
+440	ከማስተላለፋቸው	NP	1	<UNK|pre=ከ+ማ|suf=ቸው>
+440	አስቀድሞ	V	0	
+440	ጨዋታውን	N	1	<UNK|noun|suf=ን>
+440	በማስቆም	NPC	1	<UNK|pre=በ+ማ|suf=ም>
+440	በቪዲዮ	NP	1	<UNK|noun|pre=በ>
+440	የተቀረጹ	NP	1	<UNK|pre=የ>
+440	ምስሎችን	N	1	<UNK|pre=ም|suf=ችን>
+440	ይመለከታሉ	V	1	<UNK|verb|pre=ይ|suf=ኡ>
+440	።	PUNC	0	
+441	መስከረም	N	0	
+441	፳፩	V	1	<UNK>
+441	/	PUNC	0	
+441	ሀያ	NUMCR	0	
+441	አንድ	NUMCR	0	
+441	/	PUNC	0	
+441	ቀን	N	0	
+441	፳፻፭	N	1	<UNK>
+441	አ/ም	NC	1	<UNK|suf=ም>
+441	ኢሳት	N	1	<UNK|noun>
+441	ዜና:	N	1	<UNK>
+441	የደህንነት	NP	0	
+441	ሰዎችም	NC	0	
+441	በድጋሚ	NP	0	
+441	የጋዜጠኛ	NP	1	<UNK|noun|pre=የ>
+441	ተመስገን	N	0	
+441	ደሳለኝን	N	0	
+441	ውሎና	NC	1	<UNK|noun|suf=ና>
+441	አዳር	N	1	<UNK>
+441	መከታተል	VN	0	
+441	መጀመራቸውን	VN	0	
+441	ለጋዜጠኛው	NP	1	<UNK|noun|pre=ለ|suf=ው>
+441	ቅርበት	N	0	
+441	ያላቸው	VREL	0	
+441	የአይን	NP	1	<UNK|noun|pre=የ>
+441	እማኞች	N	1	<UNK|suf=ች>
+441	ገልጸውልናል	V	1	<UNK|suf=ል>
+441	።	PUNC	0	
+442	ሱዛን	N	1	<UNK|suf=ን>
+442	ራይስና	NC	1	<UNK|suf=ና>
+442	የኢትዮጵያ	NP	0	
+442	ጣእረሞቶች	N	1	<UNK|suf=ች>
+442	በሴፕቴምበር2	NUMCR	1	<UNK|num>
+442	እና	CONJ	0	
+442	በኦክቶበር	NP	1	<UNK|pre=በ>
+442	ባዶ	N	1	<UNK>
+442	እጃቸውን	N	0	
+442	በወጡ	VP	1	<UNK|verb|pre=በ|suf=ኡ>
+442	ንጹሀን	N	1	<UNK|suf=ን>
+442	ኢትዮጵያዊያኖች	N	1	<UNK|suf=ች>
+442	ላይ	PREP	0	
+442	የደረሰው	VREL	0	
+442	የሞት	NP	0	
+442	አደጋ	N	0	
+442	ጭፍጨፋ	N	0	
+442	፤	PUNC	0	
+442	በአነጣጥሮ	NP	1	<UNK|pre=በ>
+442	ተኳሾች	N	1	<UNK|suf=ች>
+442	በጎዳና	NP	0	
+442	ላይ	PREP	0	
+442	የተቀጠፉት	VREL	1	<UNK|pre=የ|suf=ት>
+442	ኢትዮጵያዊያን	N	1	<UNK|suf=ን>
+442	ዜጎች	N	0	
+442	፤	PUNC	0	
+442	ለራይስ	NP	1	<UNK|pre=ለ>
+442	ምንም	PRON	0	
+442	ማለት	VN	0	
+442	አይደሉም	V	0	
+442	ትውስታም	VN	1	<UNK|suf=ም>
+442	አላሳደሩባትም	V	1	<UNK|suf=ም>
+442	።	PUNC	0	
+443	ዘ	N	1	<UNK>
+443	ህወሀት	N	0	
+443	ሚሊዮን	NUMCR	0	
+443	ዶላር	N	0	
+443	የአለም	NP	0	
+443	አቀፍ	N	0	
+443	ሰብአዊ	N	1	<UNK|adjective>
+443	እርዳታን	N	0	
+443	ተቀበለ	V	1	<UNK|verb>
+443	።	PUNC	0	
+444	ሙሳ	N	1	<UNK>
+444	ፋኪ	N	1	<UNK>
+444	ማህመት	VN	1	<UNK|pre=ማ|suf=ት>
+444	ይህንን	PRON	0	
+444	የገለጹት	VREL	0	
+444	ከኢፌዴሪ	NP	1	<UNK|pre=ከ>
+444	የውጭ	NP	0	
+444	ጉዳይ	N	0	
+444	ሚኒስትር	N	0	
+444	ገዱ	N	1	<UNK|noun|suf=ኡ>
+444	አንዳርጋቸው	VP	1	<UNK|suf=ቸው>
+444	ጋር	PREP	0	
+444	ትናንት	ADV	0	
+444	በጽህፈት	NP	0	
+444	ቤታቸው	N	0	
+444	ውስጥ	PREP	0	
+444	በነበራቸው	NP	1	<UNK|verb|pre=በ|suf=ኣቸው>
+444	ውይይት	N	0	
+444	ወቅት	N	0	
+444	ነው	AUX	0	
+444	።	PUNC	0	
+445	ይህንን	PRON	0	
+445	በተመለከተ	VP	0	
+445	አቶ	ADJ	0	
+445	አቤ	N	1	<UNK|noun|suf=ኤ>
+445	እንደገለጹት	VP	0	
+445	፣	PUNC	0	
+445	ባንኩ	N	0	
+445	አምና	ADV	0	
+445	ያገኘው	VREL	0	
+445	ትርፍ	N	0	
+445	378	NUMCR	1	<UNK|num>
+445	ሚሊዮን	NUMCR	0	
+445	ብር	N	0	
+445	ቢሆንም	VP	0	
+445	፣	PUNC	0	
+445	በ2010	NUMCR	1	<UNK|num>
+445	አ	N	0	
+445	ም	N	1	<UNK>
+445	ሰባት	NUMCR	0	
+445	ወራት	N	0	
+445	ውስጥ	PREP	0	
+445	ብቻ	ADV	0	
+445	የተገኘው	VREL	0	
+445	ትርፍ	N	0	
+445	ብልጫ	N	0	
+445	የያዘ	VP	0	
+445	ሆኖ	V	0	
+445	ተገኝቷል	V	0	
+445	።	PUNC	0	
+446	ዛሬም	NP	0	
+446	ይሄ	PRON	1	<UNK|other>
+446	እውነታ	N	1	<UNK|suf=ታ>
+446	አይሻርም	V	1	<UNK|suf=ም>
+446	።	PUNC	0	
+447	ይህ	PRON	0	
+447	አዋጅ	N	0	
+447	ከሀምሌ	NP	0	
+447	፩	N	1	<UNK>
+447	ቀን	N	0	
+447	፲፱፻፺፱	N	1	<UNK>
+447	ጀምሮ	V	0	
+447	ስራ	N	0	
+447	ላይ	PREP	0	
+447	ይውላል	V	0	
+447	።	PUNC	0	
+448	የገዳ	NP	1	<UNK|noun|pre=የ>
+448	አስተዳደር	N	0	
+448	አምስት	NUMCR	0	
+448	ደረጃዎች	N	1	<UNK|noun|suf=ዎች>
+448	ያሉትና	VPC	1	<UNK|verb|pre=የ|suf=ና>
+448	በአንድ	NUMP	0	
+448	አባገዳ	N	1	<UNK>
+448	የሚመራ	VREL	0	
+448	ሲሆን	AUX	0	
+448	፣	PUNC	0	
+448	በየስምንት	N	1	<UNK>
+448	አመቱም	NC	1	<UNK|noun|suf=ም>
+448	በዴሞክራሲያዊ	ADJP	0	
+448	ባህላዊ	ADJ	0	
+448	አሰራር	N	0	
+448	አዲስ	ADJ	0	
+448	መሪ	N	0	
+448	አባገዳ	N	1	<UNK>
+448	ይሰየማል	V	1	<UNK|suf=ል>
+448	።	PUNC	0	
+449	መድረኩ	N	1	<UNK|noun|suf=ኡ>
+449	የመሞጋገሻም	NP	1	<UNK|pre=የ|suf=ም>
+449	የመወቃቀሻም	NP	1	<UNK|pre=የ|suf=ም>
+449	አይደለም	V	0	
+449	የሚሉት	VREL	0	
+449	አማካሪ	N	0	
+449	ሚኒስትሯ	N	1	<UNK|noun|suf=ዋ>
+449	፤	PUNC	0	
+449	ለውይይት	NP	0	
+449	የቀረቡት	VREL	0	
+449	ሀሳቦች	N	0	
+449	ያለፈውን	VREL	1	<UNK|verb|pre=የ|suf=ን>
+449	ስርአት	N	1	<UNK|noun>
+449	ለመውቀስ	NP	1	<UNK|pre=ለ>
+449	ሳይሆን	VP	0	
+449	ከምን	PRON	0	
+449	ተነስቶ	N	0	
+449	የት	ADV	0	
+449	ተደረሰ	V	1	<UNK>
+449	።	PUNC	0	
+450	ዲሞክራሲያዊ	N	1	<UNK>
+450	ሁኔታው	N	0	
+450	ሲሰፋ	VP	1	<UNK|pre=ሲ>
+450	በሽታዎቹ	N	1	<UNK|noun|suf=ኡ>
+450	መጠጊያ	N	1	<UNK>
+450	እና	CONJ	0	
+450	መሸሸጊያ	N	1	<UNK>
+450	ፍለጋ	N	0	
+450	ይኳትናሉ	V	1	<UNK>
+450	።	PUNC	0	
+451	የአፍሪካ	NP	0	
+451	እግር	N	0	
+451	ኳስ	N	0	
+451	ኮንፌደሬሽን	N	1	<UNK|suf=ን>
+451	የ20ኛው	NUMCR	1	<UNK|num>
+451	ክፍለ	ADJ	0	
+451	ዘመን	N	0	
+451	የአህጉሪቱ	NP	1	<UNK|pre=የ>
+451	ምርጥ	N	0	
+451	ክለቦች	N	1	<UNK|suf=ች>
+451	ብሎ	V	0	
+451	የተባሉ	VREL	0	
+451	ሲሆን	VP	0	
+451	ኤል	N	1	<UNK>
+451	አሀሊን	N	1	<UNK|suf=ን>
+451	1ኛ	NUMOR	0	
+451	ደረጃ	N	0	
+451	እንዲሁም	PRONP	0	
+451	ዛማሌክ	N	1	<UNK|suf=ክ>
+451	ሁለተኛ	NUMOR	0	
+451	ደረጃ	N	0	
+451	ሰጥቷቸዋል	V	1	<UNK|suf=ል>
+451	።	PUNC	0	
+452	የመደመጥ	NP	1	<UNK|pre=የ>
+452	መብት	N	0	
+452	ከተጎዳ	NP	1	<UNK|pre=ከ>
+452	ደግሞ	CONJ	0	
+452	ትክክለኛ	ADJ	0	
+452	ፍትህ	N	0	
+452	ላይ	PREP	0	
+452	ለመድረስ	NP	1	<UNK|pre=ለ>
+452	ትልቅ	ADJ	0	
+452	መሰናክል	VN	0	
+452	ነው	AUX	0	
+452	።	PUNC	0	
+453	ፈጣን	ADJ	0	
+453	መረጃዎችን	N	0	
+453	ለማግኘት	NP	0	
+453	ትክክለኛውን	N	0	
+453	የቴሌግራም	NP	1	<UNK|pre=የ|suf=ም>
+453	ገጻችንን	N	1	<UNK|noun|suf=ን>
+453	ይቀላቀሉ	N	1	<UNK>
+453	:/	V	1	<UNK>
+453	/	PUNC	0	
+453	/	PUNC	0	
+453	ጤናዎ	N	1	<UNK>
+453	በቤትዎ	N	1	<UNK>
+453	በኮቪድ	NP	1	<UNK|pre=በ>
+453	ወቅት	N	0	
+453	በቤት	NP	0	
+453	ውስጥ	PREP	0	
+453	የሚደረግ	VREL	0	
+453	ጥንቃቄን	N	1	<UNK|suf=ን>
+453	አስመልክቶ	VP	0	
+453	ውይይትየተዛቡ	N	1	<UNK>
+453	ትርክቶችን	N	1	<UNK|suf=ችን>
+453	እየመዘዙ	N	1	<UNK>
+453	ብሄር	N	0	
+453	እና	CONJ	0	
+453	ብሄርን	N	1	<UNK|noun|suf=ን>
+453	ለማጋጨት	NP	1	<UNK|pre=ለ+ማ|suf=ት>
+453	መጣር	N	0	
+453	ጠቃሚነት	N	1	<UNK|suf=ት>
+453	የለውም	VC	1	<UNK|verb|suf=ም>
+453	የፖለቲካ	NP	0	
+453	ፓርቲዎች	N	0	
+453	የተዛቡ	NP	1	<UNK|pre=የ>
+453	ትርክቶችን	N	1	<UNK|suf=ችን>
+453	እየመዘዙ	N	1	<UNK>
+453	ብሄር	N	0	
+453	እና	CONJ	0	
+453	ብሄርን	N	1	<UNK|noun|suf=ን>
+453	ለማጋጨት	NP	1	<UNK|pre=ለ+ማ|suf=ት>
+453	መጣር	N	0	
+453	ጠቃሚነት	N	1	<UNK|suf=ት>
+453	እንደሌለው	VP	0	
+453	የፖለቲካ	NP	0	
+453	ፓርቲዎች	N	0	
+453	የምክክር	NP	0	
+453	መድረክ	N	0	
+453	ላይ	PREP	0	
+453	ተገለጸ	V	0	
+453	።	PUNC	0	
+454	ይሄ	PRON	1	<UNK|other>
+454	ገንዘብ	N	0	
+454	ስራ	N	0	
+454	ለመፍጠር	NP	0	
+454	፣	PUNC	0	
+454	ብዙ	ADJ	0	
+454	ሆስፒታሎችንና	NC	1	<UNK|noun|suf=ና>
+454	ትምህርት	N	0	
+454	ቤቶችን	N	0	
+454	ለመገንባት	NP	0	
+454	ይችል	V	1	<UNK|verb|pre=ይ>
+454	ነበር	AUX	0	
+454	።	PUNC	0	
+455	ተፈጥሮን	N	1	<UNK|noun|suf=ን>
+455	ብቻ	ADV	0	
+455	ሳይሆን	VP	0	
+455	የራሳቸውን	PRONP	0	
+455	የቀይ	ADJP	0	
+455	ህንዶቹንም	NC	1	<UNK|noun|suf=ም>
+455	ህልውና	N	0	
+455	እስከ	PREP	0	
+455	መፈታተን	VN	1	<UNK|suf=ን>
+455	ደርሷል	V	0	
+455	።	PUNC	0	
+456	የድርድሩ	NP	1	<UNK|noun|pre=የ|suf=ኡ>
+456	ውጤት	N	0	
+456	ሌሎች	PRON	0	
+456	የፖለቲካ	NP	0	
+456	ፓርቲዎች	N	0	
+456	ከኢህአዴግ	NP	1	<UNK|noun|pre=ከ>
+456	ጋር	PREP	0	
+456	ስልጣን	N	0	
+456	የሚጋሩበትን	VREL	1	<UNK|pre=የ+ሚ|suf=ን>
+456	ሁኔታ	N	0	
+456	እስከመፍጠር	NP	1	<UNK|noun|pre=እስከ>
+456	መሄድ	VN	0	
+456	አለበት	V	0	
+456	።	PUNC	0	
+457	ስለዚህ	PRONP	0	
+457	የአምላክ	NP	1	<UNK|noun|pre=የ>
+457	ህዝብ	N	0	
+457	የሰንበት	NP	1	<UNK|noun|pre=የ>
+457	እረፍት	N	1	<UNK|noun>
+457	ይጠብቀዋል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+457	።	PUNC	0	
+458	ከዚህ	PRONP	0	
+458	አንጻር	N	0	
+458	የህዝብና	NPC	0	
+458	ቤት	N	0	
+458	ቆጠራ	N	0	
+458	ሳይካሄድ	VP	1	<UNK|pre=ሳይ>
+458	ምርጫ	N	0	
+458	ማካሄድ	NP	0	
+458	ከባድና	ADJC	0	
+458	አስቸጋሪ	ADJ	0	
+458	ሊሆን	VP	0	
+458	እንደሚችል	VP	0	
+458	የሚገልጹ	VREL	0	
+458	አካላት	N	0	
+458	ሲኖሩ	V	1	<UNK|verb|pre=ሲ|suf=ኡ>
+458	፣	PUNC	0	
+458	በተለይ	ADV	0	
+458	ባለፉት	VP	0	
+458	አመታት	N	0	
+458	ከጨመረው	VP	1	<UNK|verb|pre=ከ|suf=ው>
+458	የህዝብ	NP	0	
+458	ቁጥር	N	0	
+458	ጋር	PREP	0	
+458	ተያይዞ	VP	0	
+458	የምርጫ	NP	0	
+458	ክልሎችን	N	0	
+458	ዳግም	N	0	
+458	ማደራጀት	VN	0	
+458	ሊጠይቅ	VP	1	<UNK|verb|pre=ሊ>
+458	የሚችል	VREL	0	
+458	ከመሆኑ	NP	0	
+458	አንጻር	N	0	
+458	፣	PUNC	0	
+458	ይህንንም	PRONC	0	
+458	ጉዳይ	N	0	
+458	ፓርላማው	N	1	<UNK|noun|suf=ው>
+458	በቅጡ	NP	1	<UNK|pre=በ>
+458	ሊያጤነው	VP	1	<UNK|pre=ሊ|suf=ው>
+458	እንደሚገባ	VP	0	
+458	የማያሳስቡ	NP	1	<UNK|pre=የ+ማ>
+458	አካላት	N	0	
+458	አሉ	V	0	
+458	።	PUNC	0	
+459	እንዲሁም	PRONP	0	
+459	በሌባነት	NP	1	<UNK|pre=በ|suf=ት>
+459	እጁ	N	1	<UNK|noun|suf=ኡ>
+459	በተጨማለቀው	VP	1	<UNK|pre=በ|suf=ው>
+459	የኢህአዴግ	NP	1	<UNK|noun|pre=የ>
+459	መንግስትን	N	0	
+459	የሚቃወም	VREL	1	<UNK|pre=የ+ሚ|suf=ም>
+459	ድብደባም	N	1	<UNK|suf=ም>
+459	ሆነ	CONJ	0	
+459	ሞት	N	0	
+459	የማይበግረው	N	1	<UNK>
+459	ድንበሩን	N	1	<UNK|noun|suf=ን>
+459	ለቀማኛ	NP	1	<UNK|pre=ለ>
+459	አሳልፎ	N	1	<UNK>
+459	የማይሰጥ	VREL	1	<UNK|verb|pre=የ+ማ+ይ>
+459	ጀግና	N	1	<UNK|noun>
+459	ትውልድ	N	0	
+459	ዛሬም	NC	0	
+459	ከኦሮሞ	NP	1	<UNK|noun|pre=ከ>
+459	ትውልድ	N	0	
+459	ፈልቋል	V	1	<UNK|suf=ል>
+459	።	PUNC	0	
+460	ርክክቡን	N	1	<UNK|suf=ን>
+460	ለማስፈጸምም	NP	0	
+460	አስተዳደሩ	N	0	
+460	ለህንጻው	NP	1	<UNK|noun|pre=ለ|suf=ው>
+460	አወጣሁ	ADJ	1	<UNK|suf=ሁ>
+460	ያለውን	VREL	0	
+460	ወጪ	N	0	
+460	በመረጃ	NP	0	
+460	በመቀበል	NP	0	
+460	ባለመብቶቹ	N	1	<UNK>
+460	እንዲከፍሉ	VP	0	
+460	ድምዳሜ	N	1	<UNK>
+460	ላይ	PREP	0	
+460	የተደረሰበት	VREL	1	<UNK|pre=የ|suf=በት>
+460	ዋጋ	N	0	
+460	3	NUMCR	0	
+460	783	NUMCR	1	<UNK|num>
+460	469	NUMCR	0	
+460	ብር	N	0	
+460	መሆኑን	VN	0	
+460	በማሳወቅ	NP	0	
+460	ንግድ	N	0	
+460	ምክር	N	0	
+460	ቤቱ	N	0	
+460	ይህንን	PRON	0	
+460	ገንዘብ	N	0	
+460	በኤጀንሲው	NP	0	
+460	አካውንት	N	0	
+460	፤	PUNC	0	
+460	ኢትዮጵያ	N	0	
+460	ብሄራዊ	ADJ	0	
+460	ባንክ	N	0	
+460	እንዲያስገባ	VP	1	<UNK|pre=እንዲ>
+460	ውሳኔ	N	0	
+460	ሰጥቷል	V	0	
+460	።	PUNC	0	
+461	በሶሻል	NP	1	<UNK|pre=በ|suf=ል>
+461	ሚዲያ	N	1	<UNK|noun>
+461	ለሚወራው	VP	1	<UNK|pre=ለ+ሚ|suf=ው>
+461	ነገር	N	0	
+461	ብዙም	ADJ	1	<UNK|adjective|suf=ም>
+461	ትኩረት	N	0	
+461	ስለማልሰጠው	N	1	<UNK>
+461	በዚህ	PRONP	0	
+461	ላይ	PREP	0	
+461	ጊዜዬን	N	1	<UNK|noun|suf=ን>
+461	ማጥፋት	VN	0	
+461	አልፈልግም	V	1	<UNK|suf=ም>
+461	።	PUNC	0	
+462	ከተማው	N	1	<UNK|noun|suf=ው>
+462	ውስጥ	PREP	0	
+462	የነበረው	VREL	0	
+462	አብዛኛው	ADJ	0	
+462	ህዝብ	N	0	
+462	በኢሬቻ	NP	1	<UNK|pre=በ>
+462	ክብረ	N	0	
+462	በአል	N	0	
+462	ቦታ	N	0	
+462	ስለተፈጠረው	N	1	<UNK>
+462	አደጋ	N	0	
+462	አያውቁም	V	1	<UNK|verb|pre=አይ|suf=ም>
+462	ነበር	AUX	0	
+462	።	PUNC	0	
+463	አዲሱ	ADJ	0	
+463	ሳተላይት	N	1	<UNK|suf=ት>
+463	ጠንካራ	ADJ	0	
+463	ሲግናል	VP	1	<UNK|pre=ሲ|suf=ል>
+463	ያለው	VREL	0	
+463	ቢሆንም	AUX	0	
+463	፣	PUNC	0	
+463	ገዢው	PRON	0	
+463	ፓርቲ	N	0	
+463	በሙከራው	NP	1	<UNK|noun|pre=በ|suf=ው>
+463	ወቅት	N	0	
+463	ስርጭቱን	N	0	
+463	ለማፈን	NP	1	<UNK|pre=ለ+ማ|suf=ን>
+463	ተደጋጋሚ	ADJ	0	
+463	ሙከራ	N	0	
+463	ሲያደርግ	VP	0	
+463	መቆየቱን	VN	0	
+463	የኩባንያው	NP	1	<UNK|noun|pre=የ|suf=ው>
+463	ኢንጂነሮች	N	1	<UNK|suf=ች>
+463	ገልጸዋል	V	0	
+463	።	PUNC	0	
+464	በቂ	ADJ	0	
+464	የስራ	NP	0	
+464	እድሎች	N	1	<UNK|noun|suf=ኦች>
+464	አለመፈጠራቸው	VP	1	<UNK|suf=ቸው>
+464	የኛ	PRON	1	<UNK|other|pre=የ>
+464	ጥፋት	N	1	<UNK|noun>
+464	ነው	AUX	0	
+464	በማለት	VP	0	
+464	የተናገሩት	VREL	0	
+464	የኢህአዴግ	NP	1	<UNK|noun|pre=የ>
+464	መሪዎች	N	0	
+464	፣	PUNC	0	
+464	በዚህም	PRONP	0	
+464	ሳቢያ	N	0	
+464	፣	PUNC	0	
+464	የስራ	NP	0	
+464	አጥነት	N	1	<UNK|suf=ት>
+464	ችግር	N	0	
+464	የአገሪቱን	NP	0	
+464	ቀውስ	N	0	
+464	የሚያባብስ	VREL	1	<UNK|pre=የ+ሚ>
+464	ሆኗል	V	0	
+464	ብለዋል	V	0	
+464	።	PUNC	0	
+465	የአዲስ	NP	1	<UNK|adjective|pre=የ>
+465	አበባ	N	0	
+465	ከተማ	N	0	
+465	መስተዳድር	N	0	
+465	የከንቲባው	NP	1	<UNK|noun|pre=የ|suf=ው>
+465	ጽ	V	1	<UNK>
+465	/	PUNC	0	
+465	/	PUNC	0	
+465	ቤት	N	0	
+465	መስከረም	N	0	
+465	3	NUMCR	0	
+465	3	NUMCR	0	
+465	ቀን	N	0	
+465	2	NUMCR	0	
+465	2	NUMCR	0	
+465	አአ	N	1	<UNK>
+465	6	NUMCR	0	
+465	6	NUMCR	0	
+465	አ	N	0	
+465	ም	N	1	<UNK>
+465	ሰላማዊ	ADJ	0	
+465	ሰልፉን	N	1	<UNK|noun|suf=ን>
+465	መስከረም	N	0	
+465	19	NUMCR	0	
+465	19	NUMCR	0	
+465	ቀን	N	0	
+465	ማድረግ	VN	0	
+465	እንደምንችል	N	1	<UNK>
+465	ለዚሁ	PRONP	0	
+465	ተግባር	N	0	
+465	በተዘጋጀው	VP	0	
+465	ቅጽ	N	1	<UNK>
+465	ሲያሳውቀን	VP	1	<UNK|pre=ሲ|suf=ን>
+465	በቅጹ	NP	1	<UNK|pre=በ>
+465	ላይ	PREP	0	
+465	መሰረታዊ	ADJ	0	
+465	የሆነውን	VREL	0	
+465	የሰላማዊ	NP	1	<UNK|adjective|pre=የ>
+465	ሰልፉን	N	1	<UNK|noun|suf=ን>
+465	የመዳረሻ	NP	1	<UNK|pre=የ>
+465	ቦታ	N	0	
+465	ክፍት	N	0	
+465	/	PUNC	0	
+465	/	PUNC	0	
+465	ዳሽ	N	1	<UNK>
+465	/	PUNC	0	
+465	/	PUNC	0	
+465	በማድረግ	NP	0	
+465	ቀደም	N	0	
+465	ስንል	N	1	<UNK>
+465	የተስማማንበት	VREL	1	<UNK|pre=የ|suf=በት>
+465	ቦታ	N	0	
+465	መስቀል	N	0	
+465	አደባባይን	N	1	<UNK|noun|suf=ን>
+465	ሳይጠቀስ	VP	1	<UNK|pre=ሳይ>
+465	ቀረ	V	0	
+465	።	PUNC	0	
+466	ለዚህም	PRONPC	0	
+466	ሴት	N	0	
+466	፣	PUNC	0	
+466	ወንድ	N	0	
+466	፣	PUNC	0	
+466	ሽማግሌ	N	1	<UNK>
+466	፣	PUNC	0	
+466	ህጻን	N	1	<UNK|noun>
+466	ሳይል	VP	1	<UNK|verb|pre=ሳይ>
+466	ሁላችንም	N	1	<UNK|suf=ም>
+466	ተዋናይ	N	1	<UNK>
+466	በመሆን	NP	0	
+466	ቆርጠን	N	1	<UNK|suf=ን>
+466	መነሳት	VN	0	
+466	አለብን	N	1	<UNK>
+466	ብለዋል	V	0	
+466	።	PUNC	0	
+467	ለአብነት	NP	0	
+467	ያህል	UNC	0	
+467	፥	N	1	<UNK>
+467	በጎንደር	NP	0	
+467	፣	PUNC	0	
+467	በወሎ	NP	1	<UNK|noun|pre=በ>
+467	፣	PUNC	0	
+467	በሸዋ	NP	1	<UNK|noun|pre=በ>
+467	፣	PUNC	0	
+467	በጎጃም	NP	1	<UNK|noun|pre=በ>
+467	፣	PUNC	0	
+467	በአርሲ	NP	1	<UNK|pre=በ>
+467	፣	PUNC	0	
+467	በወለጋ	NP	1	<UNK|pre=በ>
+467	፣	PUNC	0	
+467	በባሌ	NP	0	
+467	፣	PUNC	0	
+467	በኦጋዴን	NP	1	<UNK|pre=በ|suf=ን>
+467	፣	PUNC	0	
+467	በጋምቤላ	NP	0	
+467	፣	PUNC	0	
+467	በሲዳሞ	NP	1	<UNK|pre=በ+ሲ>
+467	፣	PUNC	0	
+467	በጋሙ	N	1	<UNK|noun|suf=ኡ>
+467	ጎፋ	V	1	<UNK>
+467	፣	PUNC	0	
+467	በከፋ	NP	0	
+467	፣	PUNC	0	
+467	ወዘተርፈ	N	1	<UNK>
+467	በተደጋጋሚ	NP	0	
+467	ጊዜያት	N	0	
+467	ህዝብ	N	0	
+467	እርስ	N	1	<UNK>
+467	በእርሱ	ADV	1	<UNK|other|pre=በ>
+467	እንዲጫረስ	VP	1	<UNK|pre=እንዲ>
+467	ተደርጓል	V	0	
+467	።	PUNC	0	
+468	የዚህ	PRONP	0	
+468	ዝርዝር	N	0	
+468	በውይይት	NP	0	
+468	፤	PUNC	0	
+468	በድርድር	NP	1	<UNK|noun|pre=በ>
+468	፤	PUNC	0	
+468	መብትንና	NC	1	<UNK|noun|suf=ና>
+468	ሀላፊነትን	N	1	<UNK|noun|suf=ን>
+468	ሚዛናዊ	ADJ	0	
+468	ባደረገና	VPC	1	<UNK|verb|pre=በ|suf=ና>
+468	አገር	N	0	
+468	አቀፍ	ADJ	0	
+468	ግንኙነትን	N	0	
+468	/	PUNC	0	
+468	አብሮነትን	N	1	<UNK|suf=ን>
+468	/	PUNC	0	
+468	በሚያጠናክር	VP	0	
+468	ሁኔታ	N	0	
+468	ሊቀየስ	VP	1	<UNK|pre=ሊ>
+468	ይችላል	V	0	
+468	።	PUNC	0	
+469	አሁንም	ADV	0	
+469	ካለውና	VPC	1	<UNK|verb|pre=ከ|suf=ና>
+469	ለወራት	NP	1	<UNK|noun|pre=ለ|suf=ኣት>
+469	ለዘለቀው	VP	1	<UNK|verb|pre=ለ|suf=ው>
+469	የእግር	NP	0	
+469	ኳሱ	N	0	
+469	ውዝግብና	NC	1	<UNK|suf=ና>
+469	ጡዘት	N	1	<UNK|suf=ት>
+469	አይነተኛ	ADJ	0	
+469	ሚና	N	0	
+469	በመጫወት	NP	1	<UNK|noun|pre=በ>
+469	የአንበሳውን	NP	1	<UNK|pre=የ|suf=ን>
+469	ድርሻ	N	0	
+469	የሚወስደው	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ው>
+469	የስፖርቱ	NP	1	<UNK|noun|pre=የ|suf=ኡ>
+469	መዋቅራዊ	N	1	<UNK>
+469	ይዘትና	NC	0	
+469	አመራሩ	N	1	<UNK|noun|suf=ኡ>
+469	ለመሆናቸው	NP	1	<UNK|noun|pre=ለ|suf=ኣቸው>
+469	በተለያዩ	VP	0	
+469	ጊዜያት	N	0	
+469	የቀረበው	VREL	0	
+469	ዳሰሳ	N	1	<UNK>
+469	ጥናት	N	0	
+469	ማረጋገጫ	N	0	
+469	መሆኑ	VN	0	
+469	አያከራክርም	V	1	<UNK|suf=ም>
+469	።	PUNC	0	
+470	ይኼን	N	1	<UNK|suf=ን>
+470	ስኬታማ	ADJ	0	
+470	ለማድረግ	NP	0	
+470	፤	PUNC	0	
+470	በገፍ	NP	1	<UNK|pre=በ>
+470	ከአገርና	NPC	1	<UNK|noun|pre=ከ|suf=ና>
+470	ከህዝብ	NP	0	
+470	የተዘረፈውን	VREL	1	<UNK|pre=የ|suf=ን>
+470	ብዙ	ADJ	0	
+470	ቢሊየን	N	0	
+470	ዶላር	N	0	
+470	እየቸረቸረ	N	1	<UNK>
+470	ወንድምን	N	1	<UNK|noun|suf=ን>
+470	ከወንድም	NP	1	<UNK|noun|pre=ከ>
+470	ጋር	PREP	0	
+470	ለማጋጨት	NP	1	<UNK|pre=ለ+ማ|suf=ት>
+470	ያልተቆጠበ	N	1	<UNK>
+470	ሴራና	NC	1	<UNK|suf=ና>
+470	ግጭት	N	0	
+470	የሚያደርግ	VREL	0	
+470	ወይንም	N	1	<UNK|noun|suf=ም>
+470	የሚያደርጉ	VREL	0	
+470	ይሎች	N	1	<UNK>
+470	በጀርባ	NP	1	<UNK|noun|pre=በ>
+470	መኖራቸው	VN	0	
+470	የሚካራክር	VREL	1	<UNK|pre=የ+ሚ>
+470	ሆኖ	AUX	0	
+470	አላገሁትም	V	1	<UNK|suf=ም>
+470	።	PUNC	0	
+471	ዘመን	N	0	
+471	በዘመን	NP	1	<UNK|noun|pre=በ>
+471	እየተተካ	N	1	<UNK>
+471	መሄዱ	N	1	<UNK|noun|suf=ኡ>
+471	ተፈጥሯዊ	ADJ	0	
+471	ግዴታ	N	0	
+471	ነውና	NC	1	<UNK|verb|suf=ና>
+471	ከብዙ	ADJP	1	<UNK|adjective|pre=ከ>
+471	ድካም	N	0	
+471	በኋላ	PREP	0	
+471	በካህናት	NP	1	<UNK|pre=በ|suf=ት>
+471	ሰባኪነት	N	1	<UNK|suf=ት>
+471	በመእመናን	NP	1	<UNK|pre=በ|suf=ን>
+471	ተሰባኪነት	N	1	<UNK|suf=ት>
+471	ሁለቱም	NUMP	0	
+471	በአንድነትና	NPC	1	<UNK|noun|pre=በ|suf=ና>
+471	በህብረት	NP	1	<UNK|noun|pre=በ>
+471	የእራሷ	NP	1	<UNK|pre=የ>
+471	ህንጻ	N	0	
+471	ቤተከርስቲያን	N	1	<UNK|suf=ን>
+471	ገዝታ	N	1	<UNK|verb|suf=ታ>
+471	ወንጌልን	N	1	<UNK|noun|suf=ን>
+471	በማጠናከር	NP	0	
+471	ደቀ	N	1	<UNK>
+471	መዛሙርትን	N	1	<UNK|suf=ን>
+471	በማብዛት	NP	1	<UNK|pre=በ+ማ|suf=ት>
+471	የጉባኤ	NP	0	
+471	ትምህርትን	N	0	
+471	በማስፋት	NP	1	<UNK|pre=በ+ማ|suf=ት>
+471	ቀሳውስትንና	NC	1	<UNK|suf=ና>
+471	ዲያቆናትን	N	1	<UNK|suf=ን>
+471	በማሰልጠን	NP	0	
+471	መንፈሳዊ	ADJ	0	
+471	አገልግሎቱ	N	0	
+471	በተሟላ	VP	0	
+471	ሁኔታ	N	0	
+471	በማከናወን	NP	0	
+471	እጅግ	ADV	0	
+471	በጣም	ADV	0	
+471	የሚያስደስት	VREL	1	<UNK|pre=የ+ሚ|suf=ት>
+471	መንፈሳዊ	ADJ	0	
+471	ፍሬ	N	0	
+471	የታየባት	N	1	<UNK>
+471	ታላቅ	ADJ	0	
+471	ቦታ	N	0	
+471	ርእሰ	N	0	
+471	አድባራት	N	1	<UNK|suf=ት>
+471	ናት	V	1	<UNK|verb>
+471	።	PUNC	0	
+472	ዴሞክራሲ	N	0	
+472	፣	PUNC	0	
+472	ሰብአዊ	ADJ	1	<UNK|adjective>
+472	መብት	N	0	
+472	፣	PUNC	0	
+472	ሙስና	N	0	
+472	እና	CONJ	0	
+472	የፕሬስ	NP	0	
+472	ነጻነት	N	0	
+472	።	PUNC	0	
+473	የቻይና	NP	1	<UNK|noun|pre=የ>
+473	ባህል	N	0	
+473	ሚኒስትር	N	0	
+473	በህገወጥነት	NP	1	<UNK|pre=በ|suf=ት>
+473	የፈረጃቸው	VREL	1	<UNK|pre=የ|suf=ቸው>
+473	ከ100	NUMP	0	
+473	በላይ	PREP	0	
+473	ሙዚቃዎች	N	1	<UNK|noun|suf=ዎች>
+473	በቻይና	NP	1	<UNK|noun|pre=በ>
+473	እንዳይሰራጩ	N	1	<UNK>
+473	የሰጠው	VREL	0	
+473	ቀነ	N	1	<UNK|noun|suf=ኧ>
+473	ገደብ	N	0	
+473	አንድ	NUMCR	0	
+473	ሳምንት	N	0	
+473	የቀረው	VREL	0	
+473	ሲሆን	VP	0	
+473	የአርቲስቶቹ	NP	1	<UNK|noun|pre=የ|suf=ኡ>
+473	ዌብሳይቶች	N	1	<UNK|suf=ች>
+473	እንዲዘጉም	VP	1	<UNK|pre=እንዲ|suf=ም>
+473	ተወስኗል	V	0	
+473	።	PUNC	0	
+474	ምንስ	N	1	<UNK|pre=ም>
+474	ለማግኘት	VP	0	
+474	ነው	AUX	0	
+474	ሲል	VP	0	
+474	የሚጠይቀው	VREL	1	<UNK|verb|pre=የ+ሚ|suf=ው>
+474	መግለጫው	N	0	
+474	፣	PUNC	0	
+474	ይህን	PRON	0	
+474	ሀላፊነት	N	0	
+474	የጎደለው	NP	0	
+474	ጥቃት	N	0	
+474	እንዲጀመር	VP	1	<UNK|pre=እንዲ>
+474	ያነሳሱ	N	1	<UNK>
+474	ሀይሎች	N	0	
+474	ከጥቃቱ	NP	1	<UNK|noun|pre=ከ|suf=ኡ>
+474	በፊትና	NPC	0	
+474	በኋላ	NP	0	
+474	ለህወሀት	NP	1	<UNK|noun|pre=ለ>
+474	የፖለቲካ	NP	0	
+474	፣	PUNC	0	
+474	የሚዲያና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+474	የዲፕሎማሲ	NP	1	<UNK|pre=የ>
+474	ሽፋን	N	0	
+474	ለመስጠት	VP	0	
+474	ሞክረዋል	V	1	<UNK|verb|suf=ኣል>
+474	ብሎአል	N	1	<UNK|pre=ብ|suf=ል>
+474	።	PUNC	0	
+475	አቶ	ADJ	0	
+475	ግርማ	N	0	
+475	ከነበሩበት	VP	1	<UNK|verb|pre=ከ|suf=በት>
+475	ለቀው	V	0	
+475	ተክሉ	N	0	
+475	ደስታ	N	0	
+475	ወርቅ	N	0	
+475	ቤት	N	0	
+475	የተቀጠሩት	VREL	1	<UNK|pre=የ|suf=ት>
+475	ከ35	NUMP	0	
+475	አመታት	N	0	
+475	በፊት	PREP	0	
+475	ነበር	AUX	0	
+475	።	PUNC	0	
+476	አብዛኞቹ	ADJ	0	
+476	እስረኞች	N	0	
+476	በማእከላዊ	ADJP	0	
+476	ምርመራ	N	0	
+476	ያሳለፏቸው	VP	1	<UNK|suf=ቸው>
+476	45	NUMCR	0	
+476	45	NUMCR	0	
+476	የስቃይ	NP	1	<UNK|noun|pre=የ>
+476	ቀናት	N	0	
+476	ግርፋቱ	V	1	<UNK>
+476	፣	PUNC	0	
+476	ስቅላቱ	N	1	<UNK|pre=ስ>
+476	፣	PUNC	0	
+476	የአካልና	NPC	0	
+476	የመንፈስ	NP	1	<UNK|noun|pre=የ>
+476	ሰቆቃው	N	1	<UNK|noun|suf=ው>
+476	ተጀመረ	V	0	
+476	።	PUNC	0	
+477	ገና	ADV	0	
+477	በታዲጊነቱም	NP	1	<UNK|pre=በ|suf=ም>
+477	ነው	AUX	0	
+477	በ1969	NUMCR	1	<UNK|num>
+477	ካራቴ	N	1	<UNK>
+477	ስፖርትን	N	1	<UNK|noun|suf=ን>
+477	በየጫካው	NP	1	<UNK|noun|pre=በየ|suf=ው>
+477	መስራት	VN	0	
+477	የጀመረው	VP	0	
+477	።	PUNC	0	
+478	በምርጫ	NP	0	
+478	ወቅት	N	0	
+478	ለህዝብ	NP	0	
+478	ቆጠራ	N	0	
+478	ጊዜ	N	0	
+478	ብሎ	V	0	
+478	የለየው	VREL	1	<UNK|pre=የ|suf=ው>
+478	ጊዜ	N	0	
+478	የለም	V	0	
+478	።	PUNC	0	
+479	በዚያ	PRONP	1	<UNK|adverb|pre=በ>
+479	ላይ	PREP	0	
+479	ይሄን	PRON	1	<UNK|other|suf=ን>
+479	ግለ	N	1	<UNK>
+479	ሂስ	N	1	<UNK>
+479	ያደረገው	VREL	0	
+479	በፓርቲው	NP	1	<UNK|noun|pre=በ|suf=ው>
+479	ውስጥ	PREP	0	
+479	የመሰንጠቅ	NP	1	<UNK|pre=የ>
+479	ችግር	N	0	
+479	በሌለበት	VP	0	
+479	በሰላሙ	NP	1	<UNK|noun|pre=በ|suf=ኡ>
+479	ጊዜ	N	0	
+479	እንደሆነ	VP	0	
+479	ልብ	N	1	<UNK|noun>
+479	ይሏል	V	1	<UNK|suf=ል>
+479	።	PUNC	0	
+480	ስለሆነም	CONJ	0	
+480	ቁራሹን	N	1	<UNK|suf=ን>
+480	አጥቅሶ	N	1	<UNK>
+480	ለአስቆሮቱ	NP	1	<UNK|pre=ለ>
+480	ስምኦን	N	1	<UNK|pre=ስ|suf=ን>
+480	ልጅ	N	0	
+480	ለይሁዳ	NP	1	<UNK|noun|pre=ለ>
+480	ሰጠው	V	1	<UNK|verb|suf=ው>
+480	።	PUNC	0	
+481	መረጃን	N	0	
+481	ለህዝብ	NP	0	
+481	በማድረስ	NP	0	
+481	ስምም	NC	1	<UNK|noun|suf=ም>
+481	መድረስና	NC	1	<UNK|suf=ና>
+481	መሰማት	N	1	<UNK|suf=ት>
+481	ያለባቸውን	VREL	0	
+481	መረጃዎች	N	0	
+481	ሳይሆን	VP	0	
+481	የወያኔን	NP	1	<UNK|noun|pre=የ|suf=ን>
+481	ፐሮፖጋንዳ	N	1	<UNK>
+481	በሁሉም	PRONP	0	
+481	ሬዲዮዎችና	NC	1	<UNK|suf=ና>
+481	ቴሌቪዥኖች	N	1	<UNK|suf=ች>
+481	ሲሰብክ	VP	1	<UNK|pre=ሲ|suf=ክ>
+481	ከርሟል	V	1	<UNK|pre=ከ|suf=ል>
+481	።	PUNC	0	
+482	አንድ	NUMCR	0	
+482	አነስተኛ	ADJ	0	
+482	ስህተት	N	0	
+482	አንተንም	NUMC	1	<UNK|other|suf=ም>
+482	ሌሎችንም	PRON	0	
+482	አደጋ	N	0	
+482	ላይ	PREP	0	
+482	ሊጥል	VP	1	<UNK|pre=ሊ|suf=ል>
+482	ይችላል	V	0	
+482	አለው	AUX	0	
+482	በማበከር	NP	1	<UNK|pre=በ+ማ>
+482	ሌባ	N	1	<UNK|noun>
+482	ጣቱን	VN	1	<UNK|suf=ን>
+482	እያጣቀሰ	V	1	<UNK>
+482	።	PUNC	0	
+483	በአስቸኳይ	ADJP	0	
+483	አዋጁ	N	0	
+483	ሰበብ	N	0	
+483	ህወሀት	N	0	
+483	በተቆጣጠረው	VP	1	<UNK|pre=በ|suf=ው>
+483	ወታደራዊ	ADJ	0	
+483	ሀይል	N	0	
+483	ክልሎችን	N	0	
+483	ስልጣን	N	0	
+483	አልባ	N	0	
+483	እያደረገ	V	0	
+483	ነው	AUX	0	
+483	በሚል	VP	0	
+483	በብአዴንና	NPC	1	<UNK|pre=በ+ብ|suf=ና>
+483	ኦህዴድ	N	0	
+483	ውስጥ	PREP	0	
+483	ቅሬታዎች	N	0	
+483	እየበዙ	V	1	<UNK>
+483	ነው	AUX	0	
+483	።	PUNC	0	
+484	አሁን	ADV	0	
+484	ወዳለንበት	VP	1	<UNK|suf=በት>
+484	የትምህርት	NP	0	
+484	ፍልስፍና	N	1	<UNK|noun>
+484	በምንሄድበት	N	1	<UNK>
+484	ጊዜ	N	0	
+484	ደግሞ	V	0	
+484	፣	PUNC	0	
+484	ከ	PREP	0	
+484	ኮንስታረክሽኒዝም	N	1	<UNK|suf=ም>
+484	ና	CONJ	0	
+484	ከ	PREP	0	
+484	ፕሮግረሲቪዝም	N	1	<UNK|suf=ም>
+484	አስተሳሰቦች	N	1	<UNK|noun|suf=ኦች>
+484	ጋራ	N	1	<UNK>
+484	የተዛመደ	NP	1	<UNK|pre=የ>
+484	አመለካከት	N	0	
+484	አለው	V	0	
+484	ብዬ	VN	1	<UNK>
+484	አምናለሁ	V	1	<UNK|suf=ሁ>
+484	።	PUNC	0	
+485	በሁለተኛው	NUMP	0	
+485	ዙር	N	0	
+485	የመጀመሪያ	NP	0	
+485	ጨዋታ	N	1	<UNK|noun>
+485	አዲስ	ADJ	0	
+485	አበባ	N	0	
+485	ላይ	PREP	0	
+485	4ለ0	NUMCR	1	<UNK|num>
+485	በሆነ	VP	0	
+485	ውጤት	N	0	
+485	ሀርትስ	N	1	<UNK>
+485	ኦፍ	PREP	0	
+485	ኦክን	VN	1	<UNK|suf=ን>
+485	አሸነፈ	V	0	
+485	።	PUNC	0	
+486	ከአልፍሬድ	NP	1	<UNK|pre=ከ>
+486	ኖቤል	N	1	<UNK|suf=ል>
+486	አላማዎች	N	0	
+486	ውስጥ	PREP	0	
+486	አንዱ	NUMCR	0	
+486	ደግሞ	CONJ	0	
+486	ለጦር	NP	1	<UNK|noun|pre=ለ>
+486	ሰራዊት	N	0	
+486	ቅነሳ	N	0	
+486	ለሚሰራ	N	1	<UNK>
+486	ሰው	N	0	
+486	ሽልማት	N	0	
+486	እንዲሰጥ	VP	0	
+486	የሚል	VREL	0	
+486	ነው	AUX	0	
+486	የሚል	VREL	0	
+486	ምላሽ	N	0	
+486	ሰጥተዋል	V	0	
+486	።	PUNC	0	
+487	፣	PUNC	0	
+487	አቋምህ	N	1	<UNK>
+487	ግልጽ	N	1	<UNK|adjective>
+487	አይደለም	V	0	
+487	!	PUNC	0	
+488	ከዚህም	PRONP	0	
+488	ሌላ	PRON	0	
+488	የመካ	NP	1	<UNK|pre=የ>
+488	ተጓዦች	N	0	
+488	፣	PUNC	0	
+488	መካ	N	1	<UNK>
+488	ምን	PRON	0	
+488	ያህል	UNC	0	
+488	ርቆ	N	1	<UNK>
+488	እንደሚገኝ	VP	0	
+488	ለማወቅና	NPC	1	<UNK|noun|pre=ለ|suf=ና>
+488	የተሻለውን	NP	1	<UNK|pre=የ|suf=ን>
+488	መንገድ	N	0	
+488	ለመምረጥ	NP	0	
+488	እንዲችሉ	VP	0	
+488	የስነ	NP	1	<UNK|noun|pre=የ>
+488	ፈለክ	N	1	<UNK|suf=ክ>
+488	ተመራማሪዎችን	N	1	<UNK|suf=ችን>
+488	ያማክሩ	V	1	<UNK>
+488	ነበር	AUX	0	
+488	።	PUNC	0	
+489	/	PUNC	0	
+489	ስልጣን	N	0	
+489	ላይ	PREP	0	
+489	የሚያቆየው	VREL	1	<UNK|pre=የ+ሚ|suf=ው>
+489	ከሆነ	VP	0	
+489	፣	PUNC	0	
+489	አይደለም	V	0	
+489	ማሰር	VN	1	<UNK|pre=ማ>
+489	፣	PUNC	0	
+489	በአንድ	NUMP	0	
+489	ሰአት	N	0	
+489	ውስጥ	PREP	0	
+489	አንድ	NUMCR	0	
+489	ሚሊዮን	NUMCR	0	
+489	ህዝብ	N	0	
+489	ማለቅ	VN	1	<UNK|pre=ማ>
+489	ቢኖርበት	N	1	<UNK>
+489	እንኳን	N	0	
+489	፣	PUNC	0	
+489	ጉጅሌው	N	1	<UNK|suf=ው>
+489	ከመግደል	NP	1	<UNK|noun|pre=ከ>
+489	የሚመለስ	VREL	1	<UNK|verb|pre=የ+ሚ>
+489	አይደለም	AUX	0	
+489	።	PUNC	0	
+490	ዛሬ	ADV	0	
+490	በአትሌቲክሱም	NP	1	<UNK|pre=በ|suf=ም>
+490	ሆነ	CONJ	0	
+490	በሌሎቹ	PRON	0	
+490	የውድድር	NP	1	<UNK|noun|pre=የ>
+490	ዘርፎች	N	0	
+490	በኦሊምፒክ	NP	1	<UNK|pre=በ|suf=ክ>
+490	መድረኮች	N	0	
+490	ለተመዘገቡት	NP	1	<UNK|pre=ለ|suf=ት>
+490	አስደናቂ	N	1	<UNK>
+490	ታሪኮች	N	1	<UNK|noun|suf=ኦች>
+490	ወደ	PREP	0	
+490	ስድስት	NUMCR	0	
+490	አሰርታትን	N	1	<UNK|suf=ን>
+490	ለመድፈን	NP	1	<UNK|pre=ለ|suf=ን>
+490	የተቃረበው	VREL	1	<UNK|pre=የ|suf=ው>
+490	የሜልቦርን	NP	1	<UNK|pre=የ|suf=ን>
+490	ኦሊምፒክ	N	1	<UNK|suf=ክ>
+490	የማይረሳ	NP	1	<UNK|pre=የ+ማ>
+490	አሻራ	N	1	<UNK>
+490	እንደጣለ	VREL	1	<UNK|pre=እንደ|suf=ለ>
+490	ይታመናል	V	1	<UNK|suf=ል>
+490	።	PUNC	0	
+491	የጦር	NP	0	
+491	ፍርድ	N	0	
+491	ቤቱ	N	0	
+491	ዋና	ADJ	0	
+491	አቃቢ	N	1	<UNK>
+491	ህግ	N	0	
+491	ክሪስተር	N	1	<UNK>
+491	ፒተርሰን	N	1	<UNK|suf=ን>
+491	በ	PREP	0	
+491	10	NUMCR	0	
+491	10	NUMCR	0	
+491	ህዳር	N	0	
+491	፮	N	1	<UNK>
+491	፮	V	1	<UNK>
+491	/	PUNC	0	
+491	/	PUNC	0	
+491	ስድስት	NUMCR	0	
+491	/	PUNC	0	
+491	/	PUNC	0	
+491	ቀን	N	0	
+491	፳፻፮	N	1	<UNK>
+491	፳፻፮	N	1	<UNK>
+491	አ	N	0	
+491	/	PUNC	0	
+491	/	PUNC	0	
+491	ም	N	1	<UNK>
+491	ኢሳት	N	1	<UNK|noun>
+491	ዜና	N	0	
+491	በሳውድ	NP	1	<UNK|pre=በ>
+491	አረቢያ	N	0	
+491	በኢትዮጵያውያን	NP	1	<UNK|noun|pre=በ>
+491	ላይ	PREP	0	
+491	እየተፈጸመ	N	1	<UNK>
+491	ያለው	VREL	0	
+491	ግፍ	N	0	
+491	ተባብሶ	N	1	<UNK>
+491	በቀጠለበት	VP	1	<UNK|verb|pre=በ|suf=በት>
+491	በዚህ	PRONP	0	
+491	ወቅት	N	0	
+491	፣	PUNC	0	
+491	የሳውዲን	NP	1	<UNK|pre=የ|suf=ን>
+491	መንግስት	N	0	
+491	ለመቃወም	NP	1	<UNK|noun|pre=ለ>
+491	በሳውድ	NP	1	<UNK|pre=በ>
+491	አረቢያ	N	0	
+491	ኢምባሲ	N	1	<UNK>
+491	ፊት	N	0	
+491	ለፊት	NP	1	<UNK|noun|pre=ለ>
+491	ተቃውሞዋቸውን	N	1	<UNK|suf=ን>
+491	ለመግለጽ	NP	1	<UNK|noun|pre=ለ>
+491	የወጡ	VREL	0	
+491	የአዲስ	NP	1	<UNK|adjective|pre=የ>
+491	አበባ	N	0	
+491	ነዋሪዎች	N	0	
+491	በፌደራል	NP	1	<UNK|pre=በ|suf=ል>
+491	ፖሊሶች	N	1	<UNK|noun|suf=ኦች>
+491	ተደብድበዋል	V	1	<UNK|suf=ል>
+491	።	PUNC	0	
+492	እንዲህ	PRON	1	<UNK|adverb>
+492	አይነት	N	0	
+492	የሆረር	NP	1	<UNK|pre=የ>
+492	ፊልሞች	N	0	
+492	ወይም	CONJ	0	
+492	ታሪኮች	N	1	<UNK|noun|suf=ኦች>
+492	፣	PUNC	0	
+492	የአእምሮን	NP	1	<UNK|noun|pre=የ|suf=ን>
+492	አቅም	N	0	
+492	በሚያመክንና	VPC	1	<UNK|pre=በ+ሚ|suf=ና>
+492	ዋጋ	N	0	
+492	በሚያሳጣ	VP	1	<UNK|pre=በ+ሚ>
+492	ቅኝት	N	0	
+492	ላይ	PREP	0	
+492	የተመሰረቱ	VREL	0	
+492	ትረካዎች	N	1	<UNK|suf=ዎች>
+492	ናቸው	V	0	
+492	።	PUNC	0	
+493	በልገር	ADJP	1	<UNK|pre=በ+ል>
+493	ውሻ	N	1	<UNK|noun>
+493	ይወዳል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+493	፣	PUNC	0	
+493	ምንም	PRON	0	
+493	አይነት	N	0	
+493	የክሬዲት	NP	0	
+493	ካርድ	N	0	
+493	አይጠቀምም	V	1	<UNK|verb|pre=አይ|suf=ም>
+493	።	PUNC	0	
+494	ክፉ	N	1	<UNK|adjective>
+494	ሰው	N	0	
+494	በእብሪት	NP	1	<UNK|pre=በ|suf=ት>
+494	ተነሳስቶ	N	1	<UNK|suf=ቶ>
+494	ምስኪኑን	N	1	<UNK|pre=ም|suf=ን>
+494	ያሳድዳል	V	1	<UNK|suf=ል>
+494	፤	PUNC	0	
+494	የየራሳቸውን	PRONP	0	
+494	አኩሪ	N	1	<UNK>
+494	ባህልና	NC	0	
+494	ቋንቋ	N	0	
+494	የሚጠቀሙበትና	VPC	1	<UNK|verb|pre=የ+ሚ|suf=ና>
+494	የሚያበለጽጉበት	VREL	1	<UNK|pre=የ+ሚ|suf=በት>
+494	እድል	N	0	
+494	ተነፍጓቸውም	VN	1	<UNK|suf=ም>
+494	ኖረዋል	V	1	<UNK|suf=ል>
+494	።	PUNC	0	
+495	በሚል	VP	0	
+495	መሪ	N	0	
+495	ቃል	N	0	
+495	ከሚያዚያ	NP	0	
+495	29	NUMCR	0	
+495	እስከ	PREP	0	
+495	ግንቦት	N	0	
+495	5	NUMCR	0	
+495	ቀን	N	0	
+495	2010	NUMCR	1	<UNK|num>
+495	አ	N	0	
+495	ም	N	1	<UNK>
+495	በእግር	NP	1	<UNK|noun|pre=በ>
+495	ጉዞ	N	0	
+495	፣	PUNC	0	
+495	በአውደ	NP	1	<UNK|pre=በ>
+495	ርእይ	N	1	<UNK|noun>
+495	፣	PUNC	0	
+495	በሚዲያ	NP	0	
+495	የቀጥታ	NP	1	<UNK|adjective|pre=የ>
+495	ስርጭትና	NC	0	
+495	በፓናል	NP	1	<UNK|pre=በ|suf=ል>
+495	ውይይቶች	N	0	
+495	የሚከበር	VREL	0	
+495	ስለመሆኑም	NPC	1	<UNK|noun|pre=ስለ|suf=ም>
+495	ለዚሁ	PRONP	0	
+495	ተግባር	N	0	
+495	የተደራጀው	VREL	1	<UNK|pre=የ|suf=ው>
+495	ኮሚቴ	N	0	
+495	አስታውቋል	V	0	
+495	።	PUNC	0	
+496	ደግሞ	CONJ	0	
+496	ለቅጣት	NP	1	<UNK|noun|pre=ለ>
+496	ጌታን	N	1	<UNK|noun|suf=ን>
+496	ማን	PRON	1	<UNK|other>
+496	ብሎት	N	1	<UNK|pre=ብ|suf=ት>
+496	!	PUNC	0	
+497	ነጻ	N	0	
+497	ተብሎ	V	0	
+497	ለመለቀቅ	NP	1	<UNK|pre=ለ>
+497	ግን	CONJ	0	
+497	አመት	N	0	
+497	ከስምንት	NUMP	0	
+497	ወር	N	0	
+497	በእስር	NP	0	
+497	ማሳለፍ	VN	1	<UNK|pre=ማ>
+497	ነበረበት	V	1	<UNK|verb|suf=በት>
+497	።	PUNC	0	
+498	በወቅቱ	NP	0	
+498	ሟቹ	N	1	<UNK|noun|suf=ኡ>
+498	ጠቅላይ	ADJ	0	
+498	ሚኒስትር	N	0	
+498	መለስ	N	0	
+498	ዜናዊ	N	0	
+498	በሰሜን	NP	0	
+498	አፍሪካ	N	0	
+498	የተነሳው	VREL	0	
+498	አመጽና	NC	1	<UNK|noun|suf=ና>
+498	እንቅስቃሴ	N	0	
+498	በኢትዮጵያ	NP	0	
+498	ላይ	PREP	0	
+498	ምን	PRON	0	
+498	አይነት	N	0	
+498	ጫና	N	0	
+498	እንደሚኖረው	VP	0	
+498	ለቀረበላቸው	VP	0	
+498	ጥያቄ	N	0	
+498	ሲመልሱ	VP	0	
+498	እንዲህ	PRON	1	<UNK|adverb>
+498	ብለው	VP	0	
+498	ነበር	AUX	0	
+498	።	PUNC	0	
+499	ጥናቱ	N	0	
+499	ትኩረት	N	0	
+499	ያደረገው	VP	0	
+499	ወደ	PREP	0	
+499	ግል	N	0	
+499	የተዛወሩት	NP	1	<UNK|pre=የ|suf=ት>
+499	ድርጅቶች	N	0	
+499	በመንግስት	NP	0	
+499	እጅ	N	0	
+499	ካሉት	VP	0	
+499	ጋር	PREP	0	
+499	ሲነጻጸሩ	VP	1	<UNK|pre=ሲ>
+499	ያስመዘገቡት	VREL	0	
+499	ውጤት	N	0	
+499	፣	PUNC	0	
+499	እንዲሁም	PRONP	0	
+499	ራሳቸው	PRON	0	
+499	ወደ	PREP	0	
+499	ግል	N	0	
+499	የተዛወሩት	VREL	1	<UNK|pre=የ|suf=ት>
+499	ከመዛወራቸው	NP	1	<UNK|pre=ከ|suf=ቸው>
+499	በፊት	PREP	0	
+499	ከነበራቸው	VP	1	<UNK|verb|pre=ከ|suf=ኣቸው>
+499	አፈጻጸም	N	0	
+499	ጋር	PREP	0	
+499	ማነጻጸር	N	1	<UNK|pre=ማ>
+499	ላይ	PREP	0	
+499	ነበር	AUX	0	
+499	።	PUNC	0	
+500	ሁለተኛው	NUMOR	0	
+500	የጥናት	NP	0	
+500	ርእስ	N	0	
+500	ደግሞ	CONJ	0	
+500	የባልንና	NPC	1	<UNK|noun|pre=የ|suf=ና>
+500	የሚስትን	NP	1	<UNK|noun|pre=የ|suf=ን>
+500	ሚና	N	0	
+500	በተመለከተ	VP	0	
+500	ቅዱሳን	ADJ	0	
+500	መጻህፍት	N	0	
+500	ምን	PRON	0	
+500	እንደሚሉ	VP	1	<UNK|verb|pre=እንደ+ሚ|suf=ኡ>
+500	ይገልጻል	V	1	<UNK|verb|pre=ይ|suf=ኣል>
+500	።	PUNC	0	
