@@ -1,0 +1,7 @@
+{
+  "alpha": 0.001,
+  "k": 1,
+  "unk_mode": "single",
+  "normalize": true,
+  "seed": 42
+}

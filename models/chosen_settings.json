@@ -1,0 +1,5 @@
+{
+  "alpha": 0.001,
+  "k": 1,
+  "validation_accuracy": 0.790143
+}
