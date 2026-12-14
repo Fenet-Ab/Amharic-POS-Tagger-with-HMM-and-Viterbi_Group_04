@@ -1,0 +1,106 @@
+cause,source,sent,pos,word,gold,pred,evidence,sentence
+1 ambiguous word,WIC test,264,2,ናቸው,AUX,V,"training tags: AUX 62, V 31, N 1",የተሾሙት የሚከተሉት [[ናቸው]] ።
+1 ambiguous word,WIC test,11,2,የተመሰረተ,VP,VREL,"training tags: VREL 9, VP 6",በፍላጎት ላይ [[የተመሰረተ]] ሰፈራ እንደሚያስፈልግ ተጠቆመ ።
+1 ambiguous word,WIC test,202,0,ዩኒሴፍ,N,NP,"training tags: N 7, NP 2",[[ዩኒሴፍ]] በጉምሩክ ለተደረገው ማሻሻያ አድናቆቱን ገለጸ ።
+1 ambiguous word,WIC test,320,0,በደቡብ,N,NP,"training tags: NP 93, ADJP 7, N 2",[[በደቡብ]] ከቱሪዝም ከ7.5 ሚሊየን ብር በላይ ገቢ ተገኘ ።
+1 ambiguous word,WIC test,320,3,ብር,NP,N,"training tags: N 786, V 1",በደቡብ ከቱሪዝም ከ7.5 ሚሊየን [[ብር]] በላይ ገቢ ተገኘ ።
+1 ambiguous word,WIC test,511,4,በነጻ,NP,ADV,"training tags: ADJP 5, NP 4, ADV 3, ADJ 1",ተዘዋዋሪ ችሎቱ አራት ተከሳሾችን [[በነጻ]] አሰናበተ ።
+1 ambiguous word,WIC test,591,4,መመሪያ,VN,N,"training tags: N 45, VN 5",ኦነግ ህዝቡን ለአመእ የሚያነሳሳ [[መመሪያ]] አወጣ ።
+1 ambiguous word,WIC test,120,3,ሚሊየን,N,NUMCR,"training tags: NUMCR 243, N 164",አይ ኤም ኤፍ ለኢትዮጵያ የ30 [[ሚሊየን]] ዶላር ብድር አጸደቀ ።
+1 ambiguous word,WIC test,513,1,የተሰጠው,VP,VREL,"training tags: VREL 12, VP 4",ውሳኔው [[የተሰጠው]] በዳኞች ልዩነትና አብላጫ ድምእ ነው ።
+1 ambiguous word,WIC test,616,3,በላይ,NP,PREP,"training tags: PREP 209, NP 79, N 13, ADJ 9",ኮሚሽኑ ከ3 ሚሊየን ብር [[በላይ]] የእርዳታ ስምምነት ተፈራረመ ።
+1 ambiguous word,WIC test,45,3,በብር,N,NP,"training tags: NP 49, N 10",አንድ የአሜሪካን ዶላር [[በብር]] 8 ነጥብ 5625 ተሸጠ ።
+1 ambiguous word,WIC test,263,5,ምክትል,N,ADJ,"training tags: ADJ 69, N 66, UNC 1",እህፈት ቤቱ እንደገለጸው 27 ሚኒስትር ዴኤታዎችና [[ምክትል]] ሚኒስትሮች ተሹመዋል ።
+1 ambiguous word,WIC test,272,5,ለመገንባት,N,NP,"training tags: NP 15, VP 1",ኢማተልፈ በሻእቢያ ወረራ የወደሙ ተቋማትን [[ለመገንባት]] እንቅስቃሴ ጀመረ ።
+1 ambiguous word,WIC test,272,6,እንቅስቃሴ,V,N,"training tags: N 173, V 2, NP 1",ኢማተልፈ በሻእቢያ ወረራ የወደሙ ተቋማትን ለመገንባት [[እንቅስቃሴ]] ጀመረ ።
+1 ambiguous word,WIC test,305,4,ምርጥ,ADJ,N,"training tags: N 4, ADJ 2",ማእከሉ 31ሺ 130 ኩንታል የበቆሎ [[ምርጥ]] ዘር እያሰራጨ ነው ።
+2 unknown word,WIC test,264,1,የሚከተሉት,VREL,N,never seen in training,የተሾሙት [[የሚከተሉት]] ናቸው ።
+2 unknown word,WIC test,402,1,የእደ ጥበባት,NP,N,never seen in training,በቤንሻንጉል ጉሙዝ [[የእደ ጥበባት]] ማሰልጠኛ ተቋም ተገነባ ።
+2 unknown word,WIC test,503,2,8.5558,NUMCR,NP,"seen 1x in training (<= k=1, mapped to <UNK>)",አንድ ዶላር [[8.5558]] ብር ተሸጠ ።
+2 unknown word,WIC test,20,1,ያስገነባቸውን,VREL,VP,"seen 1x in training (<= k=1, mapped to <UNK>)",ማእከሉ [[ያስገነባቸውን]] 13 ግድቦች ለሀብረተሰቡ አስረከበ ።
+2 unknown word,WIC test,28,0,እነ አቶ,ADJP,NP,"seen 1x in training (<= k=1, mapped to <UNK>)",[[እነ አቶ]] ስዬ አብርሀ የክስ መቃወሚያ አቀረቡ ።
+2 unknown word,WIC test,53,0,ምርጥ ዘር,N,NP,"seen 1x in training (<= k=1, mapped to <UNK>)",[[ምርጥ ዘር]] ድርጅት 205 ሺ 700 ኩንታል እንደሚያቀርብ ገለጸ ።
+2 unknown word,WIC test,53,2,205 ሺ 700,NUMCR,NP,never seen in training,ምርጥ ዘር ድርጅት [[205 ሺ 700]] ኩንታል እንደሚያቀርብ ገለጸ ።
+2 unknown word,WIC test,60,0,6ሺ 389,NUMCR,NP,never seen in training,[[6ሺ 389]] ሶማሌያዊያን ስደተኞች ወደ አገራቸው ተሸኙ ።
+2 unknown word,WIC test,77,3,2.9 ሚሊየን,NUMCR,NP,"seen 1x in training (<= k=1, mapped to <UNK>)",በአፋር ለኢንቨስትመንት የሚውል [[2.9 ሚሊየን]] ሄክታር ተዘጋጀ ።
+2 unknown word,WIC test,202,1,በጉምሩክ,NP,N,"seen 1x in training (<= k=1, mapped to <UNK>)",ዩኒሴፍ [[በጉምሩክ]] ለተደረገው ማሻሻያ አድናቆቱን ገለጸ ።
+2 unknown word,WIC test,202,2,ለተደረገው,VP,NP,"seen 1x in training (<= k=1, mapped to <UNK>)",ዩኒሴፍ በጉምሩክ [[ለተደረገው]] ማሻሻያ አድናቆቱን ገለጸ ።
+2 unknown word,WIC test,202,4,አድናቆቱን,N,VP,never seen in training,ዩኒሴፍ በጉምሩክ ለተደረገው ማሻሻያ [[አድናቆቱን]] ገለጸ ።
+2 unknown word,WIC test,277,1,የ7.7 ሚሊየን,NUMP,NP,never seen in training,ኮሚሽኑ [[የ7.7 ሚሊየን]] ብር የእርዳታ ስምምነት ተፈራረመ ።
+2 unknown word,WIC test,320,2,ከ7.5 ሚሊየን,NUMP,N,never seen in training,በደቡብ ከቱሪዝም [[ከ7.5 ሚሊየን]] ብር በላይ ገቢ ተገኘ ።
+2 unknown word,WIC test,320,4,በላይ ገቢ,N,VP,never seen in training,በደቡብ ከቱሪዝም ከ7.5 ሚሊየን ብር [[በላይ ገቢ]] ተገኘ ።
+3 domain shift (GPAC),GPAC,10,0,ምክንያቱም,CONJ,NP,unknown to the model (not in WIC training vocabulary),[[ምክንያቱም]] ፤ እኔም እሱም የፈጣሪ ፍጡሮች ነን ።
+3 domain shift (GPAC),GPAC,10,2,እኔም,PRONC,NPC,unknown to the model (not in WIC training vocabulary),ምክንያቱም ፤ [[እኔም]] እሱም የፈጣሪ ፍጡሮች ነን ።
+3 domain shift (GPAC),GPAC,10,3,እሱም,PRONC,NP,unknown to the model (not in WIC training vocabulary),ምክንያቱም ፤ እኔም [[እሱም]] የፈጣሪ ፍጡሮች ነን ።
+3 domain shift (GPAC),GPAC,10,4,የፈጣሪ,NP,N,unknown to the model (not in WIC training vocabulary),ምክንያቱም ፤ እኔም እሱም [[የፈጣሪ]] ፍጡሮች ነን ።
+3 domain shift (GPAC),GPAC,10,5,ፍጡሮች,N,VP,unknown to the model (not in WIC training vocabulary),ምክንያቱም ፤ እኔም እሱም የፈጣሪ [[ፍጡሮች]] ነን ።
+3 domain shift (GPAC),GPAC,10,6,ነን,AUX,V,unknown to the model (not in WIC training vocabulary),ምክንያቱም ፤ እኔም እሱም የፈጣሪ ፍጡሮች [[ነን]] ።
+3 domain shift (GPAC),GPAC,237,0,ከ1933,NUMP,NP,unknown to the model (not in WIC training vocabulary),[[ከ1933]] አንስቶ በጀርመን የያህዌ ምስክሮች እንቅስቃሴ ታገደ ።
+3 domain shift (GPAC),GPAC,237,3,የያህዌ,NP,N,unknown to the model (not in WIC training vocabulary),ከ1933 አንስቶ በጀርመን [[የያህዌ]] ምስክሮች እንቅስቃሴ ታገደ ።
+3 domain shift (GPAC),GPAC,237,4,ምስክሮች,N,NP,unknown to the model (not in WIC training vocabulary),ከ1933 አንስቶ በጀርመን የያህዌ [[ምስክሮች]] እንቅስቃሴ ታገደ ።
+3 domain shift (GPAC),GPAC,357,1,ደግሞ,CONJ,ADV,"known word, training tags: {'CONJ': 59, 'PREP': 31, 'ADV': 22}",ይህ [[ደግሞ]] በጀርባ አካባቢ የሚገኙ ጡንቻዎችና ነርቮች እንዲኮማተሩ ያደርጋል ።
+3 domain shift (GPAC),GPAC,357,5,ጡንቻዎችና,NC,NP,unknown to the model (not in WIC training vocabulary),ይህ ደግሞ በጀርባ አካባቢ የሚገኙ [[ጡንቻዎችና]] ነርቮች እንዲኮማተሩ ያደርጋል ።
+3 domain shift (GPAC),GPAC,222,2,እንደተሞላ,VP,NP,unknown to the model (not in WIC training vocabulary),በፍቅር ስሜት [[እንደተሞላ]] እመር ብሎ ጓደኞቹን ጥብቅ አድርጎ በማቀፍ ሳማቸው ።
+3 domain shift (GPAC),GPAC,222,3,እመር,ADV,N,unknown to the model (not in WIC training vocabulary),በፍቅር ስሜት እንደተሞላ [[እመር]] ብሎ ጓደኞቹን ጥብቅ አድርጎ በማቀፍ ሳማቸው ።
+3 domain shift (GPAC),GPAC,222,4,ብሎ,V,VP,"known word, training tags: {'V': 7, 'VP': 3, 'AUX': 2}",በፍቅር ስሜት እንደተሞላ እመር [[ብሎ]] ጓደኞቹን ጥብቅ አድርጎ በማቀፍ ሳማቸው ።
+3 domain shift (GPAC),GPAC,222,5,ጓደኞቹን,N,NP,unknown to the model (not in WIC training vocabulary),በፍቅር ስሜት እንደተሞላ እመር ብሎ [[ጓደኞቹን]] ጥብቅ አድርጎ በማቀፍ ሳማቸው ።
+4 rare tag,WIC test,135,6,10,NUMC,NUMCR,gold tag NUMC has 21 training tokens,እንደ ቢሮ ሀላፊው ማብራሪያ እስካሁንም ቢሮው [[10]] ያህል ቅርሶች አሻራቸውን ሳይለቁ ጠግኗል ።
+4 rare tag,WIC test,330,3,18ቱም,NUMC,N,gold tag NUMC has 21 training tokens,በስልጠናው ላይ ከዞኑ [[18ቱም]] ወረዳዎች የተውጣጡ 50 ያህል ሴት የአመራር አባላት መሳተፋቸውን ዋልታ እንፎርሜሽን ማእከል ዘግቧል ።
+4 rare tag,WIC test,612,0,በዚህም,PRONC,PRONPC,gold tag PRONC has 55 training tokens,[[በዚህም]] መንግስታዊና መንግስታዊ ያልሆኑ ድርጅቶች ፣ የምርምር ተቋማት ፣ የግል ባለሀብቶችና ተመራማሪዎች በስፋት ተጠቃሚ መሆናቸውን አመልክተዋል ።
+4 rare tag,WIC test,245,7,ራሳቸውንና,PRONC,NC,gold tag PRONC has 55 training tokens,በመሆኑም በሰንበት ትምህርት ቤት የታቀፉ 1ሺ 160 ወጣቶች [[ራሳቸውንና]] ቤተሰባቸውን ከኤድስ እንዴት መከላከል እንደሚችሉ በስፋት እየተማሩ መሆኑን ተቁመዋል ።
+4 rare tag,WIC test,178,3,ለምስራቅና,ADJPC,VP,gold tag ADJPC has 78 training tokens,ትናንት ብሄራዊ ቡድናችን [[ለምስራቅና]] መካከለኛው አፍሪካ ዋንጫ የኬንያ ብሄራዊ ቡድንን 2 ለ 1 በማሸነፍ የድል ባለቤት መሆኑ ይታወቃል ።
+4 rare tag,WIC test,179,3,የምስራቅና,ADJPC,NPC,gold tag ADJPC has 78 training tokens,የኢትዮጵያ ብሄራዊ ቡድናችን [[የምስራቅና]] የመካከለኛ አፍሪካ ዋንጫ የወሰደው በሀገር ውስጥ በ1980 አ.ም በተካሄደው ውድድር ዚምባቡዌን አሸንፎ መሆኑ ይታወሳል ።
+4 rare tag,WIC test,451,0,በተመሳሳይም,ADJPC,CONJ,gold tag ADJPC has 78 training tokens,[[በተመሳሳይም]] በቡግና ወረዳ ምንጮችን የማጎልበት ፣ የትምህርት ቤቶችና የእንስሳት ቴና ኬላ ግንባታ ፣ የእርከን ስራ እና የወተት ፍየሎች ስርጭት እንደሚጠቀሱ ገልጸዋል ።
+4 rare tag,WIC test,567,0,በዚህም,PRONPC,PRONP,gold tag PRONPC has 58 training tokens,[[በዚህም]] ምክንያት እጅግ ከፍተኛ ቁጥር ያላቸው ኢትዮጵያዊያን ለፖተንት ብቁ የሆኑ ስራዎች ያሏቸው ቢሆንም ማመልከቻ የሚያቀርቡ ለግልጋሎት ሞዴል ምስክር ወረቀት ነው ብለዋል ።
+4 rare tag,WIC test,741,3,ለአጭርና,ADJPC,VP,gold tag ADJPC has 78 training tokens,የኮንስትራክሽንና ቢዝነስ ባንክ [[ለአጭርና]] ለመካከለኛ ጊዜ የንግድ ስራና ለቤቶችና ህንጻ ስራዎች የረዥም ጊዜ ብድርን ወለድ መጠን ቀደም ሲል ከነበረበት መቀነሱን አስታወቀ ።
+4 rare tag,WIC test,216,14,ለራሱ,PRONC,NP,gold tag PRONC has 55 training tokens,ይሁን እንጂ ለሚቀርቡት አቤቱታዎች መፍትሄ ሊሆን የሚችለው ዴሞክራቲክ በሆነ መልኩ ምርጫው እንዲካሄድ ማድረግና ሀብረተሰቡም [[ለራሱ]] የሚበጁትን እንዲመርጥ እድሉን መስጠት እንደሆነም አመልክተዋል ።
+4 rare tag,WIC test,75,9,በአንዳቸውም,PRONC,NP,gold tag PRONC has 55 training tokens,አደጋው በደረሰበት ወቅት ትምህርት ቤቱ ውስጥ ከነበሩ ህጻናት መካከል [[በአንዳቸውም]] ላይ የሞት አደጋ ባይደርስም በአደጋው የተጎዱትን 14 ሰዎች አስከሬን መለየት እንዳልተቻለ ተቁሟል ።
+4 rare tag,WIC test,382,3,ውስጥም,PREPC,PREP,gold tag PREPC has 3 training tokens,ከተከናወኑት የመንገድ ስራዎች [[ውስጥም]] ከኮሬብ - በሽሎ ድረስ የተሰራው አዲስ የመንገድ ስራ መቅደላን ከደቡብ ጎንደር ዞን ታች ጋይንትና ስማዳ ጋር ለማገናኘት እንደሚያስችል አመልክተዋል ።
+4 rare tag,WIC test,570,8,እንዲሁም,PRONPC,PRONP,gold tag PRONPC has 58 training tokens,በውጭ ሀገር ፖተንት ለተሰጣቸው እና የጥበቃ ጊዜያቸው ያለፈባቸው [[እንዲሁም]] በኢትዮጵያ ፖተንት ላልተሰጣቸው የፈጠራ ስራዎች የአስገቢ ፖተንት እንደሚሰጥ ከቡድን መሪው ማብራሪያ መረዳት ተችሏል ።
+4 rare tag,WIC test,627,18,በራሳቸውና,PRONPC,VP,gold tag PRONPC has 58 training tokens,ተቅላይ ሚኒስትር መለስ ዜናዊ በበኩላቸው አሜሪካ ከደረሰባት አሰቃቂ አደጋ በመእናናት ለአለም ስጋት የሆነውን አሸባሪነት ለመዋጋት በእናት እንደምትቆም ያላቸውን እምነት [[በራሳቸውና]] ህዝባቸው ስም ገልጸዋል ።
+4 rare tag,WIC test,671,16,ለማንኛውም,PRONPC,NPC,gold tag PRONPC has 58 training tokens,በስብሰባው ላይ የተገኙ የከተማው ነዋሪዎች በበኩላቸው ተወላጆቹ የሚያደርጉት የልማት እንቅስቃሴ ለሌላ አካባቢ አራያ መሆኑን ተቁመው ፤ [[ለማንኛውም]] የልማት እንቅስቃሴ ከጎናቸው እንደሚቆሙ ጠቁመዋል ።
+5 first-order limit,WIC test,0,6,5627,NUMCR,VP,"P(NUMCR|NUMCR,N)=0.120 > P(VP|NUMCR,N)=0.083, but P(NUMCR|N)=0.027 <= P(VP|N)=0.115",አንድ የአሜሪካን ዶላር በብር 8 ነጥብ [[5627]] ተሸጠ ።
+5 first-order limit,WIC test,305,6,እያሰራጨ,V,VP,"P(V|ADJ,N)=0.132 > P(VP|ADJ,N)=0.127, but P(V|N)=0.089 <= P(VP|N)=0.115",ማእከሉ 31ሺ 130 ኩንታል የበቆሎ ምርጥ ዘር [[እያሰራጨ]] ነው ።
+5 first-order limit,WIC test,369,5,ከውጭ ሀገር,NP,N,"P(NP|VREL,VN)=0.286 > P(N|VREL,VN)=0.153, but P(NP|VN)=0.163 <= P(N|VN)=0.230",አንትራክስን ከፖስታ ለመመርመር የሚያስችል መሳሪያ [[ከውጭ ሀገር]] ሊገዛ ነው ።
+5 first-order limit,WIC test,666,9,ሊያስገነቡ,V,VP,"P(V|ADJ,N)=0.132 > P(VP|ADJ,N)=0.127, but P(V|N)=0.089 <= P(VP|N)=0.115",በአሜሪካ የሚኖሩ የጎንደር ተወላጆች በጎንደር በ90 ሚሊየን ብር ዘመናዊ ሆስፒታል [[ሊያስገነቡ]] ነው ።
+5 first-order limit,WIC test,150,5,ፍራንክፈርት,N,NP,"P(N|N,PUNC)=0.330 > P(NP|N,PUNC)=0.259, but P(N|PUNC)=0.290 <= P(NP|PUNC)=0.298",የኢትዮጵያ አየር መንገድ ወደ ለንደን ፣ [[ፍራንክፈርት]] ፣ ሮም ፣ ከፖንሀገንና አመስተርዳም ቀጥታ በረራዎችን እንደሚያደርግ ይታወቃል ።
+5 first-order limit,WIC test,150,7,ሮም,N,NP,"P(N|N,PUNC)=0.330 > P(NP|N,PUNC)=0.259, but P(N|PUNC)=0.290 <= P(NP|PUNC)=0.298",የኢትዮጵያ አየር መንገድ ወደ ለንደን ፣ ፍራንክፈርት ፣ [[ሮም]] ፣ ከፖንሀገንና አመስተርዳም ቀጥታ በረራዎችን እንደሚያደርግ ይታወቃል ።
+5 first-order limit,WIC test,545,12,መከራከራቸው,VN,N,"P(VN|V,ADV)=0.067 > P(N|V,ADV)=0.033, but P(VN|ADV)=0.024 <= P(N|ADV)=0.155",የህዝባዊ ወያነ ሀርነት ትግራይ ጠበቆችም በመጀመሪያ ደረጃ ተቃውሞዋቸው ይህንን ነጥብ ጠቅሰው በአንክሮ [[መከራከራቸው]] ተያይዞ ተገልጿል ።
+5 first-order limit,WIC test,323,8,ሲነጻጸር,NP,VP,"P(NP|N,PREP)=0.172 > P(VP|N,PREP)=0.163, but P(NP|PREP)=0.140 <= P(VP|PREP)=0.178",ከዘርፉ የተገኘው ገቢ ካለፈው አመት ተመሳሳይ ወቅት ጋር [[ሲነጻጸር]] በ2 ሚሊየን ብር ብልጫ እንዳለው ሀላፊው ተናግረዋል ።
+5 first-order limit,WIC test,482,9,ስትጫወት,VP,NP,"P(VP|ADJ,N)=0.127 > P(NP|ADJ,N)=0.118, but P(VP|N)=0.115 <= P(NP|N)=0.158",ኢትዮጵያ በብሩንዲ ሰላም እንዲሰፍን ሲደረግ በቆየው ትረት ጉልህ ሚና [[ስትጫወት]] መቆየቷ እንደሚታወስ መግለጫውን ጠቅሶ ዋልታ ኢንፎርሜሽን ማእከል ዘግቧል ።
+5 first-order limit,WIC test,664,9,እየተከሰተ,V,VP,"P(V|ADJ,N)=0.132 > P(VP|ADJ,N)=0.127, but P(V|N)=0.089 <= P(VP|N)=0.115",በመሆኑም በአካባቢው ባለፉት 10 አመታት ኮሌራ በአመት ሁለት ወቅቶች [[እየተከሰተ]] በርካታ ዜጎች ለህልፈት መዳረጋቸውን ሀላፊው አስታውሰዋል ።
+5 first-order limit,WIC test,15,6,ከአርብቶ አደሩ,N,NP,"P(N|N,PUNC)=0.330 > P(NP|N,PUNC)=0.259, but P(N|PUNC)=0.290 <= P(NP|PUNC)=0.298",እንዲሁም መሰረተ ልማት ፣ ማሀበራዊ አገልግሎት ፣ [[ከአርብቶ አደሩ]] ነባራዊና ተጨባጭ ሁኔታ ጋር በመንደፍ የአርብቶ አደሩን ምርታማነትን ማሳደግ እንደሚቻል ጠቁመዋል ።
+5 first-order limit,WIC test,15,11,በመንደፍ,NP,VP,"P(NP|N,PREP)=0.172 > P(VP|N,PREP)=0.163, but P(NP|PREP)=0.140 <= P(VP|PREP)=0.178",እንዲሁም መሰረተ ልማት ፣ ማሀበራዊ አገልግሎት ፣ ከአርብቶ አደሩ ነባራዊና ተጨባጭ ሁኔታ ጋር [[በመንደፍ]] የአርብቶ አደሩን ምርታማነትን ማሳደግ እንደሚቻል ጠቁመዋል ።
+5 first-order limit,WIC test,93,10,የሚበልጥ,ADJ,VREL,"P(ADJ|N,N)=0.051 > P(VREL|N,N)=0.041, but P(ADJ|N)=0.041 <= P(VREL|N)=0.048",በመሆኑም አፍሪካ ፍጆታዋን ለማሟላት ተስኗት ወደውጭ ከምትልከው ሶስት እጥፍ ያህል [[የሚበልጥ]] የእንስሳት ውጤቶችን ለማስገባት መገደዷን አምባሳደሩ ጠቁመዋል ።
+5 first-order limit,WIC test,191,5,ጂቲዜድ,N,NP,"P(N|N,PUNC)=0.330 > P(NP|N,PUNC)=0.259, but P(N|PUNC)=0.290 <= P(NP|PUNC)=0.298",የጀርመን ቴክኒክ ትብብር ድርጅት / [[ጂቲዜድ]] / በጅጅጋ ከተማ በ3 ሚሊየን ብር 34 መኖሪያ ቤቶችን በመገንባት ላይ መሆኑን አስታወቀ ።
+5 first-order limit,WIC test,200,8,ለመገኘት,NP,VP,"P(NP|N,PREP)=0.172 > P(VP|N,PREP)=0.163, but P(NP|PREP)=0.140 <= P(VP|PREP)=0.178",በአካባቢው ተወላጆች ለሚካሄደው የልማት ውይይትና ልዩልዩ ውድድሮች ላይ [[ለመገኘት]] በተለያዩ ተወላጆቹ ወደ ጎንደር መግባት መጀመራቸውን አቶ ፋሲል አመልክተዋል ።
+6 tokenization,WIC test,402,1,የእደ ጥበባት,NP,N,"multi-word token, 0x in training",በቤንሻንጉል ጉሙዝ [[የእደ ጥበባት]] ማሰልጠኛ ተቋም ተገነባ ።
+6 tokenization,WIC test,28,0,እነ አቶ,ADJP,NP,"multi-word token, 1x in training",[[እነ አቶ]] ስዬ አብርሀ የክስ መቃወሚያ አቀረቡ ።
+6 tokenization,WIC test,53,0,ምርጥ ዘር,N,NP,"multi-word token, 1x in training",[[ምርጥ ዘር]] ድርጅት 205 ሺ 700 ኩንታል እንደሚያቀርብ ገለጸ ።
+6 tokenization,WIC test,53,2,205 ሺ 700,NUMCR,NP,"multi-word token, 0x in training",ምርጥ ዘር ድርጅት [[205 ሺ 700]] ኩንታል እንደሚያቀርብ ገለጸ ።
+6 tokenization,WIC test,60,0,6ሺ 389,NUMCR,NP,"multi-word token, 0x in training",[[6ሺ 389]] ሶማሌያዊያን ስደተኞች ወደ አገራቸው ተሸኙ ።
+6 tokenization,WIC test,77,3,2.9 ሚሊየን,NUMCR,NP,"multi-word token, 1x in training",በአፋር ለኢንቨስትመንት የሚውል [[2.9 ሚሊየን]] ሄክታር ተዘጋጀ ።
+6 tokenization,WIC test,277,1,የ7.7 ሚሊየን,NUMP,NP,"multi-word token, 0x in training",ኮሚሽኑ [[የ7.7 ሚሊየን]] ብር የእርዳታ ስምምነት ተፈራረመ ።
+6 tokenization,WIC test,320,2,ከ7.5 ሚሊየን,NUMP,N,"multi-word token, 0x in training",በደቡብ ከቱሪዝም [[ከ7.5 ሚሊየን]] ብር በላይ ገቢ ተገኘ ።
+6 tokenization,WIC test,320,4,በላይ ገቢ,N,VP,"multi-word token, 0x in training",በደቡብ ከቱሪዝም ከ7.5 ሚሊየን ብር [[በላይ ገቢ]] ተገኘ ።
+6 tokenization,WIC test,447,1,የ7 ሚሊየን,NUMP,NP,"multi-word token, 0x in training",ኮሚሽኑ [[የ7 ሚሊየን]] ብር የፕሮጀክት ስምምነት ተፈራረመ ።
+6 tokenization,WIC test,120,0,አይ ኤም ኤፍ,N,NP,"multi-word token, 0x in training",[[አይ ኤም ኤፍ]] ለኢትዮጵያ የ30 ሚሊየን ዶላር ብድር አጸደቀ ።
+6 tokenization,WIC test,299,2,8.3 ሚሊየን,NUMCR,NP,"multi-word token, 0x in training",ተቋሙ ካበደረው [[8.3 ሚሊየን]] ብር 73 በመቶው ተመለሰ ።
+6 tokenization,WIC test,616,1,ከ3 ሚሊየን,NUMP,NP,"multi-word token, 0x in training",ኮሚሽኑ [[ከ3 ሚሊየን]] ብር በላይ የእርዳታ ስምምነት ተፈራረመ ።
+6 tokenization,WIC test,305,1,31ሺ 130,NUMCR,NP,"multi-word token, 0x in training",ማእከሉ [[31ሺ 130]] ኩንታል የበቆሎ ምርጥ ዘር እያሰራጨ ነው ።
+6 tokenization,WIC test,369,5,ከውጭ ሀገር,NP,N,"multi-word token, 0x in training",አንትራክስን ከፖስታ ለመመርመር የሚያስችል መሳሪያ [[ከውጭ ሀገር]] ሊገዛ ነው ።
+7 smoothing,WIC test,202,4,አድናቆቱን,N,VP,"correct with alpha=[1.0], wrong with alpha=0.001",ዩኒሴፍ በጉምሩክ ለተደረገው ማሻሻያ [[አድናቆቱን]] ገለጸ ።
+7 smoothing,WIC test,320,4,በላይ ገቢ,N,VP,"correct with alpha=[1.0], wrong with alpha=0.001",በደቡብ ከቱሪዝም ከ7.5 ሚሊየን ብር [[በላይ ገቢ]] ተገኘ ።
+7 smoothing,WIC test,511,4,በነጻ,NP,ADV,"correct with alpha=[1.0], wrong with alpha=0.001",ተዘዋዋሪ ችሎቱ አራት ተከሳሾችን [[በነጻ]] አሰናበተ ።
+7 smoothing,WIC test,115,3,ባልደረቦች,N,VP,"correct with alpha=[1.0], wrong with alpha=0.001",ከቪየና የኢትዮጵያ አምባሲ [[ባልደረቦች]] የገንዘብ ኢርዳታ ተለገሰ ።
+7 smoothing,WIC test,299,6,ተመለሰ,V,N,"correct with alpha=[1.0], wrong with alpha=0.001",ተቋሙ ካበደረው 8.3 ሚሊየን ብር 73 በመቶው [[ተመለሰ]] ።
+7 smoothing,WIC test,71,2,ሚሳይል,N,VP,"correct with alpha=[1.0], wrong with alpha=0.001",አሮጌ ጸረ-አውሮፕላን [[ሚሳይል]] በሞቃዲሾ ፈንድቶ 14 ሰዎች ሞቱ ።
+7 smoothing,WIC test,263,5,ምክትል,N,ADJ,"correct with alpha=[1.0], wrong with alpha=0.001",እህፈት ቤቱ እንደገለጸው 27 ሚኒስትር ዴኤታዎችና [[ምክትል]] ሚኒስትሮች ተሹመዋል ።
+7 smoothing,WIC test,247,2,ማንነቱን,N,VP,"correct with alpha=[1.0], wrong with alpha=0.001",የስልጤ ብሄረሰብ [[ማንነቱን]] ለማስከበር ያደረገውን ትግል በልማቱም እንዲደግም ተጠየቀ ።
+7 smoothing,WIC test,539,8,ሆነ,V,AUX,"correct with alpha=[1.0], wrong with alpha=0.001",እነ አቶ ተወልደ ወልደማርያም ህወሀት ላይ ያቀረቡት ክስ ውድቅ [[ሆነ]] ።
+7 smoothing,WIC test,3,4,ፍርሀት,N,NP,"correct with alpha=[1.0], wrong with alpha=0.001",""" ሻእቢያ ህዝቡን በጭንቀትና [[ፍርሀት]] ውስጥ ከቷል "" አርትራዊ ምሁር ።"
+7 smoothing,WIC test,725,8,ማብራሪያ,N,VN,"correct with alpha=[1.0], wrong with alpha=0.001",የኢትዮ-ኤርትራን የድንበር ክርክር ሂደት በተመለከተ ለከፍተኛ የመንግስት ባለስልጣናት [[ማብራሪያ]] ተሰጠ ።
+7 smoothing,WIC test,734,6,የመፍጠር,NP,VREL,"correct with alpha=[1.0], wrong with alpha=0.001",የትራኮማ በሽታን ለመከላከል መገናኛ ብዙሀን ግንዛቤ [[የመፍጠር]] ሀላፊነት እንዳለባቸው ተጠቆመ ።
+7 smoothing,WIC test,158,10,ስዩም መስፍን,N,VP,"correct with alpha=[1.0], wrong with alpha=0.001",ኢትዮጵያ ግልእነትና ተጠያቂነት ያለበት ስራት ለማስፈን ቆርጣ መነሳቷን ውጭጉዳይ ሚኒስትሩ [[ስዩም መስፍን]] ገለጹ ።
+7 smoothing,WIC test,197,9,አጠናክረው,V,ADV,"correct with alpha=[0.1], wrong with alpha=0.001",በአሜሪካን የሚኖሩ የጎንደር አካባቢ ተወላጆች ለአካባቢያቸው ልማት የሚያደርጉትን እንቅስቃሴ [[አጠናክረው]] እንደሚቀጥሉ ገለጹ ።
+7 smoothing,WIC test,57,5,ምርጥ ዘር,N,VP,"correct with alpha=[1.0], wrong with alpha=0.001",በመሆኑም በተያዘው አመት 205 ሺ 700 ኩንታል [[ምርጥ ዘር]] በሁሉም ክልሎች ለሚገኙ አርሶ አደሮች ለማቅረብ ማቀዱን ጠቁመዋል ።

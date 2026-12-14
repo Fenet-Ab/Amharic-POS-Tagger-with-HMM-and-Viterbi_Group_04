@@ -1,0 +1,21 @@
+Preprocessing log for wic.vert.gz  (seed=42, normalize=True)
+
+    1065  articles
+       2  encoding: broken quote character repaired to '"'
+       8  encoding: line with invalid UTF-8 bytes
+       0  fix 1: sentence closed by markup, not by ።
+      15  fix 2: junk page-counter line dropped
+       1  fix 3: missing tag on '።' set to PUNC
+       1  fix 4: '።' tagged CONJ re-tagged PUNC
+       1  fix 4: '።' tagged NUMC re-tagged PUNC
+       3  fix 4: '።' tagged V re-tagged PUNC
+      31  fix 5: blank token dropped
+      55  fix 6: PUNC token containing Amharic letters (sentence dropped)
+      54  fix 6: sentences dropped
+    1577  fix 6: tokens dropped with them
+     138  fix 7: punctuation split off a word
+    5400  fix 8: multi-word token kept as one token
+  204821  lines read
+    2633  normalization: token spelling changed
+       0  orphan punctuation attached to previous sentence
+       0  other malformed line dropped

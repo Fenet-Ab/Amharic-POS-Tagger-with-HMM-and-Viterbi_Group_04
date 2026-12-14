@@ -1,0 +1,8 @@
+cause,errors_flagged,share_of_wic_test_errors
+1 ambiguous word,1378,0.3356
+2 unknown word,2537,0.6179
+3 domain shift (GPAC),111,
+4 rare tag,39,0.0095
+5 first-order limit,165,0.0402
+6 tokenization,222,0.0541
+7 smoothing,497,0.121

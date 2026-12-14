@@ -1,0 +1,3 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,known_word_accuracy,unknown_word_accuracy
+HMM + Viterbi,0.7965,0.6109,0.5162,0.5497,0.7987,0.7965,0.793,0.9048,0.3136
+Most-frequent-tag baseline,0.8183,0.7068,0.5348,0.5818,0.8227,0.8183,0.8103,0.9107,0.4061

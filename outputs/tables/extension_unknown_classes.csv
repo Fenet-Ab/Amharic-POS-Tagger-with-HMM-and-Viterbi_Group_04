@@ -1,0 +1,1030 @@
+class,training_tokens,top_tags
+<UNK>,2056,"N 1140, V 313, VP 239"
+<UNK|adjective>,4,"N 3, ADJ 1"
+<UNK|adjective|pre=ለ>,9,"ADJP 7, NP 2"
+<UNK|adjective|pre=ለ|suf=ም>,1,ADJPC 1
+<UNK|adjective|pre=ለ|suf=ና>,1,ADJPC 1
+<UNK|adjective|pre=ለ|suf=ኡ>,1,NP 1
+<UNK|adjective|pre=ለ|suf=ኦች>,1,NP 1
+<UNK|adjective|pre=ለ|suf=ው>,2,"NUMP 1, NP 1"
+<UNK|adjective|pre=ስለ>,1,ADJP 1
+<UNK|adjective|pre=ስለ|suf=ቸው>,1,V 1
+<UNK|adjective|pre=በ>,11,"ADJP 9, NP 1, VP 1"
+<UNK|adjective|pre=በ|suf=ም>,2,"ADJP 1, PRONP 1"
+<UNK|adjective|pre=በ|suf=ና>,5,"ADJPC 3, NPC 1, UNC 1"
+<UNK|adjective|pre=በ|suf=ኡ>,1,ADJP 1
+<UNK|adjective|pre=በ|suf=ው>,2,"ADJP 1, NP 1"
+<UNK|adjective|pre=እስከ|suf=ኡ>,1,ADV 1
+<UNK|adjective|pre=እንደ|suf=ቸው>,1,VP 1
+<UNK|adjective|pre=ከ>,9,"ADJP 7, NP 1, NUMP 1"
+<UNK|adjective|pre=ከ|suf=ም>,1,PRONP 1
+<UNK|adjective|pre=ከ|suf=ቸው>,1,VP 1
+<UNK|adjective|pre=ከ|suf=ና>,1,NP 1
+<UNK|adjective|pre=ከ|suf=ኡ>,4,"NP 3, PRONP 1"
+<UNK|adjective|pre=ከ|suf=ው>,3,"ADJP 2, NP 1"
+<UNK|adjective|pre=የ>,10,"NP 4, ADJP 3, ADJ 2"
+<UNK|adjective|pre=የ|suf=ና>,6,"ADJPC 2, ADJP 2, NPC 1"
+<UNK|adjective|pre=የ|suf=ን>,7,"ADJP 3, NP 1, PRONP 1"
+<UNK|adjective|pre=የ|suf=ኡ>,1,VP 1
+<UNK|adjective|pre=የ|suf=ው>,1,NUMP 1
+<UNK|adjective|suf=ም>,1,ADJ 1
+<UNK|adjective|suf=ቸው>,1,N 1
+<UNK|adjective|suf=ና>,20,"ADJC 12, NC 4, ADJ 3"
+<UNK|adjective|suf=ን>,2,ADJ 2
+<UNK|adjective|suf=ኡ>,4,"ADJ 2, N 2"
+<UNK|adjective|suf=ኦች>,1,N 1
+<UNK|adjective|suf=ዋ>,1,ADJ 1
+<UNK|adjective|suf=ው>,3,"ADJ 2, NUMOR 1"
+<UNK|adjective|suf=ዎች>,1,N 1
+<UNK|adverb>,2,"VP 1, PRON 1"
+<UNK|adverb|pre=ለ>,1,ADJP 1
+<UNK|adverb|pre=ለ|suf=ኡ>,1,NP 1
+<UNK|adverb|pre=ለ|suf=ዋ>,1,NP 1
+<UNK|adverb|pre=ለ|suf=ው>,1,ADV 1
+<UNK|adverb|pre=በ+እንደ>,1,PRON 1
+<UNK|adverb|pre=በ>,1,PRONP 1
+<UNK|adverb|pre=በ|suf=ም>,2,"NP 1, PRON 1"
+<UNK|adverb|pre=በ|suf=ኡ>,1,NP 1
+<UNK|adverb|pre=በ|suf=ው>,1,ADJP 1
+<UNK|adverb|pre=እስከ>,1,ADV 1
+<UNK|adverb|pre=እስከ|suf=ም>,1,NPC 1
+<UNK|adverb|pre=እንደ+ከ>,1,ADJP 1
+<UNK|adverb|pre=እንደ|suf=ም>,1,PRONP 1
+<UNK|adverb|pre=ከ>,2,NP 2
+<UNK|adverb|pre=ከ|suf=ችን>,1,NP 1
+<UNK|adverb|pre=ከ|suf=ና>,1,NP 1
+<UNK|adverb|pre=ከ|suf=ን>,1,PRONP 1
+<UNK|adverb|pre=ከ|suf=ኡ>,2,NP 2
+<UNK|adverb|pre=ከ|suf=ው>,1,NP 1
+<UNK|adverb|pre=ወደ|suf=ው>,1,PRON 1
+<UNK|adverb|pre=የ+እስከ|suf=ኡ>,1,NP 1
+<UNK|adverb|pre=የ>,1,NP 1
+<UNK|adverb|pre=የ|suf=ን>,3,"NP 2, PRONP 1"
+<UNK|adverb|pre=የ|suf=ኡ>,2,NP 2
+<UNK|adverb|suf=ም>,1,ADV 1
+<UNK|adverb|suf=ና>,1,NC 1
+<UNK|adverb|suf=ን>,1,ADV 1
+<UNK|adverb|suf=ኡ>,3,"ADV 1, N 1, VP 1"
+<UNK|adverb|suf=ው>,1,N 1
+<UNK|conjunction>,1,UNC 1
+<UNK|conjunction|pre=ከ>,1,PRONP 1
+<UNK|mw>,1015,"N 425, NP 291, NC 79"
+<UNK|noun>,85,"N 67, VN 13, ADJ 3"
+<UNK|noun|pre=ለ+የ>,3,NP 3
+<UNK|noun|pre=ለ+የ|suf=ና>,1,NPC 1
+<UNK|noun|pre=ለ+የ|suf=ኡ>,4,"NP 3, VP 1"
+<UNK|noun|pre=ለ+የ|suf=ኦች>,1,NP 1
+<UNK|noun|pre=ለ+የ|suf=ዎች>,1,NP 1
+<UNK|noun|pre=ለ>,78,"NP 72, N 3, VP 2"
+<UNK|noun|pre=ለ|suf=ም>,19,"NPC 11, NP 5, NC 2"
+<UNK|noun|pre=ለ|suf=ቸው>,1,VP 1
+<UNK|noun|pre=ለ|suf=ና>,44,"NPC 35, NP 3, NC 2"
+<UNK|noun|pre=ለ|suf=ን>,1,N 1
+<UNK|noun|pre=ለ|suf=ኡ>,46,"NP 41, ADJP 1, NC 1"
+<UNK|noun|pre=ለ|suf=ኣማ>,1,ADJP 1
+<UNK|noun|pre=ለ|suf=ኣት>,2,NP 2
+<UNK|noun|pre=ለ|suf=ኣቸው>,8,NP 8
+<UNK|noun|pre=ለ|suf=ኤ>,2,NP 2
+<UNK|noun|pre=ለ|suf=ኦች>,12,NP 12
+<UNK|noun|pre=ለ|suf=ኧ>,1,ADJP 1
+<UNK|noun|pre=ለ|suf=ዋ>,1,NP 1
+<UNK|noun|pre=ለ|suf=ው>,18,"NP 17, V 1"
+<UNK|noun|pre=ለ|suf=ዎች>,5,NP 5
+<UNK|noun|pre=ስለ>,14,"NP 12, VP 2"
+<UNK|noun|pre=ስለ|suf=ም>,2,"NP 1, NPC 1"
+<UNK|noun|pre=ስለ|suf=ና>,4,"NPC 3, VPC 1"
+<UNK|noun|pre=ስለ|suf=ኡ>,5,"NP 4, VP 1"
+<UNK|noun|pre=ስለ|suf=ኣቸው>,4,NP 4
+<UNK|noun|pre=ስለ|suf=ኣችን>,1,NP 1
+<UNK|noun|pre=ስለ|suf=ኦች>,2,NP 2
+<UNK|noun|pre=ስለ|suf=ዋ>,1,NP 1
+<UNK|noun|pre=ስለ|suf=ው>,3,NP 3
+<UNK|noun|pre=ስለ|suf=ዎች>,1,NP 1
+<UNK|noun|pre=በ+ለ|suf=ኣቸው>,1,NP 1
+<UNK|noun|pre=በ+በ>,1,NPC 1
+<UNK|noun|pre=በ>,116,"NP 104, VP 7, N 3"
+<UNK|noun|pre=በ|suf=ህ>,1,NP 1
+<UNK|noun|pre=በ|suf=ም>,34,"NPC 16, NP 15, VP 2"
+<UNK|noun|pre=በ|suf=ሽ>,1,NP 1
+<UNK|noun|pre=በ|suf=ቸው>,2,NP 2
+<UNK|noun|pre=በ|suf=ችን>,2,NP 2
+<UNK|noun|pre=በ|suf=ና>,84,"NPC 77, NP 3, NC 2"
+<UNK|noun|pre=በ|suf=ን>,2,NP 2
+<UNK|noun|pre=በ|suf=ኡ>,52,"NP 48, N 2, VP 2"
+<UNK|noun|pre=በ|suf=ኣት>,2,NP 2
+<UNK|noun|pre=በ|suf=ኣቸው>,21,"NP 18, VP 2, V 1"
+<UNK|noun|pre=በ|suf=ኣችን>,1,NP 1
+<UNK|noun|pre=በ|suf=ኦች>,13,NP 13
+<UNK|noun|pre=በ|suf=ዋ>,6,NP 6
+<UNK|noun|pre=በ|suf=ው>,20,NP 20
+<UNK|noun|pre=በ|suf=ዎች>,6,NP 6
+<UNK|noun|pre=በየ>,6,"NP 4, ADV 1, NPC 1"
+<UNK|noun|pre=በየ|suf=ና>,1,NPC 1
+<UNK|noun|pre=በየ|suf=ኡ>,11,"NP 10, VP 1"
+<UNK|noun|pre=በየ|suf=ኣቸው>,1,NP 1
+<UNK|noun|pre=በየ|suf=ኦች>,1,NP 1
+<UNK|noun|pre=በየ|suf=ው>,2,NP 2
+<UNK|noun|pre=በየ|suf=ዎች>,1,NP 1
+<UNK|noun|pre=እስከ>,1,NP 1
+<UNK|noun|pre=እንደ+የ|suf=ቸው>,1,NP 1
+<UNK|noun|pre=እንደ+የ|suf=ኣቸው>,1,NP 1
+<UNK|noun|pre=እንደ+የ|suf=ኦች>,1,NP 1
+<UNK|noun|pre=እንደ+የ|suf=ው>,2,NP 2
+<UNK|noun|pre=እንደ>,5,"NP 3, VP 2"
+<UNK|noun|pre=እንደ|suf=ኡ>,1,VREL 1
+<UNK|noun|pre=እንደ|suf=ኤ>,1,NP 1
+<UNK|noun|pre=እንደ|suf=ው>,1,NP 1
+<UNK|noun|pre=ከ+የ>,1,NP 1
+<UNK|noun|pre=ከ+የ|suf=ና>,1,NPC 1
+<UNK|noun|pre=ከ+የ|suf=ኡ>,3,NP 3
+<UNK|noun|pre=ከ+የ|suf=ኦች>,1,NP 1
+<UNK|noun|pre=ከ+የ|suf=ው>,1,NP 1
+<UNK|noun|pre=ከ>,94,"NP 86, ADJP 2, N 2"
+<UNK|noun|pre=ከ|suf=ም>,10,"NPC 8, NP 2"
+<UNK|noun|pre=ከ|suf=ቸው>,1,NP 1
+<UNK|noun|pre=ከ|suf=ና>,26,"NPC 22, NP 3, N 1"
+<UNK|noun|pre=ከ|suf=ን>,1,NP 1
+<UNK|noun|pre=ከ|suf=ኡ>,36,"NP 31, VP 2, N 1"
+<UNK|noun|pre=ከ|suf=ኣት>,2,NP 2
+<UNK|noun|pre=ከ|suf=ኣቸው>,14,"NP 12, PRONP 1, VP 1"
+<UNK|noun|pre=ከ|suf=ኤ>,1,NP 1
+<UNK|noun|pre=ከ|suf=ኦች>,7,NP 7
+<UNK|noun|pre=ከ|suf=ዋ>,4,"NP 3, PRONP 1"
+<UNK|noun|pre=ከ|suf=ው>,20,"NP 19, ADJP 1"
+<UNK|noun|pre=ከ|suf=ዎች>,3,NP 3
+<UNK|noun|pre=ወደ+የ>,1,NP 1
+<UNK|noun|pre=ወደ+የ|suf=ኡ>,1,NP 1
+<UNK|noun|pre=ወደ>,2,NP 2
+<UNK|noun|pre=ወደ|suf=ኡ>,2,"NP 1, PRONP 1"
+<UNK|noun|pre=የ+እንደ|suf=ና>,1,NPC 1
+<UNK|noun|pre=የ+የ>,1,NP 1
+<UNK|noun|pre=የ+የ|suf=ና>,1,NPC 1
+<UNK|noun|pre=የ+የ|suf=ን>,4,NP 4
+<UNK|noun|pre=የ+የ|suf=ኡ>,3,NP 3
+<UNK|noun|pre=የ+የ|suf=ኣቸው>,1,N 1
+<UNK|noun|pre=የ+የ|suf=ው>,2,NP 2
+<UNK|noun|pre=የ>,92,"NP 85, VP 3, VREL 2"
+<UNK|noun|pre=የ|suf=ም>,7,"NPC 5, NC 1, NP 1"
+<UNK|noun|pre=የ|suf=ና>,86,"NPC 73, NP 6, ADJPC 2"
+<UNK|noun|pre=የ|suf=ን>,84,"NP 78, VREL 4, VP 1"
+<UNK|noun|pre=የ|suf=ኡ>,48,"NP 42, ADJP 2, ADJ 1"
+<UNK|noun|pre=የ|suf=ኣት>,3,NP 3
+<UNK|noun|pre=የ|suf=ኣቸው>,3,NP 3
+<UNK|noun|pre=የ|suf=ኤ>,1,NP 1
+<UNK|noun|pre=የ|suf=ኦች>,6,NP 6
+<UNK|noun|pre=የ|suf=ኧ>,2,NP 2
+<UNK|noun|pre=የ|suf=ዋ>,2,NP 2
+<UNK|noun|pre=የ|suf=ው>,20,"NP 18, N 1, VREL 1"
+<UNK|noun|pre=የ|suf=ዎች>,13,NP 13
+<UNK|noun|pre=የ|suf=ያችን>,1,NP 1
+<UNK|noun|suf=ማ>,4,"ADJ 2, N 2"
+<UNK|noun|suf=ም>,165,"NC 93, N 61, VN 6"
+<UNK|noun|suf=ሽ>,2,N 2
+<UNK|noun|suf=ቸው>,9,"N 8, VN 1"
+<UNK|noun|suf=ችን>,2,N 2
+<UNK|noun|suf=ና>,256,"NC 241, N 7, NPC 4"
+<UNK|noun|suf=ን>,330,"N 295, VN 20, VP 8"
+<UNK|noun|suf=ኡ>,78,"N 62, VN 10, NP 2"
+<UNK|noun|suf=ኣማ>,2,ADJ 2
+<UNK|noun|suf=ኣት>,3,N 3
+<UNK|noun|suf=ኣቸው>,53,"N 40, VN 11, VP 1"
+<UNK|noun|suf=ኣችን>,5,"N 4, VN 1"
+<UNK|noun|suf=ኤ>,7,N 7
+<UNK|noun|suf=ኦች>,39,N 39
+<UNK|noun|suf=ኧ>,2,N 2
+<UNK|noun|suf=ዋ>,10,"N 9, VN 1"
+<UNK|noun|suf=ው>,24,"N 21, VN 2, ADJ 1"
+<UNK|noun|suf=ዎች>,20,"N 17, VN 2, NP 1"
+<UNK|noun|suf=ዬ>,4,N 4
+<UNK|num>,1205,"NUMCR 698, NUMP 442, NUMOR 16"
+<UNK|other>,4,"PRON 3, V 1"
+<UNK|other|pre=ለ>,2,"ADV 1, PRONP 1"
+<UNK|other|pre=ለ|suf=ም>,1,PRONP 1
+<UNK|other|pre=ለ|suf=ና>,1,NUMP 1
+<UNK|other|pre=ለ|suf=ኡ>,2,"NUMP 1, PRONP 1"
+<UNK|other|pre=ስለ>,1,PRONP 1
+<UNK|other|pre=በ>,6,"PRONP 3, ADV 1, NUMP 1"
+<UNK|other|pre=በ|suf=ም>,3,"NUMC 1, NUMPC 1, PRONP 1"
+<UNK|other|pre=በ|suf=ና>,4,"NP 1, NPC 1, NC 1"
+<UNK|other|pre=በ|suf=ኡ>,6,"NUMP 2, PRONP 2, PRON 1"
+<UNK|other|pre=በ|suf=ኤ>,1,NP 1
+<UNK|other|pre=በየ>,1,NUMP 1
+<UNK|other|pre=ከ>,5,"PRONP 4, NP 1"
+<UNK|other|pre=ከ|suf=ም>,3,"ADJP 1, NUMP 1, PRONP 1"
+<UNK|other|pre=ከ|suf=ና>,1,NUMPC 1
+<UNK|other|pre=ከ|suf=ኡ>,3,"PRONP 2, NUMP 1"
+<UNK|other|pre=ወደ>,1,PRONP 1
+<UNK|other|pre=የ>,8,"PRON 4, ADJ 1, N 1"
+<UNK|other|pre=የ|suf=ም>,3,"NUMP 1, NPC 1, PRONP 1"
+<UNK|other|pre=የ|suf=ና>,2,"NPC 1, NUMPC 1"
+<UNK|other|pre=የ|suf=ን>,1,NUMP 1
+<UNK|other|pre=የ|suf=ኡ>,3,NUMP 3
+<UNK|other|suf=ህ>,1,N 1
+<UNK|other|suf=ም>,8,"PRONC 5, ADV 1, PRON 1"
+<UNK|other|suf=ና>,14,"NUMC 3, PRONC 3, VPC 2"
+<UNK|other|suf=ን>,7,"PRON 4, N 2, NUMCR 1"
+<UNK|other|suf=ኡ>,1,NUMCR 1
+<UNK|other|suf=ኣቸው>,1,N 1
+<UNK|other|suf=ኤ>,1,ADV 1
+<UNK|pre=ለ+ል>,2,NP 2
+<UNK|pre=ለ+ሚ>,13,"VP 10, NP 3"
+<UNK|pre=ለ+ሚ|suf=በት>,1,NP 1
+<UNK|pre=ለ+ሚ|suf=ባቸው>,2,VP 2
+<UNK|pre=ለ+ሚ|suf=ት>,2,VP 2
+<UNK|pre=ለ+ሚ|suf=ቸው>,4,VP 4
+<UNK|pre=ለ+ሚ|suf=ና>,2,"VREL 1, VPC 1"
+<UNK|pre=ለ+ሚ|suf=ኩ>,1,NP 1
+<UNK|pre=ለ+ሚ|suf=ው>,7,"VP 5, NP 2"
+<UNK|pre=ለ+ማ>,27,"NP 20, VP 5, UNC 1"
+<UNK|pre=ለ+ማ|suf=ል>,2,"NP 1, VP 1"
+<UNK|pre=ለ+ማ|suf=ም>,13,"NPC 8, NP 4, VP 1"
+<UNK|pre=ለ+ማ|suf=በት>,1,NP 1
+<UNK|pre=ለ+ማ|suf=ባት>,2,NP 2
+<UNK|pre=ለ+ማ|suf=ት>,16,"NP 15, VP 1"
+<UNK|pre=ለ+ማ|suf=ቸው>,1,VP 1
+<UNK|pre=ለ+ማ|suf=ና>,35,"NPC 26, NP 5, VPC 4"
+<UNK|pre=ለ+ማ|suf=ን>,2,NP 2
+<UNK|pre=ለ+ማ|suf=ው>,1,NP 1
+<UNK|pre=ለ+ም>,1,NP 1
+<UNK|pre=ለ+ም|suf=ም>,1,NPC 1
+<UNK|pre=ለ+ም|suf=በት>,1,VREL 1
+<UNK|pre=ለ+ም|suf=ቸው>,2,VP 2
+<UNK|pre=ለ+ም|suf=ው>,2,"V 1, VP 1"
+<UNK|pre=ለ+ስ|suf=ት>,1,NP 1
+<UNK|pre=ለ+ስ|suf=ና>,1,NP 1
+<UNK|pre=ለ+ስ|suf=ን>,1,NP 1
+<UNK|pre=ለ+ቢ>,1,NP 1
+<UNK|pre=ለ+ብ>,2,"ADJ 1, NP 1"
+<UNK|pre=ለ+ብ|suf=ት>,1,NP 1
+<UNK|pre=ለ>,145,"NP 97, ADJP 16, VP 14"
+<UNK|pre=ለ|suf=ል>,9,"NP 6, ADJP 1, V 1"
+<UNK|pre=ለ|suf=ማ>,4,NP 4
+<UNK|pre=ለ|suf=ም>,11,"NP 7, NPC 2, VPC 1"
+<UNK|pre=ለ|suf=ሽ>,2,NP 2
+<UNK|pre=ለ|suf=በት>,1,NP 1
+<UNK|pre=ለ|suf=ባት>,1,ADJP 1
+<UNK|pre=ለ|suf=ታ>,1,NP 1
+<UNK|pre=ለ|suf=ት>,40,"NP 28, VP 7, N 2"
+<UNK|pre=ለ|suf=ቸው>,9,"VP 4, NP 3, V 1"
+<UNK|pre=ለ|suf=ች>,12,"NP 11, V 1"
+<UNK|pre=ለ|suf=ና>,43,"NPC 30, VPC 6, NP 5"
+<UNK|pre=ለ|suf=ን>,10,"NP 7, N 3"
+<UNK|pre=ለ|suf=ኝ>,3,"NP 2, ADJP 1"
+<UNK|pre=ለ|suf=ክ>,1,NP 1
+<UNK|pre=ለ|suf=ዋ>,1,NP 1
+<UNK|pre=ለ|suf=ው>,18,"VP 7, NP 6, ADV 1"
+<UNK|pre=ለ|suf=ዎች>,8,NP 8
+<UNK|pre=ለ|suf=ያት>,1,NP 1
+<UNK|pre=ሊ>,73,"VP 47, V 15, N 9"
+<UNK|pre=ሊ|suf=ል>,4,VP 4
+<UNK|pre=ሊ|suf=ም>,1,VP 1
+<UNK|pre=ሊ|suf=በት>,3,VP 3
+<UNK|pre=ሊ|suf=ባቸው>,1,VP 1
+<UNK|pre=ሊ|suf=ት>,12,"VP 8, N 2, V 2"
+<UNK|pre=ሊ|suf=ቸው>,11,"VP 10, V 1"
+<UNK|pre=ሊ|suf=ና>,8,"NC 4, VC 2, VP 1"
+<UNK|pre=ሊ|suf=ን>,7,"VP 5, N 1, V 1"
+<UNK|pre=ሊ|suf=ኝ>,1,V 1
+<UNK|pre=ሊ|suf=ኩ>,1,V 1
+<UNK|pre=ሊ|suf=ክ>,1,NP 1
+<UNK|pre=ሊ|suf=ው>,7,"VP 6, V 1"
+<UNK|pre=ል>,4,"N 2, ADJ 1, VP 1"
+<UNK|pre=ል|suf=ሁ>,1,V 1
+<UNK|pre=ል|suf=ል>,1,V 1
+<UNK|pre=ል|suf=ት>,3,N 3
+<UNK|pre=ል|suf=ችን>,1,N 1
+<UNK|pre=ል|suf=ና>,3,"NC 2, ADJC 1"
+<UNK|pre=ል|suf=ን>,3,N 3
+<UNK|pre=ል|suf=ው>,1,V 1
+<UNK|pre=ሚ>,9,N 9
+<UNK|pre=ሚ|suf=ም>,1,N 1
+<UNK|pre=ሚ|suf=ች>,1,N 1
+<UNK|pre=ሚ|suf=ና>,4,NC 4
+<UNK|pre=ሚ|suf=ን>,2,N 2
+<UNK|pre=ሚ|suf=ዋ>,1,N 1
+<UNK|pre=ሚ|suf=ው>,1,N 1
+<UNK|pre=ሚ|suf=ዎች>,2,N 2
+<UNK|pre=ማ>,107,"VN 56, N 47, VP 3"
+<UNK|pre=ማ|suf=ለ>,1,N 1
+<UNK|pre=ማ|suf=ል>,5,"N 3, VN 2"
+<UNK|pre=ማ|suf=ም>,11,"NC 5, VN 2, N 1"
+<UNK|pre=ማ|suf=በት>,1,V 1
+<UNK|pre=ማ|suf=ት>,20,"VN 15, N 5"
+<UNK|pre=ማ|suf=ቸው>,8,"VN 4, N 2, VP 2"
+<UNK|pre=ማ|suf=ች>,2,N 2
+<UNK|pre=ማ|suf=ችን>,6,N 6
+<UNK|pre=ማ|suf=ና>,59,"NC 48, VN 3, VC 2"
+<UNK|pre=ማ|suf=ን>,67,"VN 43, N 17, VP 3"
+<UNK|pre=ማ|suf=ው>,3,N 3
+<UNK|pre=ማ|suf=ዎች>,9,N 9
+<UNK|pre=ም>,11,"N 10, PRON 1"
+<UNK|pre=ም|suf=ል>,1,PRON 1
+<UNK|pre=ም|suf=ም>,4,"NC 2, ADV 1, N 1"
+<UNK|pre=ም|suf=ት>,3,"N 2, ADJ 1"
+<UNK|pre=ም|suf=ቸው>,1,N 1
+<UNK|pre=ም|suf=ች>,3,N 3
+<UNK|pre=ም|suf=ችን>,1,N 1
+<UNK|pre=ም|suf=ና>,7,"NC 4, ADJC 2, N 1"
+<UNK|pre=ም|suf=ን>,10,"N 7, ADJ 2, CONJ 1"
+<UNK|pre=ም|suf=ኝ>,1,N 1
+<UNK|pre=ም|suf=ክ>,1,N 1
+<UNK|pre=ም|suf=ው>,1,N 1
+<UNK|pre=ም|suf=ዎች>,1,N 1
+<UNK|pre=ሲ>,54,"VP 36, N 10, V 5"
+<UNK|pre=ሲ|suf=ል>,3,"ADJ 1, VP 1, V 1"
+<UNK|pre=ሲ|suf=ማ>,1,VP 1
+<UNK|pre=ሲ|suf=ም>,11,"VP 5, VPC 3, N 2"
+<UNK|pre=ሲ|suf=ባቸው>,1,VP 1
+<UNK|pre=ሲ|suf=ት>,7,"VP 5, NP 2"
+<UNK|pre=ሲ|suf=ቸው>,3,VP 3
+<UNK|pre=ሲ|suf=ና>,9,"VPC 4, NC 3, VC 1"
+<UNK|pre=ሲ|suf=ን>,3,"N 2, VP 1"
+<UNK|pre=ሲ|suf=ኝ>,1,V 1
+<UNK|pre=ሲ|suf=ክ>,1,VP 1
+<UNK|pre=ሲ|suf=ው>,3,"N 2, VP 1"
+<UNK|pre=ሳይ>,17,"VP 14, V 2, N 1"
+<UNK|pre=ሳይ|suf=ል>,1,V 1
+<UNK|pre=ሳይ|suf=ባቸው>,1,VP 1
+<UNK|pre=ሳይ|suf=ት>,1,VP 1
+<UNK|pre=ሳይ|suf=ችን>,1,N 1
+<UNK|pre=ሳይ|suf=ና>,2,"NPC 1, NC 1"
+<UNK|pre=ሳይ|suf=ን>,1,N 1
+<UNK|pre=ሳይ|suf=ክ>,1,VP 1
+<UNK|pre=ስ>,30,"N 18, VP 4, ADJ 3"
+<UNK|pre=ስ|suf=ለ>,1,VP 1
+<UNK|pre=ስ|suf=ል>,3,"N 2, ADJ 1"
+<UNK|pre=ስ|suf=ም>,7,"N 5, NC 2"
+<UNK|pre=ስ|suf=ባቸው>,1,VP 1
+<UNK|pre=ስ|suf=ት>,10,"N 8, ADJ 1, V 1"
+<UNK|pre=ስ|suf=ቸው>,5,"VP 3, N 1, VREL 1"
+<UNK|pre=ስ|suf=ች>,4,N 4
+<UNK|pre=ስ|suf=ችን>,1,N 1
+<UNK|pre=ስ|suf=ና>,14,"NC 10, N 2, NPC 2"
+<UNK|pre=ስ|suf=ን>,10,N 10
+<UNK|pre=ስ|suf=ኩ>,1,VP 1
+<UNK|pre=ስ|suf=ክ>,2,N 2
+<UNK|pre=ስ|suf=ው>,4,"VP 2, ADJ 1, N 1"
+<UNK|pre=ስ|suf=ዎች>,2,N 2
+<UNK|pre=ስለ+ሚ>,18,"VP 15, VREL 3"
+<UNK|pre=ስለ+ሚ|suf=በት>,2,VP 2
+<UNK|pre=ስለ+ሚ|suf=ት>,4,"VP 3, VREL 1"
+<UNK|pre=ስለ+ሚ|suf=ና>,1,VREL 1
+<UNK|pre=ስለ+ሚ|suf=ን>,1,VP 1
+<UNK|pre=ስለ+ሚ|suf=ው>,5,"VP 4, VREL 1"
+<UNK|pre=ስለ+ማ>,9,"NP 5, VP 3, ADJP 1"
+<UNK|pre=ስለ+ማ|suf=ባቸው>,1,VP 1
+<UNK|pre=ስለ+ማ|suf=ቸው>,2,VP 2
+<UNK|pre=ስለ+ማ|suf=ና>,1,VPC 1
+<UNK|pre=ስለ+ማ|suf=ን>,1,VP 1
+<UNK|pre=ስለ+ማ|suf=ክ>,1,VP 1
+<UNK|pre=ስለ+ም>,1,NP 1
+<UNK|pre=ስለ+ም|suf=ው>,2,"VREL 1, VP 1"
+<UNK|pre=ስለ>,13,"NP 8, ADJP 3, ADJ 1"
+<UNK|pre=ስለ|suf=ለ>,2,VP 2
+<UNK|pre=ስለ|suf=ማ>,1,ADJ 1
+<UNK|pre=ስለ|suf=ም>,1,NP 1
+<UNK|pre=ስለ|suf=በት>,1,VP 1
+<UNK|pre=ስለ|suf=ት>,6,"NP 3, VP 3"
+<UNK|pre=ስለ|suf=ቸው>,3,"VP 2, VREL 1"
+<UNK|pre=ስለ|suf=ች>,2,"NP 1, VP 1"
+<UNK|pre=ስለ|suf=ና>,3,NPC 3
+<UNK|pre=ስለ|suf=ን>,1,NP 1
+<UNK|pre=ስለ|suf=ው>,1,ADJP 1
+<UNK|pre=በ+ል>,2,ADJP 2
+<UNK|pre=በ+ል|suf=ም>,1,ADJP 1
+<UNK|pre=በ+ሚ>,27,"VP 23, NP 4"
+<UNK|pre=በ+ሚ|suf=ማ>,3,"VP 2, ADJ 1"
+<UNK|pre=በ+ሚ|suf=ም>,2,VP 2
+<UNK|pre=በ+ሚ|suf=በት>,10,VP 10
+<UNK|pre=በ+ሚ|suf=ባት>,1,VP 1
+<UNK|pre=በ+ሚ|suf=ባቸው>,4,VP 4
+<UNK|pre=በ+ሚ|suf=ት>,7,"VP 5, NP 2"
+<UNK|pre=በ+ሚ|suf=ቸው>,14,"VP 13, NP 1"
+<UNK|pre=በ+ሚ|suf=ና>,6,"VPC 5, NPC 1"
+<UNK|pre=በ+ሚ|suf=ን>,2,NP 2
+<UNK|pre=በ+ሚ|suf=ኩ>,2,VP 2
+<UNK|pre=በ+ሚ|suf=ክ>,2,NP 2
+<UNK|pre=በ+ሚ|suf=ው>,16,"VP 13, NP 3"
+<UNK|pre=በ+ማ>,66,"NP 55, VP 10, VREL 1"
+<UNK|pre=በ+ማ|suf=ል>,7,"NP 4, VP 3"
+<UNK|pre=በ+ማ|suf=ም>,8,"NP 4, NPC 4"
+<UNK|pre=በ+ማ|suf=በት>,1,VP 1
+<UNK|pre=በ+ማ|suf=ት>,16,"NP 13, VP 3"
+<UNK|pre=በ+ማ|suf=ቸው>,1,VP 1
+<UNK|pre=በ+ማ|suf=ና>,31,"NPC 23, VPC 4, VP 2"
+<UNK|pre=በ+ማ|suf=ን>,2,"NP 1, VP 1"
+<UNK|pre=በ+ማ|suf=ው>,1,NP 1
+<UNK|pre=በ+ማ|suf=ዎች>,1,NP 1
+<UNK|pre=በ+ም>,2,"NP 1, N 1"
+<UNK|pre=በ+ም|suf=ል>,1,NP 1
+<UNK|pre=በ+ም|suf=ም>,1,NPC 1
+<UNK|pre=በ+ም|suf=ት>,2,NP 2
+<UNK|pre=በ+ም|suf=ቸው>,2,"NP 1, VP 1"
+<UNK|pre=በ+ም|suf=ና>,4,"NPC 2, ADJPC 1, NP 1"
+<UNK|pre=በ+ም|suf=ክ>,1,NP 1
+<UNK|pre=በ+ም|suf=ው>,2,"NP 1, VP 1"
+<UNK|pre=በ+ሲ>,4,"NP 3, N 1"
+<UNK|pre=በ+ሲ|suf=ም>,1,NP 1
+<UNK|pre=በ+ሲ|suf=ና>,2,"NP 1, NC 1"
+<UNK|pre=በ+ሲ|suf=ክ>,1,ADJP 1
+<UNK|pre=በ+ሳይ>,1,ADJP 1
+<UNK|pre=በ+ስ>,6,"NP 5, N 1"
+<UNK|pre=በ+ስ|suf=ል>,1,NP 1
+<UNK|pre=በ+ስ|suf=ም>,1,NP 1
+<UNK|pre=በ+ስ|suf=ት>,2,NP 2
+<UNK|pre=በ+ስ|suf=ና>,2,NPC 2
+<UNK|pre=በ+ስ|suf=ን>,3,NP 3
+<UNK|pre=በ+ቢ>,2,NP 2
+<UNK|pre=በ+ቢ|suf=ና>,1,NPC 1
+<UNK|pre=በ+ብ>,2,"ADJP 1, NP 1"
+<UNK|pre=በ+ብ|suf=ል>,1,ADV 1
+<UNK|pre=በ+ብ|suf=ም>,1,NP 1
+<UNK|pre=በ+ብ|suf=ሽ>,1,NP 1
+<UNK|pre=በ+ብ|suf=ት>,1,NP 1
+<UNK|pre=በ+ብ|suf=ና>,1,NPC 1
+<UNK|pre=በ>,415,"NP 293, VP 46, ADJP 35"
+<UNK|pre=በ|suf=ሁ>,2,"N 1, PRONP 1"
+<UNK|pre=በ|suf=ህ>,1,NP 1
+<UNK|pre=በ|suf=ለ>,4,"VP 2, ADJ 1, NP 1"
+<UNK|pre=በ|suf=ል>,27,"NP 20, ADJP 4, N 2"
+<UNK|pre=በ|suf=ማ>,9,NP 9
+<UNK|pre=በ|suf=ም>,26,"NP 15, NPC 7, ADJ 1"
+<UNK|pre=በ|suf=ሽ>,5,"NP 3, ADJ 1, N 1"
+<UNK|pre=በ|suf=በት>,17,"VP 15, NP 2"
+<UNK|pre=በ|suf=ባት>,2,NP 2
+<UNK|pre=በ|suf=ባቸው>,12,"VP 7, NP 5"
+<UNK|pre=በ|suf=ታ>,7,"NP 6, ADJP 1"
+<UNK|pre=በ|suf=ት>,109,"NP 81, VP 21, ADJP 4"
+<UNK|pre=በ|suf=ቶ>,3,"NP 2, V 1"
+<UNK|pre=በ|suf=ቸው>,39,"NP 26, VP 9, VREL 2"
+<UNK|pre=በ|suf=ች>,19,"NP 14, N 3, ADJP 2"
+<UNK|pre=በ|suf=ና>,154,"NPC 101, NP 16, VPC 16"
+<UNK|pre=በ|suf=ን>,36,"NP 30, N 3, ADJP 1"
+<UNK|pre=በ|suf=ኝ>,3,NP 3
+<UNK|pre=በ|suf=ኩ>,2,NP 2
+<UNK|pre=በ|suf=ክ>,11,"NP 9, ADJP 2"
+<UNK|pre=በ|suf=ው>,44,"NP 21, VP 14, ADJP 5"
+<UNK|pre=በ|suf=ዎች>,9,NP 9
+<UNK|pre=በየ>,2,"ADJ 1, NP 1"
+<UNK|pre=በየ|suf=ቸው>,1,NP 1
+<UNK|pre=በየ|suf=ና>,2,"NPC 1, N 1"
+<UNK|pre=በየ|suf=ው>,1,NP 1
+<UNK|pre=ቢ>,16,"VP 8, N 7, ADJ 1"
+<UNK|pre=ቢ|suf=ህ>,1,PRONP 1
+<UNK|pre=ቢ|suf=ል>,1,N 1
+<UNK|pre=ቢ|suf=ም>,31,"VP 20, VPC 11"
+<UNK|pre=ቢ|suf=ት>,1,VP 1
+<UNK|pre=ቢ|suf=ቸው>,1,VP 1
+<UNK|pre=ቢ|suf=ች>,1,NP 1
+<UNK|pre=ቢ|suf=ና>,3,"NC 2, VPC 1"
+<UNK|pre=ቢ|suf=ኩ>,1,VP 1
+<UNK|pre=ቢ|suf=ዋ>,1,N 1
+<UNK|pre=ብ>,11,"N 10, ADJ 1"
+<UNK|pre=ብ|suf=ህ>,1,ADJ 1
+<UNK|pre=ብ|suf=ል>,1,N 1
+<UNK|pre=ብ|suf=ም>,6,"V 2, NC 1, VP 1"
+<UNK|pre=ብ|suf=ሽ>,2,"NP 1, N 1"
+<UNK|pre=ብ|suf=ት>,5,N 5
+<UNK|pre=ብ|suf=ች>,3,N 3
+<UNK|pre=ብ|suf=ችን>,1,N 1
+<UNK|pre=ብ|suf=ና>,8,"NC 7, N 1"
+<UNK|pre=ብ|suf=ን>,9,"N 8, ADJ 1"
+<UNK|pre=ብ|suf=ኝ>,1,N 1
+<UNK|pre=ብ|suf=ዋ>,1,ADJ 1
+<UNK|pre=እስከ+ሚ>,1,VP 1
+<UNK|pre=እስከ+ሚ|suf=ም>,1,VPC 1
+<UNK|pre=እስከ+ሚ|suf=በት>,1,VP 1
+<UNK|pre=እስከ>,2,VP 2
+<UNK|pre=እስከ|suf=ክ>,1,NP 1
+<UNK|pre=እንደ+ል>,2,"NP 1, VP 1"
+<UNK|pre=እንደ+ሚ>,114,"VP 91, VREL 20, NP 2"
+<UNK|pre=እንደ+ሚ|suf=ል>,3,"VP 2, VREL 1"
+<UNK|pre=እንደ+ሚ|suf=ም>,21,"VP 11, VPC 6, VREL 3"
+<UNK|pre=እንደ+ሚ|suf=በት>,4,"VP 3, NP 1"
+<UNK|pre=እንደ+ሚ|suf=ባቸው>,1,VP 1
+<UNK|pre=እንደ+ሚ|suf=ት>,25,"VP 21, VREL 2, NP 1"
+<UNK|pre=እንደ+ሚ|suf=ቸው>,15,"VP 14, VREL 1"
+<UNK|pre=እንደ+ሚ|suf=ና>,32,"VPC 22, VP 5, NPC 2"
+<UNK|pre=እንደ+ሚ|suf=ን>,9,"VP 6, VREL 3"
+<UNK|pre=እንደ+ሚ|suf=ኝ>,2,"VREL 1, VP 1"
+<UNK|pre=እንደ+ሚ|suf=ክ>,1,VP 1
+<UNK|pre=እንደ+ሚ|suf=ው>,15,"VP 12, VREL 3"
+<UNK|pre=እንደ+ማ>,12,"VP 9, VREL 3"
+<UNK|pre=እንደ+ማ|suf=ም>,1,VP 1
+<UNK|pre=እንደ+ማ|suf=ባቸው>,1,VP 1
+<UNK|pre=እንደ+ማ|suf=ት>,4,"VP 3, VREL 1"
+<UNK|pre=እንደ+ማ|suf=ቸው>,1,VP 1
+<UNK|pre=እንደ+ማ|suf=ና>,4,"VPC 2, NPC 1, VP 1"
+<UNK|pre=እንደ+ማ|suf=ው>,3,VP 3
+<UNK|pre=እንደ+ማ|suf=ያት>,1,VREL 1
+<UNK|pre=እንደ+ም>,7,"VP 6, VREL 1"
+<UNK|pre=እንደ+ም|suf=ል>,1,VP 1
+<UNK|pre=እንደ+ም|suf=በት>,1,VP 1
+<UNK|pre=እንደ+ም|suf=ት>,1,VP 1
+<UNK|pre=እንደ+ም|suf=ና>,1,VPC 1
+<UNK|pre=እንደ>,33,"VP 29, VREL 2, NP 1"
+<UNK|pre=እንደ|suf=ለ>,1,VREL 1
+<UNK|pre=እንደ|suf=ል>,1,NP 1
+<UNK|pre=እንደ|suf=ም>,2,VP 2
+<UNK|pre=እንደ|suf=በት>,5,VP 5
+<UNK|pre=እንደ|suf=ባቸው>,2,VP 2
+<UNK|pre=እንደ|suf=ታ>,1,N 1
+<UNK|pre=እንደ|suf=ት>,10,"VP 8, VREL 2"
+<UNK|pre=እንደ|suf=ቸው>,12,"VP 11, VREL 1"
+<UNK|pre=እንደ|suf=ች>,1,VP 1
+<UNK|pre=እንደ|suf=ና>,9,"VPC 7, VP 1, VREL 1"
+<UNK|pre=እንደ|suf=ን>,1,NP 1
+<UNK|pre=እንደ|suf=ው>,6,VP 6
+<UNK|pre=እንዲ>,110,"VP 103, VREL 5, NP 1"
+<UNK|pre=እንዲ|suf=ል>,5,VP 5
+<UNK|pre=እንዲ|suf=ማ>,1,VP 1
+<UNK|pre=እንዲ|suf=ም>,8,"VP 6, VPC 1, VREL 1"
+<UNK|pre=እንዲ|suf=በት>,1,VP 1
+<UNK|pre=እንዲ|suf=ባቸው>,1,VP 1
+<UNK|pre=እንዲ|suf=ታ>,2,VP 2
+<UNK|pre=እንዲ|suf=ት>,13,"VP 12, NP 1"
+<UNK|pre=እንዲ|suf=ቸው>,7,"VP 6, VREL 1"
+<UNK|pre=እንዲ|suf=ች>,1,VP 1
+<UNK|pre=እንዲ|suf=ና>,32,"VPC 24, VP 4, VREL 2"
+<UNK|pre=እንዲ|suf=ን>,5,VP 5
+<UNK|pre=እንዲ|suf=ኝ>,2,VP 2
+<UNK|pre=እንዲ|suf=ኩ>,1,VP 1
+<UNK|pre=እንዲ|suf=ክ>,2,VP 2
+<UNK|pre=እንዲ|suf=ው>,3,VP 3
+<UNK|pre=እንድ>,4,"VP 2, N 1, VREL 1"
+<UNK|pre=እንድ|suf=ል>,1,VP 1
+<UNK|pre=እንድ|suf=ም>,2,VP 2
+<UNK|pre=እንድ|suf=ታ>,1,VP 1
+<UNK|pre=እንድ|suf=ት>,1,VP 1
+<UNK|pre=እንድ|suf=ን>,1,VP 1
+<UNK|pre=ከ+ል>,2,"NP 1, N 1"
+<UNK|pre=ከ+ሚ>,12,"VP 9, NP 3"
+<UNK|pre=ከ+ሚ|suf=ም>,1,VPC 1
+<UNK|pre=ከ+ሚ|suf=ሽ>,1,VP 1
+<UNK|pre=ከ+ሚ|suf=ባት>,1,VP 1
+<UNK|pre=ከ+ሚ|suf=ባቸው>,1,VP 1
+<UNK|pre=ከ+ሚ|suf=ት>,12,"VP 11, NP 1"
+<UNK|pre=ከ+ሚ|suf=ቸው>,4,VP 4
+<UNK|pre=ከ+ሚ|suf=ና>,1,VPC 1
+<UNK|pre=ከ+ሚ|suf=ክ>,1,NP 1
+<UNK|pre=ከ+ሚ|suf=ው>,5,VP 5
+<UNK|pre=ከ+ማ>,14,NP 14
+<UNK|pre=ከ+ማ|suf=ል>,1,NP 1
+<UNK|pre=ከ+ማ|suf=ም>,8,"NP 3, VP 3, NPC 2"
+<UNK|pre=ከ+ማ|suf=በት>,1,NP 1
+<UNK|pre=ከ+ማ|suf=ት>,5,"NP 4, VP 1"
+<UNK|pre=ከ+ማ|suf=ቸው>,1,NP 1
+<UNK|pre=ከ+ማ|suf=ና>,7,"NPC 5, NP 1, VPC 1"
+<UNK|pre=ከ+ማ|suf=ን>,2,NP 2
+<UNK|pre=ከ+ማ|suf=ው>,1,NP 1
+<UNK|pre=ከ+ም|suf=ም>,1,NPC 1
+<UNK|pre=ከ+ም|suf=ት>,1,NP 1
+<UNK|pre=ከ+ም|suf=ቸው>,1,VREL 1
+<UNK|pre=ከ+ም|suf=ች>,1,NP 1
+<UNK|pre=ከ+ም|suf=ን>,1,NP 1
+<UNK|pre=ከ+ም|suf=ው>,1,VP 1
+<UNK|pre=ከ+ሲ>,1,N 1
+<UNK|pre=ከ+ሳይ|suf=ና>,1,NPC 1
+<UNK|pre=ከ+ስ>,3,"NP 2, N 1"
+<UNK|pre=ከ+ስ|suf=ም>,1,VP 1
+<UNK|pre=ከ+ስ|suf=ት>,1,NP 1
+<UNK|pre=ከ+ስ|suf=ና>,1,NUMPC 1
+<UNK|pre=ከ+ስ|suf=ን>,3,NP 3
+<UNK|pre=ከ+ብ>,1,NP 1
+<UNK|pre=ከ+ብ|suf=ት>,1,NP 1
+<UNK|pre=ከ>,192,"NP 129, VP 33, ADJP 15"
+<UNK|pre=ከ|suf=ሁ>,1,NP 1
+<UNK|pre=ከ|suf=ለ>,1,NP 1
+<UNK|pre=ከ|suf=ል>,5,"NP 3, ADJ 1, V 1"
+<UNK|pre=ከ|suf=ማ>,2,NP 2
+<UNK|pre=ከ|suf=ም>,19,"NPC 5, NP 3, VPC 3"
+<UNK|pre=ከ|suf=ሽ>,1,NP 1
+<UNK|pre=ከ|suf=በት>,8,VP 8
+<UNK|pre=ከ|suf=ባት>,1,NP 1
+<UNK|pre=ከ|suf=ባቸው>,2,VP 2
+<UNK|pre=ከ|suf=ታ>,5,"NP 4, N 1"
+<UNK|pre=ከ|suf=ት>,36,"VP 16, NP 15, N 2"
+<UNK|pre=ከ|suf=ቸው>,15,"NP 10, VP 5"
+<UNK|pre=ከ|suf=ች>,10,"NP 8, VP 1, UNC 1"
+<UNK|pre=ከ|suf=ና>,30,"NPC 19, NC 5, NP 3"
+<UNK|pre=ከ|suf=ን>,21,"NP 15, ADJP 2, N 2"
+<UNK|pre=ከ|suf=ኩ>,2,NP 2
+<UNK|pre=ከ|suf=ክ>,4,NP 4
+<UNK|pre=ከ|suf=ዋ>,1,NP 1
+<UNK|pre=ከ|suf=ው>,28,"VP 18, NP 9, ADJP 1"
+<UNK|pre=ከ|suf=ዎች>,4,"NP 3, ADJP 1"
+<UNK|pre=ከ|suf=ዬ>,1,VP 1
+<UNK|pre=ወደ+ሚ|suf=በት>,2,"VP 1, PREP 1"
+<UNK|pre=ወደ+ሚ|suf=ው>,3,VP 3
+<UNK|pre=ወደ|suf=ት>,1,VP 1
+<UNK|pre=የ+ሊ>,1,NP 1
+<UNK|pre=የ+ል|suf=ት>,1,NP 1
+<UNK|pre=የ+ል|suf=ን>,1,NP 1
+<UNK|pre=የ+ሚ>,106,"VREL 80, VP 20, NP 2"
+<UNK|pre=የ+ሚ|suf=ል>,9,"VREL 8, VP 1"
+<UNK|pre=የ+ሚ|suf=ማ>,1,VREL 1
+<UNK|pre=የ+ሚ|suf=ም>,9,"VREL 6, NPC 1, VP 1"
+<UNK|pre=የ+ሚ|suf=በት>,56,"VREL 38, VP 13, NP 5"
+<UNK|pre=የ+ሚ|suf=ባት>,1,VREL 1
+<UNK|pre=የ+ሚ|suf=ባቸው>,8,"VREL 5, VP 3"
+<UNK|pre=የ+ሚ|suf=ት>,29,"VREL 25, VP 3, NP 1"
+<UNK|pre=የ+ሚ|suf=ቸው>,16,"VREL 15, VP 1"
+<UNK|pre=የ+ሚ|suf=ች>,1,VP 1
+<UNK|pre=የ+ሚ|suf=ና>,54,"VPC 37, NPC 11, VC 3"
+<UNK|pre=የ+ሚ|suf=ን>,103,"VREL 81, VP 17, ADJ 1"
+<UNK|pre=የ+ሚ|suf=ኩ>,2,VP 2
+<UNK|pre=የ+ሚ|suf=ው>,42,"VREL 29, VP 11, NP 2"
+<UNK|pre=የ+ማ>,57,"NP 43, VREL 11, VP 2"
+<UNK|pre=የ+ማ|suf=ል>,2,"VREL 1, VP 1"
+<UNK|pre=የ+ማ|suf=ም>,3,NP 3
+<UNK|pre=የ+ማ|suf=በት>,2,"VREL 1, VP 1"
+<UNK|pre=የ+ማ|suf=ት>,12,"NP 7, VREL 5"
+<UNK|pre=የ+ማ|suf=ና>,19,"NPC 15, NP 2, VPC 2"
+<UNK|pre=የ+ማ|suf=ን>,12,"NP 8, VREL 3, ADJP 1"
+<UNK|pre=የ+ማ|suf=ክ>,1,NP 1
+<UNK|pre=የ+ም>,5,"NP 3, ADJP 1, VREL 1"
+<UNK|pre=የ+ም|suf=ቸው>,1,VREL 1
+<UNK|pre=የ+ም|suf=ች>,1,N 1
+<UNK|pre=የ+ም|suf=ና>,2,NPC 2
+<UNK|pre=የ+ም|suf=ን>,6,"VREL 3, NP 2, VP 1"
+<UNK|pre=የ+ም|suf=ው>,7,"VREL 5, VP 2"
+<UNK|pre=የ+ሲ>,3,"NP 2, N 1"
+<UNK|pre=የ+ሲ|suf=ም>,1,NP 1
+<UNK|pre=የ+ሲ|suf=ና>,1,NP 1
+<UNK|pre=የ+ሲ|suf=ን>,1,ADJP 1
+<UNK|pre=የ+ሳይ|suf=ት>,1,NP 1
+<UNK|pre=የ+ሳይ|suf=ች>,1,NP 1
+<UNK|pre=የ+ስ>,13,"NP 11, N 1, NUMP 1"
+<UNK|pre=የ+ስ|suf=ል>,1,NP 1
+<UNK|pre=የ+ስ|suf=ት>,4,"NP 3, VP 1"
+<UNK|pre=የ+ስ|suf=ና>,7,"NPC 6, NP 1"
+<UNK|pre=የ+ስ|suf=ክ>,1,NP 1
+<UNK|pre=የ+ቢ>,1,NP 1
+<UNK|pre=የ+ቢ|suf=ና>,1,NPC 1
+<UNK|pre=የ+ቢ|suf=ን>,1,NP 1
+<UNK|pre=የ+ብ>,1,NP 1
+<UNK|pre=የ+ብ|suf=ት>,3,NP 3
+<UNK|pre=የ+ብ|suf=ች>,1,NP 1
+<UNK|pre=የ+ብ|suf=ና>,1,NP 1
+<UNK|pre=የ>,411,"NP 257, VREL 93, VP 23"
+<UNK|pre=የ|suf=ለ>,5,"VREL 3, NP 1, VP 1"
+<UNK|pre=የ|suf=ል>,16,"NP 15, VP 1"
+<UNK|pre=የ|suf=ማ>,4,NP 4
+<UNK|pre=የ|suf=ም>,20,"NP 14, N 1, NPC 1"
+<UNK|pre=የ|suf=ሽ>,6,"NP 4, ADJP 2"
+<UNK|pre=የ|suf=በት>,18,"VREL 15, NP 2, VP 1"
+<UNK|pre=የ|suf=ባቸው>,9,"VREL 7, VP 2"
+<UNK|pre=የ|suf=ታ>,10,"NP 9, N 1"
+<UNK|pre=የ|suf=ት>,89,"NP 48, VREL 26, VP 10"
+<UNK|pre=የ|suf=ቶ>,1,VP 1
+<UNK|pre=የ|suf=ቸው>,14,"VREL 7, VP 5, NP 2"
+<UNK|pre=የ|suf=ች>,17,"NP 14, N 1, VREL 1"
+<UNK|pre=የ|suf=ችን>,9,"NP 7, N 1, VREL 1"
+<UNK|pre=የ|suf=ና>,160,"NPC 99, VPC 24, NP 11"
+<UNK|pre=የ|suf=ን>,195,"NP 98, VREL 63, VP 22"
+<UNK|pre=የ|suf=ኝ>,2,NP 2
+<UNK|pre=የ|suf=ኩ>,1,NP 1
+<UNK|pre=የ|suf=ክ>,14,"NP 13, N 1"
+<UNK|pre=የ|suf=ው>,52,"VREL 25, VP 11, NP 10"
+<UNK|pre=የ|suf=ዎች>,6,NP 6
+<UNK|preposition|pre=ለ>,2,NP 2
+<UNK|preposition|pre=በ>,1,PREP 1
+<UNK|preposition|pre=በ|suf=ም>,2,PREP 2
+<UNK|preposition|pre=በ|suf=ቸው>,1,ADJP 1
+<UNK|preposition|pre=በ|suf=ኣችን>,1,NP 1
+<UNK|preposition|pre=በ|suf=ው>,1,NP 1
+<UNK|preposition|pre=በየ|suf=ኣቸው>,1,PRONP 1
+<UNK|preposition|pre=ከ>,1,PREP 1
+<UNK|preposition|pre=ከ|suf=ም>,1,NP 1
+<UNK|preposition|pre=የ>,1,ADJP 1
+<UNK|preposition|pre=የ|suf=ና>,1,NPC 1
+<UNK|preposition|pre=የ|suf=ን>,1,PRONP 1
+<UNK|preposition|pre=የ|suf=ኣቸው>,1,PRONP 1
+<UNK|preposition|pre=የ|suf=ው>,1,NP 1
+<UNK|preposition|suf=ም>,3,"ADV 1, N 1, NC 1"
+<UNK|preposition|suf=ና>,1,NC 1
+<UNK|preposition|suf=ን>,1,PREP 1
+<UNK|preposition|suf=ኣቸው>,1,PRONP 1
+<UNK|suf=ሁ>,2,"ADJ 1, V 1"
+<UNK|suf=ህ>,11,"N 10, CONJ 1"
+<UNK|suf=ለ>,30,"V 13, VP 8, VREL 5"
+<UNK|suf=ል>,284,"V 175, N 64, VP 17"
+<UNK|suf=ማ>,26,"N 18, ADJ 6, ADV 1"
+<UNK|suf=ም>,241,"N 90, NC 58, VP 23"
+<UNK|suf=ሽ>,14,"N 10, ADJ 3, ADJP 1"
+<UNK|suf=በት>,32,"VP 15, V 8, VREL 7"
+<UNK|suf=ባት>,6,"V 2, VP 2, N 1"
+<UNK|suf=ባቸው>,29,"V 13, VP 8, VREL 5"
+<UNK|suf=ብን>,5,"N 2, VN 2, VP 1"
+<UNK|suf=ብኝ>,1,N 1
+<UNK|suf=ታ>,28,"N 27, ADJ 1"
+<UNK|suf=ት>,307,"N 188, VP 40, VN 22"
+<UNK|suf=ቶ>,50,"V 33, N 9, VP 6"
+<UNK|suf=ቸው>,143,"VP 42, N 30, VN 21"
+<UNK|suf=ች>,153,"N 114, V 26, VP 8"
+<UNK|suf=ችሁ>,2,"N 1, V 1"
+<UNK|suf=ችን>,93,"N 92, ADJ 1"
+<UNK|suf=ና>,707,"NC 479, VPC 55, N 50"
+<UNK|suf=ን>,575,"N 365, VN 108, VREL 39"
+<UNK|suf=ኝ>,15,"N 9, ADJ 3, V 2"
+<UNK|suf=ኩ>,9,"N 4, V 4, VP 1"
+<UNK|suf=ክ>,29,"N 23, ADJ 2, NP 2"
+<UNK|suf=ዋ>,11,"N 9, ADJ 1, NP 1"
+<UNK|suf=ው>,256,"V 74, VP 73, N 65"
+<UNK|suf=ዎ>,1,ADJ 1
+<UNK|suf=ዎች>,68,"N 67, NP 1"
+<UNK|suf=ያት>,1,N 1
+<UNK|suf=ያችን>,1,N 1
+<UNK|suf=ዬ>,12,"N 11, V 1"
+<UNK|verb>,7,"V 5, N 2"
+<UNK|verb|pre=ለ+ሚ+ይ|suf=ት>,1,VP 1
+<UNK|verb|pre=ለ+ሚ+ይ|suf=ኡ>,1,VP 1
+<UNK|verb|pre=ለ+ሚ+ይ|suf=ው>,1,VP 1
+<UNK|verb|pre=ለ+ሚ>,1,VP 1
+<UNK|verb|pre=ለ+ሚ|suf=ም>,1,VP 1
+<UNK|verb|pre=ለ+ሚ|suf=ባቸው>,2,"VREL 1, VP 1"
+<UNK|verb|pre=ለ+ሚ|suf=ት>,2,VP 2
+<UNK|verb|pre=ለ+ሚ|suf=ና>,3,"NP 1, NPC 1, VPC 1"
+<UNK|verb|pre=ለ+ሚ|suf=ኡ>,5,"VP 4, NP 1"
+<UNK|verb|pre=ለ+ሚ|suf=ው>,6,"VP 5, NP 1"
+<UNK|verb|pre=ለ+ማ+ይ>,1,NP 1
+<UNK|verb|pre=ለ+ማ+ይ|suf=ባቸው>,1,VP 1
+<UNK|verb|pre=ለ+ማ+ይ|suf=ኣቸው>,1,VP 1
+<UNK|verb|pre=ለ+ም+ት|suf=ው>,2,VP 2
+<UNK|verb|pre=ለ|suf=በት>,2,"NP 1, VP 1"
+<UNK|verb|pre=ለ|suf=ባቸው>,2,VP 2
+<UNK|verb|pre=ለ|suf=ት>,4,VP 4
+<UNK|verb|pre=ለ|suf=ና>,2,NPC 2
+<UNK|verb|pre=ለ|suf=ኡ>,5,"VP 4, NP 1"
+<UNK|verb|pre=ለ|suf=ኣት>,1,VP 1
+<UNK|verb|pre=ለ|suf=ኣቸው>,2,VP 2
+<UNK|verb|pre=ለ|suf=ው>,8,VP 8
+<UNK|verb|pre=ሊ+ይ>,1,V 1
+<UNK|verb|pre=ሊ+ይ|suf=በት>,1,VP 1
+<UNK|verb|pre=ሊ+ይ|suf=ኡ>,3,"VP 2, V 1"
+<UNK|verb|pre=ሊ+ይ|suf=ኣቸው>,1,VP 1
+<UNK|verb|pre=ሊ+ይ|suf=ው>,1,VP 1
+<UNK|verb|pre=ሊ>,8,"VP 7, V 1"
+<UNK|verb|pre=ሊ|suf=በት>,2,"NP 1, V 1"
+<UNK|verb|pre=ሊ|suf=ባቸው>,2,V 2
+<UNK|verb|pre=ሊ|suf=ት>,1,VP 1
+<UNK|verb|pre=ሊ|suf=ና>,1,VPC 1
+<UNK|verb|pre=ሊ|suf=ኡ>,2,VP 2
+<UNK|verb|pre=ሊ|suf=ኣ>,2,VP 2
+<UNK|verb|pre=ሊ|suf=ኣቸው>,1,VP 1
+<UNK|verb|pre=ሊ|suf=ው>,1,VP 1
+<UNK|verb|pre=ል+ት>,3,"V 2, VP 1"
+<UNK|verb|pre=ሲ+ይ>,1,VP 1
+<UNK|verb|pre=ሲ+ይ|suf=ና>,1,VPC 1
+<UNK|verb|pre=ሲ+ይ|suf=ኡ>,1,VP 1
+<UNK|verb|pre=ሲ>,6,"VP 5, V 1"
+<UNK|verb|pre=ሲ|suf=ም>,2,VP 2
+<UNK|verb|pre=ሲ|suf=በት>,1,VP 1
+<UNK|verb|pre=ሲ|suf=ባቸው>,5,VP 5
+<UNK|verb|pre=ሲ|suf=ት>,2,VP 2
+<UNK|verb|pre=ሲ|suf=ና>,4,"VPC 3, VC 1"
+<UNK|verb|pre=ሲ|suf=ኡ>,15,"VP 11, V 3, VREL 1"
+<UNK|verb|pre=ሲ|suf=ኣ>,2,VP 2
+<UNK|verb|pre=ሳይ>,6,VP 6
+<UNK|verb|pre=ሳይ|suf=ና>,1,VPC 1
+<UNK|verb|pre=ሳይ|suf=ኡ>,5,VP 5
+<UNK|verb|pre=ሳይ|suf=ኣቸው>,3,"VP 2, V 1"
+<UNK|verb|pre=ሳይ|suf=ው>,2,VP 2
+<UNK|verb|pre=ስ+ት>,1,V 1
+<UNK|verb|pre=ስ+ት|suf=ኣ>,1,VP 1
+<UNK|verb|pre=ስለ+ሚ+ይ>,1,VP 1
+<UNK|verb|pre=ስለ+ሚ+ይ|suf=ኡ>,1,VP 1
+<UNK|verb|pre=ስለ+ሚ+ይ|suf=ኣቸው>,2,VP 2
+<UNK|verb|pre=ስለ+ሚ>,6,"VP 5, VREL 1"
+<UNK|verb|pre=ስለ+ሚ|suf=በት>,6,VP 6
+<UNK|verb|pre=ስለ+ሚ|suf=ባቸው>,1,VP 1
+<UNK|verb|pre=ስለ+ሚ|suf=ት>,2,VP 2
+<UNK|verb|pre=ስለ+ሚ|suf=ና>,3,"VPC 2, VREL 1"
+<UNK|verb|pre=ስለ+ሚ|suf=ኡ>,9,"VP 8, VREL 1"
+<UNK|verb|pre=ስለ+ሚ|suf=ኣቸው>,1,VP 1
+<UNK|verb|pre=ስለ+ሚ|suf=ው>,6,VP 6
+<UNK|verb|pre=ስለ+ማ+ይ>,1,VP 1
+<UNK|verb|pre=ስለ+ማ+ይ|suf=ና>,1,VPC 1
+<UNK|verb|pre=ስለ+ማ+ይ|suf=ኡ>,2,"VREL 1, VP 1"
+<UNK|verb|pre=ስለ+ማ+ይ|suf=ኣቸው>,1,VP 1
+<UNK|verb|pre=ስለ>,5,"VP 4, VREL 1"
+<UNK|verb|pre=ስለ|suf=ም>,1,VPC 1
+<UNK|verb|pre=ስለ|suf=በት>,1,VP 1
+<UNK|verb|pre=ስለ|suf=ባቸው>,2,VP 2
+<UNK|verb|pre=ስለ|suf=ት>,3,VP 3
+<UNK|verb|pre=ስለ|suf=ኣቸው>,2,VP 2
+<UNK|verb|pre=በ+ሚ+ይ>,2,"NP 1, VP 1"
+<UNK|verb|pre=በ+ሚ+ይ|suf=በት>,1,VREL 1
+<UNK|verb|pre=በ+ሚ+ይ|suf=ባቸው>,1,NP 1
+<UNK|verb|pre=በ+ሚ+ይ|suf=ኡ>,5,"VP 4, VN 1"
+<UNK|verb|pre=በ+ሚ+ይ|suf=ኣቸው>,4,VP 4
+<UNK|verb|pre=በ+ሚ+ይ|suf=ው>,1,VP 1
+<UNK|verb|pre=በ+ሚ>,6,VP 6
+<UNK|verb|pre=በ+ሚ|suf=ም>,2,"NP 1, VP 1"
+<UNK|verb|pre=በ+ሚ|suf=በት>,11,"VP 8, NP 3"
+<UNK|verb|pre=በ+ሚ|suf=ባቸው>,8,VP 8
+<UNK|verb|pre=በ+ሚ|suf=ት>,5,VP 5
+<UNK|verb|pre=በ+ሚ|suf=ና>,2,"NPC 1, VPC 1"
+<UNK|verb|pre=በ+ሚ|suf=ኡ>,7,"VP 4, NP 2, VREL 1"
+<UNK|verb|pre=በ+ሚ|suf=ኣ>,1,VP 1
+<UNK|verb|pre=በ+ሚ|suf=ኣቸው>,3,"VP 2, AUX 1"
+<UNK|verb|pre=በ+ሚ|suf=ው>,13,"VP 11, NP 2"
+<UNK|verb|pre=በ+ማ+ት|suf=ው>,1,NP 1
+<UNK|verb|pre=በ+ማ+ይ|suf=በት>,2,VP 2
+<UNK|verb|pre=በ+ማ+ይ|suf=ባቸው>,2,VP 2
+<UNK|verb|pre=በ+ማ+ይ|suf=ኡ>,3,VP 3
+<UNK|verb|pre=በ+ም+ት|suf=በት>,1,VP 1
+<UNK|verb|pre=በ+ም|suf=ኣ>,1,NP 1
+<UNK|verb|pre=በ>,5,"VP 3, NP 1, PRON 1"
+<UNK|verb|pre=በ|suf=በት>,12,"VP 11, NP 1"
+<UNK|verb|pre=በ|suf=ባት>,1,VP 1
+<UNK|verb|pre=በ|suf=ባቸው>,4,"VP 2, ADV 1, NP 1"
+<UNK|verb|pre=በ|suf=ት>,7,VP 7
+<UNK|verb|pre=በ|suf=ቸው>,1,VP 1
+<UNK|verb|pre=በ|suf=ች>,1,NP 1
+<UNK|verb|pre=በ|suf=ና>,10,"VPC 8, NPC 2"
+<UNK|verb|pre=በ|suf=ኝ>,1,VP 1
+<UNK|verb|pre=በ|suf=ኡ>,7,"VP 6, N 1"
+<UNK|verb|pre=በ|suf=ኣቸው>,1,NP 1
+<UNK|verb|pre=በ|suf=ው>,10,"VP 9, NP 1"
+<UNK|verb|pre=በየ|suf=በት>,1,VP 1
+<UNK|verb|pre=ቢ+ይ|suf=ም>,6,"VP 4, VPC 2"
+<UNK|verb|pre=ቢ+ይ|suf=ው>,1,N 1
+<UNK|verb|pre=ቢ>,3,VP 3
+<UNK|verb|pre=ቢ|suf=ም>,15,"VP 10, VPC 3, AUX 1"
+<UNK|verb|pre=ቢ|suf=ኡ>,5,"VP 3, NP 1, V 1"
+<UNK|verb|pre=ቢ|suf=ው>,1,VP 1
+<UNK|verb|pre=ብ+ት>,1,VP 1
+<UNK|verb|pre=ብ+አይ+ት|suf=ም>,1,VP 1
+<UNK|verb|pre=ት|suf=ች>,4,V 4
+<UNK|verb|pre=ት|suf=ና>,1,N 1
+<UNK|verb|pre=ት|suf=ን>,1,N 1
+<UNK|verb|pre=ት|suf=ው>,1,V 1
+<UNK|verb|pre=አል|suf=ም>,10,V 10
+<UNK|verb|pre=አይ|suf=ም>,12,"V 11, VP 1"
+<UNK|verb|pre=እ|suf=ሁ>,1,V 1
+<UNK|verb|pre=እስከ>,3,"VP 2, VREL 1"
+<UNK|verb|pre=እስከ|suf=በት>,1,VP 1
+<UNK|verb|pre=እን|suf=ን>,5,"V 3, N 1, VP 1"
+<UNK|verb|pre=እንደ+ሚ+ይ>,1,VP 1
+<UNK|verb|pre=እንደ+ሚ+ይ|suf=ም>,2,"VPC 1, VP 1"
+<UNK|verb|pre=እንደ+ሚ+ይ|suf=ና>,6,"VPC 4, VREL 2"
+<UNK|verb|pre=እንደ+ሚ+ይ|suf=ው>,1,VP 1
+<UNK|verb|pre=እንደ+ሚ>,10,"VP 8, VREL 2"
+<UNK|verb|pre=እንደ+ሚ|suf=ም>,16,"VPC 8, VP 8"
+<UNK|verb|pre=እንደ+ሚ|suf=በት>,5,"VP 4, VREL 1"
+<UNK|verb|pre=እንደ+ሚ|suf=ባቸው>,1,VP 1
+<UNK|verb|pre=እንደ+ሚ|suf=ት>,1,VP 1
+<UNK|verb|pre=እንደ+ሚ|suf=ና>,32,"VPC 24, VP 4, VREL 3"
+<UNK|verb|pre=እንደ+ሚ|suf=ኡ>,10,"VP 9, VREL 1"
+<UNK|verb|pre=እንደ+ሚ|suf=ኣ>,1,VP 1
+<UNK|verb|pre=እንደ+ሚ|suf=ኣቸው>,3,"VP 2, VREL 1"
+<UNK|verb|pre=እንደ+ሚ|suf=ው>,4,"VP 2, NP 1, VREL 1"
+<UNK|verb|pre=እንደ+ማ+ት>,1,VP 1
+<UNK|verb|pre=እንደ+ማ+ይ>,7,"VP 4, VREL 3"
+<UNK|verb|pre=እንደ+ማ+ይ|suf=ና>,5,"VP 2, NPC 1, VPC 1"
+<UNK|verb|pre=እንደ+ማ+ይ|suf=ኡ>,6,"VP 4, NP 1, VREL 1"
+<UNK|verb|pre=እንደ+ማ+ይ|suf=ኣ>,1,VP 1
+<UNK|verb|pre=እንደ+ማ+ይ|suf=ኣቸው>,1,VP 1
+<UNK|verb|pre=እንደ+ማ+ይ|suf=ው>,1,VREL 1
+<UNK|verb|pre=እንደ+ም+ት>,5,VP 5
+<UNK|verb|pre=እንደ+ም+ት|suf=በት>,1,VP 1
+<UNK|verb|pre=እንደ+ም+ት|suf=ና>,1,VPC 1
+<UNK|verb|pre=እንደ+ም+ት|suf=ኣ>,1,VP 1
+<UNK|verb|pre=እንደ+ም+ት|suf=ው>,2,VP 2
+<UNK|verb|pre=እንደ>,15,"VP 11, VREL 3, V 1"
+<UNK|verb|pre=እንደ|suf=ም>,5,"VPC 3, VP 1, VREL 1"
+<UNK|verb|pre=እንደ|suf=በት>,3,VP 3
+<UNK|verb|pre=እንደ|suf=ባት>,1,VP 1
+<UNK|verb|pre=እንደ|suf=ባቸው>,4,"VREL 3, VP 1"
+<UNK|verb|pre=እንደ|suf=ት>,5,"VP 4, NP 1"
+<UNK|verb|pre=እንደ|suf=ች>,1,VP 1
+<UNK|verb|pre=እንደ|suf=ና>,11,"VPC 9, NPC 1, VREL 1"
+<UNK|verb|pre=እንደ|suf=ኡ>,9,"VP 8, VREL 1"
+<UNK|verb|pre=እንደ|suf=ኣት>,1,VP 1
+<UNK|verb|pre=እንደ|suf=ኣችሁ>,1,VP 1
+<UNK|verb|pre=እንደ|suf=ው>,3,VP 3
+<UNK|verb|pre=እንዲ+ይ>,1,VP 1
+<UNK|verb|pre=እንዲ+ይ|suf=በት>,1,VP 1
+<UNK|verb|pre=እንዲ+ይ|suf=ና>,6,"VPC 3, VP 3"
+<UNK|verb|pre=እንዲ+ይ|suf=ኡ>,1,VP 1
+<UNK|verb|pre=እንዲ+ይ|suf=ኣቸው>,1,VP 1
+<UNK|verb|pre=እንዲ+ይ|suf=ው>,1,VP 1
+<UNK|verb|pre=እንዲ>,9,"VP 6, V 2, VREL 1"
+<UNK|verb|pre=እንዲ|suf=ም>,2,"VPC 1, VP 1"
+<UNK|verb|pre=እንዲ|suf=በት>,1,VP 1
+<UNK|verb|pre=እንዲ|suf=ባቸው>,1,VP 1
+<UNK|verb|pre=እንዲ|suf=ት>,1,VP 1
+<UNK|verb|pre=እንዲ|suf=ና>,20,"VPC 15, VP 2, VREL 2"
+<UNK|verb|pre=እንዲ|suf=ኡ>,13,"VP 12, VREL 1"
+<UNK|verb|pre=እንዲ|suf=ኣ>,1,VP 1
+<UNK|verb|pre=እንድ+ት>,3,VP 3
+<UNK|verb|pre=እንድ+ት|suf=ም>,1,VP 1
+<UNK|verb|pre=እንድ+ት|suf=ና>,2,VPC 2
+<UNK|verb|pre=እንድ+ት|suf=ው>,2,VP 2
+<UNK|verb|pre=ከ+ሚ+ይ>,1,VP 1
+<UNK|verb|pre=ከ+ሚ+ይ|suf=ት>,1,VP 1
+<UNK|verb|pre=ከ+ሚ+ይ|suf=ኣቸው>,2,VP 2
+<UNK|verb|pre=ከ+ሚ+ይ|suf=ው>,1,VP 1
+<UNK|verb|pre=ከ+ሚ>,1,VP 1
+<UNK|verb|pre=ከ+ሚ|suf=በት>,1,VP 1
+<UNK|verb|pre=ከ+ሚ|suf=ባቸው>,2,VP 2
+<UNK|verb|pre=ከ+ሚ|suf=ት>,6,VP 6
+<UNK|verb|pre=ከ+ሚ|suf=ና>,1,VPC 1
+<UNK|verb|pre=ከ+ሚ|suf=ኡ>,4,VP 4
+<UNK|verb|pre=ከ+ሚ|suf=ው>,8,VP 8
+<UNK|verb|pre=ከ+ማ+ይ|suf=ና>,1,VP 1
+<UNK|verb|pre=ከ+ም+ት|suf=ው>,3,"NP 2, VP 1"
+<UNK|verb|pre=ከ+ም+ን|suf=ኣቸው>,1,VP 1
+<UNK|verb|pre=ከ+በ|suf=ት>,1,NP 1
+<UNK|verb|pre=ከ+አል|suf=ም>,1,VP 1
+<UNK|verb|pre=ከ>,15,"VP 12, ADJ 1, NP 1"
+<UNK|verb|pre=ከ|suf=ም>,1,VP 1
+<UNK|verb|pre=ከ|suf=በት>,7,"VP 6, V 1"
+<UNK|verb|pre=ከ|suf=ባቸው>,4,VP 4
+<UNK|verb|pre=ከ|suf=ት>,11,"VP 7, NP 2, VREL 1"
+<UNK|verb|pre=ከ|suf=ቸው>,1,VP 1
+<UNK|verb|pre=ከ|suf=ና>,2,VPC 2
+<UNK|verb|pre=ከ|suf=ኡ>,17,VP 17
+<UNK|verb|pre=ከ|suf=ኣቸው>,2,VP 2
+<UNK|verb|pre=ከ|suf=ው>,10,"VP 8, NP 2"
+<UNK|verb|pre=ወደ+ሚ>,1,VP 1
+<UNK|verb|pre=ወደ+ሚ|suf=በት>,1,VP 1
+<UNK|verb|pre=ወደ+ሚ|suf=ባቸው>,1,VP 1
+<UNK|verb|pre=ወደ+ማ+ይ|suf=በት>,1,VP 1
+<UNK|verb|pre=ወደ|suf=በት>,1,NP 1
+<UNK|verb|pre=ወደ|suf=ው>,1,VP 1
+<UNK|verb|pre=የ+ለ|suf=ኡ>,1,VREL 1
+<UNK|verb|pre=የ+ሚ+ይ>,3,"VREL 2, VP 1"
+<UNK|verb|pre=የ+ሚ+ይ|suf=በት>,2,VREL 2
+<UNK|verb|pre=የ+ሚ+ይ|suf=ና>,5,"VPC 3, VC 2"
+<UNK|verb|pre=የ+ሚ+ይ|suf=ን>,3,"VP 2, VREL 1"
+<UNK|verb|pre=የ+ሚ+ይ|suf=ኣቸው>,2,"VREL 1, VP 1"
+<UNK|verb|pre=የ+ሚ+ይ|suf=ው>,3,"NP 1, VP 1, VREL 1"
+<UNK|verb|pre=የ+ሚ>,11,"VREL 9, N 1, VP 1"
+<UNK|verb|pre=የ+ሚ|suf=ም>,3,VREL 3
+<UNK|verb|pre=የ+ሚ|suf=በት>,14,"VREL 13, VP 1"
+<UNK|verb|pre=የ+ሚ|suf=ባት>,2,VREL 2
+<UNK|verb|pre=የ+ሚ|suf=ባቸው>,6,VREL 6
+<UNK|verb|pre=የ+ሚ|suf=ት>,13,"VREL 8, VP 3, NP 2"
+<UNK|verb|pre=የ+ሚ|suf=ና>,18,"VPC 10, NPC 3, VC 2"
+<UNK|verb|pre=የ+ሚ|suf=ን>,18,"VREL 11, VP 6, NP 1"
+<UNK|verb|pre=የ+ሚ|suf=ኡ>,7,VREL 7
+<UNK|verb|pre=የ+ሚ|suf=ኣ>,4,"VREL 3, NP 1"
+<UNK|verb|pre=የ+ሚ|suf=ኣቸው>,2,VREL 2
+<UNK|verb|pre=የ+ሚ|suf=ው>,13,"VREL 11, NP 1, VP 1"
+<UNK|verb|pre=የ+ማ+ት|suf=በት>,1,VREL 1
+<UNK|verb|pre=የ+ማ+ት|suf=ን>,1,VP 1
+<UNK|verb|pre=የ+ማ+ይ>,4,"VREL 3, VP 1"
+<UNK|verb|pre=የ+ማ+ይ|suf=በት>,3,VREL 3
+<UNK|verb|pre=የ+ማ+ይ|suf=ና>,2,"VC 1, VPC 1"
+<UNK|verb|pre=የ+ማ+ይ|suf=ን>,1,VREL 1
+<UNK|verb|pre=የ+ማ+ይ|suf=ኡ>,5,"VREL 4, VP 1"
+<UNK|verb|pre=የ+ማ+ይ|suf=ው>,1,VREL 1
+<UNK|verb|pre=የ+ም+ት>,1,VREL 1
+<UNK|verb|pre=የ+ም+ት|suf=በት>,1,VREL 1
+<UNK|verb|pre=የ+ም+ት|suf=ባቸው>,1,VREL 1
+<UNK|verb|pre=የ+ም+ት|suf=ን>,3,"VREL 2, VP 1"
+<UNK|verb|pre=የ+ም+ት|suf=ኣቸው>,1,VREL 1
+<UNK|verb|pre=የ+ም+ት|suf=ው>,8,"VREL 7, VP 1"
+<UNK|verb|pre=የ+ም+ን|suf=ው>,1,VREL 1
+<UNK|verb|pre=የ+አል|suf=ም>,1,VPC 1
+<UNK|verb|pre=የ+ከ|suf=ኣት>,1,NP 1
+<UNK|verb|pre=የ>,9,"VREL 7, ADV 1, VP 1"
+<UNK|verb|pre=የ|suf=ም>,3,"VREL 2, VPC 1"
+<UNK|verb|pre=የ|suf=በት>,10,"VREL 8, V 1, VP 1"
+<UNK|verb|pre=የ|suf=ባቸው>,6,"VREL 3, VP 3"
+<UNK|verb|pre=የ|suf=ት>,8,"VREL 4, VP 4"
+<UNK|verb|pre=የ|suf=ች>,2,VREL 2
+<UNK|verb|pre=የ|suf=ና>,31,"VPC 19, VC 5, VREL 3"
+<UNK|verb|pre=የ|suf=ን>,20,"VREL 13, VP 6, NP 1"
+<UNK|verb|pre=የ|suf=ኡ>,17,"VREL 13, VP 2, NP 1"
+<UNK|verb|pre=የ|suf=ኣቸው>,4,"VREL 2, VP 2"
+<UNK|verb|pre=የ|suf=ው>,21,"VREL 18, VP 3"
+<UNK|verb|pre=ይ>,9,"V 6, VP 2, VREL 1"
+<UNK|verb|pre=ይ|suf=ም>,1,VC 1
+<UNK|verb|pre=ይ|suf=በት>,1,V 1
+<UNK|verb|pre=ይ|suf=ባቸው>,3,"VREL 2, V 1"
+<UNK|verb|pre=ይ|suf=ት>,1,VP 1
+<UNK|verb|pre=ይ|suf=ኡ>,18,"V 13, VP 4, VREL 1"
+<UNK|verb|pre=ይ|suf=ኣ>,5,"V 4, VREL 1"
+<UNK|verb|pre=ይ|suf=ኣል>,24,"V 22, VP 1, VREL 1"
+<UNK|verb|pre=ይ|suf=ኣቸው>,1,V 1
+<UNK|verb|pre=ይ|suf=ው>,1,N 1
+<UNK|verb|suf=ሁ>,1,V 1
+<UNK|verb|suf=ም>,7,"V 3, VC 2, AUX 1"
+<UNK|verb|suf=በት>,1,V 1
+<UNK|verb|suf=ባቸው>,2,V 2
+<UNK|verb|suf=ብህ>,1,N 1
+<UNK|verb|suf=ብኝ>,2,V 2
+<UNK|verb|suf=ታ>,1,N 1
+<UNK|verb|suf=ቶ>,8,"V 6, N 1, VP 1"
+<UNK|verb|suf=ቼ>,1,NP 1
+<UNK|verb|suf=ች>,8,"V 7, N 1"
+<UNK|verb|suf=ና>,5,"NC 4, VC 1"
+<UNK|verb|suf=ን>,5,"V 2, ADV 1, VN 1"
+<UNK|verb|suf=ኡ>,12,"V 9, N 2, ADJ 1"
+<UNK|verb|suf=ኣ>,2,"ADJ 1, V 1"
+<UNK|verb|suf=ኣል>,35,"V 31, N 2, VP 1"
+<UNK|verb|suf=ኦ>,5,"N 2, VP 2, V 1"
+<UNK|verb|suf=ው>,15,"V 10, N 2, PRONP 1"

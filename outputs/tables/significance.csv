@@ -1,0 +1,2 @@
+test,baseline_wrong_hmm_right,baseline_right_hmm_wrong,chi2,p_value
+McNemar (continuity-corrected),668,1108,108.51,2.07e-25

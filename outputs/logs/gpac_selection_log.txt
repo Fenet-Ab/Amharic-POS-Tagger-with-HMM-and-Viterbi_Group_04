@@ -1,0 +1,10 @@
+GPAC selection (seed=42, sampled bytes 0..1,059,000,000, window=6000 bytes)
+
+    500  accepted
+      1  rejected: duplicate sentence
+     43  rejected: length outside 4-60 tokens
+      2  rejected: no complete sentence in window
+      5  rejected: under 80% Amharic words
+    551  windows read
+
+manual sample sent_ids: [10, 20, 50, 74, 147, 190, 222, 233, 237, 256, 264, 296, 307, 312, 344, 357, 358, 391, 406, 492]
