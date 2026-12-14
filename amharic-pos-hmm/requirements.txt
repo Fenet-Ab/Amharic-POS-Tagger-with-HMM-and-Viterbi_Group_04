@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4      # metrics only (spec rule 5.1)
+amharic-morph==0.1.0   # normalization + punctuation layers only
+streamlit>=1.40     # Task 4 GUI
